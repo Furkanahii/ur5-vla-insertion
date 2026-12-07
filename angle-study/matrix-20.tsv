@@ -1,0 +1,7 @@
+hold_tilt_x_+20	hold_tilt	20	0
+hold_tilt_x_-20	hold_tilt	-20	0
+hold_tilt_y_+20	hold_tilt	0	20
+hold_tilt_y_-20	hold_tilt	0	-20
+prealign_x_-20	prealign	-20	0
+prealign_y_+20	prealign	0	20
+prealign_y_-20	prealign	0	-20

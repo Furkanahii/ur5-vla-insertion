@@ -11,3 +11,12 @@ No passwords, account sessions, model weights, simulator image, environments, pr
 The GitHub repository uses its own commit history; references to the old source commit inside historical evidence refer to the validated working repository, not to a commit object in this clean snapshot.
 
 Small adapter verification/statistics and motion GIF/episode metadata were copied into `audit/2026-11-15/adapter-reference` and `motion-reference`; local Markdown links were adjusted to these included reference copies. User-specific path strings in the added text references were replaced with placeholders. Bulk native episodes and TFDS remain excluded.
+
+
+## 7 December 2026 update
+
+The `week4/rigid-insertion` and `week4/data-adapter` sources were recovered from the existing VALAR closeout and rigid-force work directories. CPU job 2160583 rechecked the recorded artifacts and prior backup. CPU job 2160626 rebuilt the TFDS package through the new canonical build entry and verified the native OpenVLA batch.
+
+The dated root-level rigid/data pilot retains its original source hashes. Larger-angle source and 34 measured conditions are in `angle-study`. A full VALAR recheck verified 11,546 raw PNG paths and recorded physics/pose consistency.
+
+The soft prototype uses a new explicit tetrahedral block. Array 2160592 contains the 16-condition factorial study, with analysis 2160602. Follow-ups 2160616, 2160623 and 2160635 change the peg collider and gentle-contact settings. Each run preserves source hashes and settings. The feasibility report records the failed quality checks and force/material limitations.

@@ -1,0 +1,74 @@
+[
+  {
+    "scenario_id": "case-c18fb8ed2403bbdf",
+    "split": "train",
+    "run_id": "2100963_0",
+    "transitions_sha256": "cee62b8f5f373bb9c75351e3afb98674b6be9e868789f44f34098389c3541e12"
+  },
+  {
+    "scenario_id": "case-ef29330c47434889",
+    "split": "train",
+    "run_id": "2100963_1",
+    "transitions_sha256": "34854088369c28166d38de8a776158d5829b48b7dee85961b93e8f1df42f11e4"
+  },
+  {
+    "scenario_id": "case-e673aae371f6e2d8",
+    "split": "train",
+    "run_id": "2100963_2",
+    "transitions_sha256": "ae0eee1531899a0f5e5661e989461a717570d0d957804ab95bad8a8ae92ef980"
+  },
+  {
+    "scenario_id": "case-1ebd1960f47f31f6",
+    "split": "train",
+    "run_id": "2100963_3",
+    "transitions_sha256": "0e181d81ba89a724f442712bb76e0d2d385d53f05c5748274935842052537675"
+  },
+  {
+    "scenario_id": "case-f3354008803f16b9",
+    "split": "train",
+    "run_id": "2100963_4",
+    "transitions_sha256": "8cde2b83ec06afbfe7dbf7e3ef7def55e2c98daed5fe7fd129e7cbb675acbd54"
+  },
+  {
+    "scenario_id": "case-7f4a0b0298f861db",
+    "split": "train",
+    "run_id": "2100963_5",
+    "transitions_sha256": "4f8f350c4052aac90af7b087085eebf8f9ae0cab6c4c89d3f41a93cfaaf591ae"
+  },
+  {
+    "scenario_id": "case-f4cddacb8a1d73fc",
+    "split": "train",
+    "run_id": "2100963_6",
+    "transitions_sha256": "3d9780d8e150218876c3d79a5af2763924e08bfc5fd9da8d4ddfc2108848e343"
+  },
+  {
+    "scenario_id": "case-237764e62f9d4f74",
+    "split": "train",
+    "run_id": "2100963_7",
+    "transitions_sha256": "c2076e89f56b8143d7e578ef0ef86efd7dba631c49dd59dd7fb7aabe2673f679"
+  },
+  {
+    "scenario_id": "case-b474e1f54b702840",
+    "split": "validation",
+    "run_id": "2100963_8",
+    "transitions_sha256": "21fdbf41f3e119827ce9cef7d8ff70172f8b71fe98ddec8a401e8e134ba872e2"
+  },
+  {
+    "scenario_id": "case-536ee02520f33b05",
+    "split": "validation",
+    "run_id": "2100963_9",
+    "transitions_sha256": "52c11775856172b9b522cd330a047ad8d3b8440d79c9970410fe7762382988a3"
+  },
+  {
+    "scenario_id": "case-aa5c73c1f6c5ec68",
+    "split": "test",
+    "run_id": "2100963_10",
+    "transitions_sha256": "d79892ca2527a334f99f0de9ee730a62efcf9f8f3c64de5f18d678a12bf03727"
+  },
+  {
+    "scenario_id": "case-f232e28fdc233cf3",
+    "split": "test",
+    "run_id": "2100963_11",
+    "transitions_sha256": "b8cd80de38c9d63a2446d8a90147fdc7728595b74d33d876f7846e73dc453c9f"
+  }
+]

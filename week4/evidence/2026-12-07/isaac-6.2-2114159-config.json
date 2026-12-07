@@ -1,0 +1,167 @@
+{
+  "task_id": "ur5_rigid_peg_insertion_v2",
+  "tcp_frame": "tip_z_up_v1",
+  "scenario": "aligned",
+  "spec": {
+    "peg_radius_m": 0.004,
+    "shaft_length_m": 0.06,
+    "adapter_radius_m": 0.012,
+    "adapter_length_m": 0.012,
+    "hole_radius_m": 0.00475,
+    "fixture_outer_radius_m": 0.03,
+    "hole_depth_m": 0.025,
+    "mesh_segments": 128,
+    "approach_gap_m": 0.025,
+    "insertion_depth_m": 0.02,
+    "success_depth_m": 0.018,
+    "radial_margin_m": 0.0001,
+    "success_hold_steps": 10,
+    "control_hz": 20,
+    "physics_hz": 120,
+    "tip_offset_m": 0.072,
+    "effective_hole_radius_m": 0.00474856938880697,
+    "radial_clearance_m": 0.0007485693888069703
+  },
+  "dataset_case": null,
+  "manifest_sha256": null,
+  "requested_initial_tcp_quaternion_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "measured_initial_tcp_quaternion_wxyz": [
+    -1.0,
+    0.0,
+    -8.117348571090588e-09,
+    0.0
+  ],
+  "measured_initial_axis_tilt_deg": 0.0,
+  "initial_preparation_error": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.6234697142181176e-08,
+    -0.0,
+    0.0
+  ],
+  "preparation_control_steps": 40,
+  "geometry": {
+    "tool_body": "PegTool",
+    "mount_quaternion_wxyz": [
+      -0.6831960415497119,
+      -0.18178356581036187,
+      -0.18232769663907344,
+      0.6833407020296421
+    ],
+    "mass_properties": {
+      "mass_kg": 0.06586788821222504,
+      "center_of_mass_tool_m": [
+        0,
+        0,
+        0.018857142857142857
+      ],
+      "diagonal_inertia_kg_m2": [
+        2.8782922906125766e-05,
+        2.8782922906125766e-05,
+        3.2369362207150593e-06
+      ]
+    },
+    "hole_top_world_m": [
+      0.5498943328857422,
+      0.10921555012464523,
+      0.16107547569274902
+    ],
+    "fixture_offset_xy_m": [
+      0.0,
+      0.0
+    ],
+    "hole_collider": "static_triangle_mesh",
+    "contact_offset_m": 5e-05,
+    "static_friction": 0.4,
+    "dynamic_friction": 0.3
+  },
+  "control_hz": 20,
+  "physics_hz": 120,
+  "joint_names": [
+    "shoulder_pan_joint",
+    "shoulder_lift_joint",
+    "elbow_joint",
+    "wrist_1_joint",
+    "wrist_2_joint",
+    "wrist_3_joint"
+  ],
+  "body_names": [
+    "base_link",
+    "shoulder_link",
+    "upper_arm_link",
+    "forearm_link",
+    "wrist_1_link",
+    "wrist_2_link",
+    "wrist_3_link",
+    "PegTool"
+  ],
+  "robot_gravity_disabled": false,
+  "gravity_compensation": true,
+  "joint_stiffness": [
+    800.0,
+    800.0,
+    800.0,
+    800.0,
+    800.0,
+    800.0
+  ],
+  "joint_damping": [
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    60.0
+  ],
+  "joint_effort_limits_nm": [
+    150.0,
+    150.0,
+    150.0,
+    28.0,
+    28.0,
+    28.0
+  ],
+  "expert_uses_ground_truth": true,
+  "model_used": false,
+  "contact_wrench_validated": false,
+  "tool_tip_offset_local_m": [
+    0,
+    0,
+    0.072
+  ],
+  "camera_intrinsics": [
+    [
+      916.2490844726562,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      916.2490844726562,
+      240.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "camera_position_world_m": [
+    0.8199999928474426,
+    0.4000000059604645,
+    0.4300000071525574
+  ],
+  "camera_orientation_ros_wxyz": [
+    0.17842885851860046,
+    -0.3190985918045044,
+    -0.8123944401741028,
+    0.45426270365715027
+  ]
+}

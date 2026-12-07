@@ -1,5 +1,7 @@
 # İlk okuma rehberi
 
+7 Aralık denetimi için önce [güncel durum](STATUS_TR.md) ve [4. hafta paketi](../week4/README.md) sayfalarını aç.
+
 ## Beş temel kavram
 
 | Kavram | Bu projede anlamı |

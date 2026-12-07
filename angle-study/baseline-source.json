@@ -1,0 +1,8 @@
+{
+  "rigid-insertion/task_math.py": "e32b2dca97cc0c57e1dd0ed6345f8e258622bc2c3d1d9cb7bd130f49c3af349e",
+  "rigid-insertion/scene_geometry.py": "7b680d93f6876ab3fc1d16455feef8a2f6c81e225db82963a02a81dc61830f14",
+  "rigid-insertion/dataset_manifest.py": "efa4a8b9ce2b03445fcce23765c5250b117a65ee7a2f5d948fcf69b9ca30f090",
+  "rigid-insertion/pilot_manifest.json": "98e6cef234314a0bc88615393ded9d3cef48482bcb76f7efaa33a1a1b0c1b9b6",
+  "ur5-pilot/episode.py": "dbf537cef4ce4f1682d74e37f9e6310f7a3e6b51cb73739c8a05bf7131f845da",
+  "rigid-insertion/run_insertion.py": "70f7161a3d08c1d2c8341eedb4f02763dcf40da52a28395cba9ea462d1de0b24"
+}

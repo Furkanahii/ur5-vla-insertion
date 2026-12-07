@@ -1,32 +1,38 @@
-# Durum — 17 Kasım 2026
+# Proje durumu - 7 Aralık 2026
 
-Bu sayfa tamamlanan kanıtları ve sonraki işleri ayırır. Son GPU referansları 15 Kasım; küçük paylaşım paketi kontrolü 16 Kasım tarihlidir. GitHub teslimi yeni GPU deneyi içermez.
+Rijit görev ve veri hattı teknik kontrolleri tamamlandı. 4. haftanın ayrı yumuşak delik yapılabilirlik çalışması ve raporu üretildi. Yumuşak temasın fiziksel kalite kapısı açık.
 
-| Kapsam | Sonuç |
+| Kapsam | Güncel kanıt |
 | --- | --- |
-| 1–2. hafta teknik ödevi | Tamamlandı; ortak öğrenci incelemesi açık |
-| 3–4. hafta rijit görev | Sabit pim, açık delik, betikli uzman ve fizik kontrolleri hazır |
-| Veri sözleşmesi / adaptör | Replay ve gerçek OpenVLA processor/collator batch kontrolü geçti |
-| Küçük gösterim seti | 12/12 uzman başarısı; 8 train / 2 validation / 2 test |
-| Yumuşak delik | Başlanmadı; 4. hafta yapılabilirlik hedefi |
-| UR5 VLA eğitimi ve öğrenilmiş rollout | Başlanmadı; 5–6. hafta hedefi |
-| Fiziksel UR5 | Sonraki laboratuvar aşaması |
+| LIBERO / hazır OpenVLA-OFT | 10 görevde birer başarılı referans denemesi, videolar yeniden çözüldü |
+| UR5 hareket ve yerçekimi | Kayıt ve delta replay yeniden kontrol edildi, telafili Z hatası yaklaşık 0,18 mm |
+| Rijit fizik kontrolleri | Açık/kenar/kapalı delik koşulları, üç beklenen sonuç geçti |
+| Gösterim ve bağımsız replay | 12 gösterim ve 12 replay, 7 Aralık CPU denetimi 2160583 geçti |
+| Veri adaptörü | 2160626 yeni TFDS oluşturdu, 1.812 gözlem ve 1.800 eylem, gerçek processor/collator kontrolü geçti |
+| Veri ayrımı | 8 eğitim / 2 doğrulama / 2 test, normalizasyon eğitimden hesaplandı |
+| Büyük açılar | 34 kayıt ve VALAR’daki 11.546 ham görüntü doğrulandı, yerel sunum klasöründe 53 MP4 çözüldü |
+| Yumuşak temas | 16 matris koşulu ve 5 ek deneme tamamlandı, kararlılık/tekrar/girişim sınırları raporlandı |
+| Kaynak testleri | Yedi ana test grubunda 66 CPU testi geçti |
+| Öğrenilmiş UR5 politikası | Fine-tuning ve kapalı çevrim değerlendirme 5-6. hafta aşamasında |
+| Fiziksel UR5 | Flanş/tool ve kamera kalibrasyonu ile laboratuvar denemeleri sonraki aşamada |
 
-## Sonuçları nasıl yorumlayalım?
+## Yumuşak testin anlamı
 
-- LIBERO'daki 10/10, görev başına tek ilk denemedir; kapsamlı başarı oranı değildir.
-- UR5'teki 12/12, gerçek pozu bilen betikli uzman sonucudur; VLA başarısı değildir.
-- Rijit fizik kontrolleri: açık delikte yaklaşık 20 mm giriş; kenar ve kapak senaryolarında giriş engellenmesi.
-- Z sarkması tanısında eski yaklaşık 30,7 mm hata, yerçekimi telafili hareket kaydında en fazla yaklaşık 0,18 mm'ye indi.
-- Küçük veri setinde test proprio değerlerinin normalizasyon sınırına takılması raporlandı; bu set geniş genelleme sonucu için yeterli değildir.
-- Ham temas normal kuvvetleri, doğrulanmış tam wrench/kuvvet kalibrasyonu değildir.
-- 16 Kasım son uzak bağlantı kontrolünde SSH zaman aşımı vardı. Bu, yeni GPU koşusu yapıldığı veya güncel küme sağlığının doğrulandığı anlamına gelmez.
+Merkez kontrolleri ve temasla oluşan gerçek düğüm deformasyonu ölçüldü. Ağ/zaman ayarı ve tekrarlar arasında farklar görüldü. Zor temasın bazı ince-ağ koşullarında tetrahedronlar ters döndü. Hafif temastaki son iki denemede elemanlar pozitif kaldı, yaklaşık 0,219 mm geometrik girişim ölçüldü. Bu inceleme için seçilen 0,200 mm eşiği aşılıyor. Kuvvet okuması ve gerçek malzeme kalibrasyonu açık. [Ayrıntılı yapılabilirlik raporu](../week4/SOFT_FEASIBILITY.md)
 
-## Sonraki işler
+## Yorum sınırları
 
-1. İki öğrencinin şema ve örnek bölüm incelemesi.
-2. Rijit pim–deforme olabilen delik için küçük temas/kararlılık deneyi.
-3. Daha geniş veri kapsamı ve bağımsız test manifesti.
-4. Adaptörün fine-tuning girişine bağlanması, küçük eğitim ve UR5 kapalı çevrim denemesi.
+- UR5 gösterimlerini delik pozunu bilen betikli uzman üretiyor. Hazır VLA referansı Panda ile LIBERO’da çalışıyor.
+- Görev başına tek LIBERO denemesi ve tek büyük-açı koşuları geniş bir başarı oranı belirlemiyor.
+- İlk 12 senaryoda başlangıç eğimi yaklaşık 1-2,69 derece. Sonraki 34 koşuda 5-20 derece ve iki kontrol stratejisi karşılaştırılıyor.
+- Kuvvet eşiği ölçülen pozu tutuyor, temas sonrasında geri çekilip yeniden hizalanan bir recovery algoritması henüz geliştirilmedi.
+- Ham net normal ve ham bilek tepkisi kendi ölçüm anlamlarıyla saklanıyor. Dinamik dış temas wrench doğrulaması açık.
+- Küçük veri setinin test örneklerinde normalizasyon clipping var. Daha geniş gösterim kapsamı sonraki eğitim aşamasında gerekli.
+- Mac’teki açı klasörü hafif bir sayısal/video kopyası içeriyor. Ham görüntülerin tam kopyası VALAR’da yeniden denetlendi ve kalıcı yedeğe alındı.
+- İki öğrencinin ve danışmanın ortak şema incelemesi insan araştırma görüşmesi olarak sürdürülmeli.
 
-[Ayrıntılı araştırma planı](../PROJECT_ROADMAP.md) · [Başlatılan işler](../STARTED_WORK.md) · [Ekip kaydı](../ISSUES.md)
+## Sürüm ve kaynak düzeni
+
+Ana deney kampanyaları Isaac Lab 2.3.0 / Isaac Sim 5.1.0 ortamını kullanıyor. 27 Kasımda ayrı bir Isaac Sim 6.2 hizalı giriş kaydı 2114159 tamamlandı. Tarihsel 15 Kasım kaynakları kendi hashleriyle korunuyor, güncel rijit kaynaklar week4/ altında bulunuyor.
+
+[4. hafta paketi](../week4/README.md), [veri şeması](../ur5-pilot/EPISODE_SCHEMA.md), [araştırma planı](../PROJECT_ROADMAP.md), [açı deneyi](../angle-study/README.md)

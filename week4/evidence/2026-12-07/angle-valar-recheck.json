@@ -1,0 +1,530 @@
+{
+  "runs_checked": 34,
+  "all_record_consistency_passed": true,
+  "all_raw_image_files_complete_on_valar": true,
+  "raw_images_checked": 11546,
+  "conditions": [
+    {
+      "run": "2088847",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 0.0,
+      "raw_images_required": true,
+      "raw_image_count": 250,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2088850",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 4.99950013298114,
+      "raw_images_required": true,
+      "raw_image_count": 270,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2088855",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 200,
+        "time_s": 10.05,
+        "tilt_deg": 5.018817195450574,
+        "depth_mm": 8.721637606620785
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 4.99950013298114,
+      "raw_images_required": true,
+      "raw_image_count": 270,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2088861",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 9.999657364633126,
+      "raw_images_required": true,
+      "raw_image_count": 320,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2088873",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 14.9996123140747,
+      "raw_images_required": true,
+      "raw_image_count": 370,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102346",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 19.99958269665344,
+      "raw_images_required": true,
+      "raw_image_count": 420,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102348",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 15.000083272552658,
+      "raw_images_required": true,
+      "raw_image_count": 371,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102350",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 20.00001536995502,
+      "raw_images_required": true,
+      "raw_image_count": 421,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102351",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 0.0,
+      "raw_images_required": true,
+      "raw_image_count": 250,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102352",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 199,
+        "time_s": 10.0,
+        "tilt_deg": 5.029191771753823,
+        "depth_mm": 8.50284385681152
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 4.9996567318899405,
+      "raw_images_required": true,
+      "raw_image_count": 270,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102354",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 198,
+        "time_s": 9.95,
+        "tilt_deg": 5.008261795079142,
+        "depth_mm": 8.279475450515744
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 4.999656735032256,
+      "raw_images_required": true,
+      "raw_image_count": 270,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102355",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 196,
+        "time_s": 9.85,
+        "tilt_deg": 5.002161194514276,
+        "depth_mm": 7.837954044342038
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 4.999969918883452,
+      "raw_images_required": true,
+      "raw_image_count": 270,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102356",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 4.9996567318899405,
+      "raw_images_required": true,
+      "raw_image_count": 270,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102357",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 4.999656735032256,
+      "raw_images_required": true,
+      "raw_image_count": 270,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102361",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 323,
+        "time_s": 16.2,
+        "tilt_deg": 20.138379367073977,
+        "depth_mm": 2.4297713041305515
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 19.99958269665344,
+      "raw_images_required": true,
+      "raw_image_count": 420,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102362",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 4.999969918883452,
+      "raw_images_required": true,
+      "raw_image_count": 270,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102363",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 323,
+        "time_s": 16.2,
+        "tilt_deg": 20.14169812842666,
+        "depth_mm": 2.4191169738769505
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 19.99954336243089,
+      "raw_images_required": true,
+      "raw_image_count": 420,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102370",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 240,
+        "time_s": 12.05,
+        "tilt_deg": 10.140300954058427,
+        "depth_mm": 6.321015834808347
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 9.999657364633126,
+      "raw_images_required": true,
+      "raw_image_count": 320,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102371",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 240,
+        "time_s": 12.05,
+        "tilt_deg": 10.143704079629018,
+        "depth_mm": 6.3231168985366795
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 9.9996573642839,
+      "raw_images_required": true,
+      "raw_image_count": 320,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102374",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 230,
+        "time_s": 11.55,
+        "tilt_deg": 10.008587582506578,
+        "depth_mm": 4.223260164260862
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 9.999657366150263,
+      "raw_images_required": true,
+      "raw_image_count": 320,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102375",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 234,
+        "time_s": 11.75,
+        "tilt_deg": 10.036499945496168,
+        "depth_mm": 4.73341631889343
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 10.000284309031736,
+      "raw_images_required": true,
+      "raw_image_count": 321,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102376",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 9.9996573642839,
+      "raw_images_required": true,
+      "raw_image_count": 320,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102377",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 9.999657366150263,
+      "raw_images_required": true,
+      "raw_image_count": 320,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102378",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 318,
+        "time_s": 15.95,
+        "tilt_deg": 20.008547751386423,
+        "depth_mm": 1.5109657049179048
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 19.999858035496764,
+      "raw_images_required": true,
+      "raw_image_count": 420,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102379",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 321,
+        "time_s": 16.1,
+        "tilt_deg": 20.03974161666091,
+        "depth_mm": 1.7611263990402193
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 20.00001536995502,
+      "raw_images_required": true,
+      "raw_image_count": 421,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102380",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 10.000284309031736,
+      "raw_images_required": true,
+      "raw_image_count": 321,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102381",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 279,
+        "time_s": 14.0,
+        "tilt_deg": 15.140435776951781,
+        "depth_mm": 3.811719894409177
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 14.9996123140747,
+      "raw_images_required": true,
+      "raw_image_count": 370,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102382",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 279,
+        "time_s": 14.0,
+        "tilt_deg": 15.142878352670799,
+        "depth_mm": 3.803121924400327
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 14.999612313461405,
+      "raw_images_required": true,
+      "raw_image_count": 370,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102384",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 273,
+        "time_s": 13.7,
+        "tilt_deg": 15.011434077964523,
+        "depth_mm": 2.607437849044797
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 14.999716973335165,
+      "raw_images_required": true,
+      "raw_image_count": 370,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102385",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": {
+        "step": 275,
+        "time_s": 13.8,
+        "tilt_deg": 15.030924650252203,
+        "depth_mm": 2.724844098091123
+      },
+      "task_success": false,
+      "guard_triggered": true,
+      "initial_tilt_deg": 15.000083272552658,
+      "raw_images_required": true,
+      "raw_image_count": 371,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102392",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 14.999612313461405,
+      "raw_images_required": true,
+      "raw_image_count": 370,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102394",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 14.999716973335165,
+      "raw_images_required": true,
+      "raw_image_count": 370,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102395",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 19.99954336243089,
+      "raw_images_required": true,
+      "raw_image_count": 420,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    },
+    {
+      "run": "2102417",
+      "record_consistency_passed": true,
+      "first_contact_over_0_5n": null,
+      "task_success": true,
+      "guard_triggered": false,
+      "initial_tilt_deg": 19.999858035496764,
+      "raw_images_required": true,
+      "raw_image_count": 420,
+      "missing_raw_image_count": 0,
+      "raw_image_files_complete": true,
+      "note": "Record consistency and explicitly reported image availability. Contact force calibration and real-robot validation remain separate."
+    }
+  ]
+}

@@ -20,7 +20,7 @@ Kaynak: `VLA_Peg_Insertion_Student_Project_Plan_Isaac_Lab_UR5.docx`, dört sayfa
 | OpenVLA veri adaptörü | Eğitim verisi dönüşümü, yalnızca eğitimden normalizasyon, bölüm içi eylem chunk'ları | Tamam: RLDS/TFDS; 1.812 görüntü ve 1.800 eylem eşleşti; 1.144 eğitim / 286 doğrulama chunk'ı ve gerçek processor/collator batch'i geçti |
 | İlk fine-tuning | Sabit sürüm ve tohumla küçük deneme; kaydedilmiş checkpoint ve kapalı çevrim UR5 rollout | Veri adaptörü geçti; eğitim girişinin UR5 sınıfına bağlanması ve kapalı çevrim politika uygulaması sırada |
 | Karşılaştırmalı değerlendirme | Aynı saklı test durumlarında uzman, basit baseline ve VLA | Eğitimden önce test manifesti sabitlenecek |
-| Rijit–yumuşak temas yapılabilirliği | Gerçek delik deformasyonu, sayısal kararlılık, erişilebiliyorsa doğrulanmış kuvvet–yer değiştirme | Belgedeki 4. hafta kontrolü; büyük eğitimden önce ayrı küçük deney |
+| Rijit–yumuşak temas yapılabilirliği | Gerçek delik deformasyonu, sayısal kararlılık, erişilebiliyorsa doğrulanmış kuvvet–yer değiştirme | Ayrı tetrahedral yumuşak delik deneyi ve sayısal karşılaştırma yürütülüyor. Güncel sonuç durum sayfasında. |
 | Fiziksel UR5 | Gerçek robot/fixture/kamera özellikleri ve kalibrasyon doğrulandı | Sonraki laboratuvar aşaması; robot erişimi gerekli |
 
 ## Şu an uygulanan teknik adım

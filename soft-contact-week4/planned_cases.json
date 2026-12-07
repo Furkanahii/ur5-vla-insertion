@@ -1,0 +1,125 @@
+{
+  "purpose": "Prescribed-displacement soft-hole feasibility; two controls, two steps, two meshes, two repeats",
+  "cases": [
+    {
+      "index": 0,
+      "case": "clear",
+      "physics_hz": 120,
+      "mesh_resolution": "coarse",
+      "repeat": 0
+    },
+    {
+      "index": 1,
+      "case": "rim",
+      "physics_hz": 120,
+      "mesh_resolution": "coarse",
+      "repeat": 0
+    },
+    {
+      "index": 2,
+      "case": "clear",
+      "physics_hz": 240,
+      "mesh_resolution": "coarse",
+      "repeat": 0
+    },
+    {
+      "index": 3,
+      "case": "rim",
+      "physics_hz": 240,
+      "mesh_resolution": "coarse",
+      "repeat": 0
+    },
+    {
+      "index": 4,
+      "case": "clear",
+      "physics_hz": 120,
+      "mesh_resolution": "fine",
+      "repeat": 0
+    },
+    {
+      "index": 5,
+      "case": "rim",
+      "physics_hz": 120,
+      "mesh_resolution": "fine",
+      "repeat": 0
+    },
+    {
+      "index": 6,
+      "case": "clear",
+      "physics_hz": 240,
+      "mesh_resolution": "fine",
+      "repeat": 0
+    },
+    {
+      "index": 7,
+      "case": "rim",
+      "physics_hz": 240,
+      "mesh_resolution": "fine",
+      "repeat": 0
+    },
+    {
+      "index": 8,
+      "case": "clear",
+      "physics_hz": 120,
+      "mesh_resolution": "coarse",
+      "repeat": 1
+    },
+    {
+      "index": 9,
+      "case": "rim",
+      "physics_hz": 120,
+      "mesh_resolution": "coarse",
+      "repeat": 1
+    },
+    {
+      "index": 10,
+      "case": "clear",
+      "physics_hz": 240,
+      "mesh_resolution": "coarse",
+      "repeat": 1
+    },
+    {
+      "index": 11,
+      "case": "rim",
+      "physics_hz": 240,
+      "mesh_resolution": "coarse",
+      "repeat": 1
+    },
+    {
+      "index": 12,
+      "case": "clear",
+      "physics_hz": 120,
+      "mesh_resolution": "fine",
+      "repeat": 1
+    },
+    {
+      "index": 13,
+      "case": "rim",
+      "physics_hz": 120,
+      "mesh_resolution": "fine",
+      "repeat": 1
+    },
+    {
+      "index": 14,
+      "case": "clear",
+      "physics_hz": 240,
+      "mesh_resolution": "fine",
+      "repeat": 1
+    },
+    {
+      "index": 15,
+      "case": "rim",
+      "physics_hz": 240,
+      "mesh_resolution": "fine",
+      "repeat": 1
+    }
+  ],
+  "predeclared_checks": {
+    "minimum_signed_tet_volume_m3": ">0",
+    "anchor_displacement_tolerance_m": 1e-05,
+    "collision_surface_intrusion_review_tolerance_m": 0.0002,
+    "sampling_hz": 20,
+    "force_measurement": "unavailable; report as null",
+    "material_calibration": "assumed material parameters"
+  }
+}

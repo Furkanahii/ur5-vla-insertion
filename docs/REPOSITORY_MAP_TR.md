@@ -1,3 +1,9 @@
+# Güncel dosya haritası
+
+7 Aralık kaynakları için [4. hafta paketi](../week4/README.md), [yumuşak yapılabilirlik](../week4/SOFT_FEASIBILITY.md), [büyük açı kaynakları](../angle-study/README.md) ve [durum sayfası](STATUS_TR.md) kullanılabilir.
+
+Aşağıdaki bölüm 17 Kasım tesliminin tarihsel dosya haritasıdır.
+
 # Dosya haritası
 
 | Aradığım şey | Dosya / klasör |

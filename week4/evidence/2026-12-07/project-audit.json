@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-12-07",
+  "week4_feasibility_report_completed": true,
+  "soft_physics_gate_passed": false,
+  "rigid_recheck_job": "2160583",
+  "fresh_adapter_build_job": "2160626",
+  "soft_matrix_job": "2160592",
+  "soft_analysis_job": "2160602",
+  "soft_followup_jobs": [
+    "2160616",
+    "2160623",
+    "2160635"
+  ],
+  "angle_recheck_job": "2160637",
+  "angle_runs": 34,
+  "angle_raw_images_on_valar": 11546,
+  "presentation_mp4s_decoded": 53,
+  "repository_cpu_tests_passed": 66,
+  "training_started": false,
+  "model_weights_loaded_for_adapter": false,
+  "material_calibrated": false,
+  "deformable_contact_force_validated": false,
+  "human_joint_schema_signoff": "not attested by automated checks",
+  "soft_matrix_inverted_element_runs": 4,
+  "soft_matrix_max_penetration_m": 0.0004765625,
+  "soft_matrix_max_repeat_nodal_difference_m": 0.0017923914128914475,
+  "permanent_backup_verified": true,
+  "backup_job": "2160646"
+}

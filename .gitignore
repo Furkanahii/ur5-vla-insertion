@@ -16,3 +16,12 @@ __pycache__/
 *.key
 .DS_Store
 private-notes/
+
+/soft-contact-week4/runs/
+/angle-study/runs/
+/week4/rigid-insertion/runs/
+/week4/data-adapter/builds/
+
+/soft-contact-refined/runs/
+/soft-contact-week4/studies/
+/week4/builds/

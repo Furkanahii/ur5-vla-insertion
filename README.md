@@ -1,99 +1,82 @@
-# UR5 · Vision–Language–Action Insertion
+# UR5 vision-language-action insertion
 
-**Isaac Lab üzerinde pim–delik yerleştirme araştırması**  
-UR5 simülasyonu · OpenVLA-OFT · Uzman gösterimleri · Tekrar üretilebilir deneyler
+A research project on adapting OpenVLA-OFT to peg-in-hole insertion using simulated UR5 demonstrations in NVIDIA Isaac Lab.
 
 [![CPU checks](https://github.com/Furkanahii/ur5-vla-insertion/actions/workflows/cpu-checks.yml/badge.svg)](https://github.com/Furkanahii/ur5-vla-insertion/actions/workflows/cpu-checks.yml)
 
-[Başlangıç rehberi](docs/GETTING_STARTED_TR.md) · [Güncel durum](docs/STATUS_TR.md) · [12 haftalık plan](PROJECT_ROADMAP.md) · [HPC kurulumu](HPC_SETUP.md) · [Veri şeması](ur5-pilot/EPISODE_SCHEMA.md)
+[Current status in Turkish](docs/STATUS_TR.md) · [Week 4 pipeline](week4/README.md) · [Soft-contact feasibility](week4/SOFT_FEASIBILITY.md) · [HPC setup](HPC_SETUP.md) · [Episode schema](ur5-pilot/EPISODE_SCHEMA.md)
 
-## Proje ne yapıyor?
+## Verified results
 
-Hedefimiz, robotun **kamera görüntüsü + dil talimatı + kendi durumu** üzerinden hareket üreterek bir pimi deliğe yerleştirmesi. Önce simülasyon ve veri hattını doğruluyor, ardından OpenVLA-OFT modelini UR5 gösterimleriyle uyarlamayı hedefliyoruz.
+Reviewed on 7 December 2026.
 
-**17 Kasım 2026 durumu:** 1–2. haftanın teknik teslimi tamamlandı; 3–4. haftanın rijit görev ve veri adaptörü pilotları hazır. Öğrencilerin ortak şema incelemesi ve yumuşak delik yapılabilirlik deneyi açık. UR5 üzerinde VLA fine-tuning henüz başlamadı.
-
-## Çalışan örnek
-
-![UR5 ve rijit pim–delik sahnesi](audit/2026-11-15/angular-dataset/angular-scene.png)
-
-| İzlenecek kayıt | Ne gösteriyor? |
+| Component | Evidence and result |
 | --- | --- |
-| [UR5 temel hareketi](deliverables/week2/ur5-motion.mp4) | Kamera, Kartezyen hareket ve yerçekimi telafisi |
-| [Rijit deliğe giriş](deliverables/handoff-2026-11-16/UR5_Yerlestirme_Referans.mp4) | UR5 üzerindeki sabit pimin betikli uzmanla yaklaşık 20 mm girişi |
-| [Açılı başlangıç](audit/2026-11-15/angular-dataset/angular-insertion.mp4) | Başlangıç açısının düzeltilmesi ve yerleştirme |
-| [Hazır VLA / LIBERO](audit/2026-11-15/libero-demo.mp4) | Hazır OpenVLA-OFT modelinin ayrı bir LIBERO görevini kontrol etmesi |
+| Pretrained VLA reference | OpenVLA-OFT with LIBERO-10 and Panda, one successful trial per task, 10 tasks |
+| UR5 motion and gravity | Camera/action recording, Cartesian motion and delta replay, gravity-compensated sampled Z tracking error about 0.18 mm |
+| Rigid insertion | 8 mm peg, 9.5 mm hole, 20 mm target depth, open/rim/filled physical controls |
+| Demonstrations and replay | 12 expert episodes and 12 independent replays, frozen 8/2/2 data split |
+| OpenVLA data adapter | 1,812 observations and 1,800 actions, train-only normalization, native processor/collator check, fresh dataset build verified |
+| Larger-angle comparison | 32 tilted conditions and two upright references, prealignment versus held tilt with a force guard |
+| Rigid-soft feasibility | 16 factorial conditions and five follow-ups completed, deformation measured, contact and numerical limits documented |
 
-Videoya tıklayın; GitHub önizleme sunmazsa dosyayı indirin. **LIBERO modeli ile UR5 uzman betiği iki ayrı deneydir.** UR5 videosu öğrenilmiş model başarısı değildir.
+The UR5 demonstrations use a scripted controller with simulator ground truth. The pretrained VLA reference uses images and language to control Panda in LIBERO. UR5 model fine-tuning and learned closed-loop evaluation are assigned to weeks 5-6.
 
-## Aşamalar ve kanıt
+The soft-contact feasibility gate remains open. Some aggressive contact conditions invert finite elements, repeated trajectories differ, and geometric penetration exceeds the selected review tolerance. Gentler contact preserves positive sampled element volumes in the tested follow-ups, with about 0.219 mm penetration against a 0.200 mm review tolerance. Force readout and material calibration remain open. [Measured soft-contact results](week4/SOFT_FEASIBILITY.md)
 
-| Plan | Çıktı | Durum |
-| --- | --- | --- |
-| 1–2. hafta | Isaac Lab, UR5, kamera, hareket kaydı ve delta replay | Tamamlandı |
-| 1–2. hafta | OpenVLA-OFT + LIBERO-10; 10 görevde birer deneme | 10/10 ilk referans başarısı |
-| 1–2. hafta | Ortak gözlem/eylem/bölüm sözleşmesi | Teknik kontrol geçti; ekip incelemesi bekliyor |
-| 3–4. hafta | Rijit delik, sabit pim ve uzman kontrolcü | Pilot çalışıyor; açık/kenar/kapalı delik kontrolleri geçti |
-| 3–4. hafta | Veri adaptörü ve ayrık başlangıçlar | 12 bölüm; 8 eğitim / 2 doğrulama / 2 test |
-| 3–4. hafta | Yumuşak delik temas yapılabilirliği | Başlanmadı |
-| 5–6. hafta | Büyük veri, UR5 fine-tuning ve öğrenilmiş kapalı çevrim | Başlanmadı |
+## Watch the experiments
 
-Önceden alınmış GPU sonuçları 15 Kasım kayıtlarına dayanır. Bu GitHub teslimi yeni bir GPU koşusu başlatmaz. Ayrıntılar: [durum ve sınırlamalar](docs/STATUS_TR.md).
+![UR5 rigid insertion scene](audit/2026-11-15/angular-dataset/angular-scene.png)
 
-## Nereden başlamalıyım?
+| Recording | What to look for |
+| --- | --- |
+| [Pretrained VLA in LIBERO](audit/2026-11-15/libero-demo.mp4) | Model-driven manipulation with Panda |
+| [UR5 motion](deliverables/week2/ur5-motion.mp4) | Camera, Cartesian control and gravity compensation |
+| [Rigid insertion](deliverables/handoff-2026-11-16/UR5_Yerlestirme_Referans.mp4) | Scripted alignment before descent |
+| [+20 degree paired strategies](week4/media/rigid_plus20deg_X_prealign_vs_hold_tilt.mp4) | Same signed base-X start, prealignment versus held tilt |
+| [Soft contact, coarse and fine mesh](week4/media/soft_offset3mm_120Hz_coarse_vs_fine_quality_limits.mp4) | Real deformation with documented numerical quality limits |
+| [Gentler soft contact](week4/media/soft_offset1mm_240Hz_fine_contact_accuracy_pending_2160635_7.mp4) | Positive sampled element volumes, contact-accuracy review still open |
 
-1. [Başlangıç rehberini](docs/GETTING_STARTED_TR.md) okuyup iki ayrı deneyin farkını öğren.
-2. Yukarıdaki videoları ve [ikinci hafta teslimini](deliverables/week2/README.md) incele.
-3. [Gözlem ve eylem sözleşmesini](ur5-pilot/EPISODE_SCHEMA.md) ekipçe gözden geçir.
-4. Deneyi yeniden çalıştırmak için [en küçük örneğin rehberini](deliverables/handoff-2026-11-16/README.md) kullan.
-5. Sonraki görevleri [ekip çalışma kaydından](ISSUES.md) takip et.
+Each larger-angle condition was attempted once. The comparison at +20 degrees about base X reached about 20.00 mm with prealignment and 4.13 mm while holding tilt. The controller holds the measured pose when the raw-normal-force guard triggers. Contact recovery is a later research task.
 
-## Depo düzeni
+## Repository map
 
-```text
-docs/                  Başlangıç, durum, dosya haritası ve kaynak kökeni
-ur5-pilot/             Hareket, yerçekimi telafisi, replay ve bölüm şeması
-rigid-insertion/       Rijit pim/delik sahnesi, uzman, başarı kontrolü
-data-adapter/          RLDS/TFDS dönüşümü ve OpenVLA veri arayüzü
-deliverables/week2/    İkinci hafta teslimi, plan ve doğrulama raporları
-deliverables/handoff-2026-11-16/
-                      Küçük örnek ZIP'i, kısa PDF ve referans video
-audit/2026-11-15/      Tarihli ölçümler, görseller, videolar ve tanı kayıtları
-HPC_SETUP.md           VALAR / OpenVLA kurulum ve başlatma rehberi
-PROJECT_ROADMAP.md     Araştırma planı ve tamamlanma ölçütleri
-```
+| Directory | Purpose |
+| --- | --- |
+| `week4/` | Current rigid source, replay checks, data-adapter build entry and dated evidence |
+| `soft-contact-week4/` | Explicit tetrahedral soft block, factorial study, independent geometry analysis |
+| `soft-contact-refined/` | Explicit peg collider and gentler-contact follow-ups |
+| `angle-study/` | Larger-angle protocols, runners and measured results |
+| `ur5-pilot/` | Motion, gravity and episode-interface pilot |
+| `rigid-insertion/` and `data-adapter/` | Historical 15 November pilot matching its archived hashes |
+| `deliverables/` and `audit/` | Dated deliveries, source plan, reference recordings and checks |
+| `docs/` | Getting started, status and provenance |
 
-[Ayrıntılı dosya haritası](docs/REPOSITORY_MAP_TR.md) · [Yeniden üretim sınırları](docs/REPRODUCIBILITY_TR.md) · [Kaynak kökeni](docs/PROVENANCE.md)
+The historical pilot remains available with its original source hashes. Each new experiment records a separate source snapshot. Raw images, runtime containers and model weights are stored in the working data archive. [Setup and storage](HPC_SETUP.md)
 
-## GPU olmadan kontroller
+## CPU checks
 
-Python 3.10 ve NumPy 1.26.4 ile, depo kökünde:
+Use Python 3.10 or later and install `requirements-test.txt`. Run these commands from the repository root.
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
 python -m pip install -r requirements-test.txt
 python -m unittest discover -s ur5-pilot -p 'test_*.py' -v
 PYTHONPATH=ur5-pilot python -m unittest discover -s rigid-insertion -p 'test_*.py' -v
 python -m unittest discover -s data-adapter -p 'test_*.py' -v
+python -m unittest discover -s angle-study -p 'test_*.py' -v
+python -m unittest discover -s week4/rigid-insertion -p 'test_*.py' -v
+python -m unittest discover -s week4/data-adapter -p 'test_*.py' -v
+python -m unittest discover -s soft-contact-week4 -p 'test_*.py' -v
 ```
 
-Bu 28 CPU testi; veri zaman sırasını, koordinatları, geometriyi, veri ayrımını ve normalizasyonu denetler. GPU simülasyonu veya model eğitimi yerine geçmez. GitHub Actions aynı kontrolleri çalıştırır.
+These suites passed 66 local tests. GitHub Actions runs the same seven suites. GPU physics and model behaviour have separate recorded validations.
 
-## Kullanılan ortam ve kapsam
+## Research scope
 
-| İş | Doğrulanmış ortam |
-| --- | --- |
-| UR5 simülasyonu | Isaac Lab 2.3.0 / Isaac Sim 5.1.0, Singularity 4.3.2, Tesla T4 |
-| Hazır VLA referansı | OpenVLA-OFT + LIBERO-10, NVIDIA A40 |
-| UR5 veri hattı | 1.800 eylem / 1.812 görüntü; 1.144 eğitim / 286 doğrulama chunk'ı |
+The primary simulation campaign uses Isaac Lab 2.3.0 and Isaac Sim 5.1.0. A separate aligned Isaac Sim 6.2 reference was recorded on VALAR on 27 November. Pretrained OpenVLA-OFT inference uses the existing A40 environment.
 
-Container, model ağırlıkları, Python ortamları, ham bölüm klasörleri ve TFDS çıktıları Git'e eklenmez. Tam veri mevcut yerel/HPC çalışma alanında korunur. Parolalar, VPN/SSH hesap bilgileri ve kişisel öğrenme notları bu depoya dahil değildir.
-
-UR5 görevinde pim bileğe sabittir; kavrama öğrenilmez. Uzman simülatörün gerçek delik pozunu kullanır; bu bilgi model girdisine girmez. Ham temas sinyali kalibre edilmiş kuvvet/wrench doğrulaması sayılmaz. A40 üzerindeki UR5 tekrar koşusu, Isaac Sim 6.2.0 uyumluluğu ve gerçek robot doğrulaması henüz yapılmadı.
-
-## Kaynak projeler
+The peg is fixed to the UR5 wrist. The tool mount was calibrated to point downward at the initial pose, with physical flange alignment still to be resolved for the laboratory setup. Raw normal contact vectors and raw wrist reactions retain their respective interpretation limits. Physical UR5 calibration and experiments follow the simulation phase.
 
 [Isaac Lab](https://github.com/isaac-sim/IsaacLab) · [OpenVLA-OFT](https://github.com/moojink/openvla-oft) · [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO)
 
-Üçüncü taraf yazılım, model ve varlıklar kendi lisanslarına tabidir. Bu araştırma deposuna ayrıca bir açık kaynak lisansı atanmadı.
+Third-party software, weights and robot assets retain their own licences.

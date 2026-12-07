@@ -1,0 +1,26 @@
+{
+  "scenario": "aligned",
+  "frame_count": 150,
+  "observation_count": 151,
+  "task_success": true,
+  "expected_task_success": true,
+  "longest_success_streak": 24,
+  "final_success_streak": 24,
+  "max_insertion_depth_m": 0.02002512204647064,
+  "final_metrics": {
+    "depth_m": 0.019999670863151547,
+    "tip_lateral_error_m": 1.3754546685051085e-06,
+    "entry_lateral_error_m": 1.248380406426875e-06,
+    "axis_tilt_deg": 0.039564677618770645,
+    "occupied_radius_m": 0.004001376408342806,
+    "within_bore": true,
+    "instant_success": true
+  },
+  "commanded_final_depth_m": 0.02,
+  "contact_control_steps": 0,
+  "peak_contact_normal_force_n_raw": 0.0,
+  "contact_wrench_validated": false,
+  "gravity_compensation_peak_nm": 27.99333953857422,
+  "gravity_compensation_clipped_steps": 0,
+  "validation_passed": true
+}

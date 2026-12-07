@@ -23,3 +23,11 @@ jobs:
           PYTHONPATH: ur5-pilot
       - name: Training-only normalization
         run: python -m unittest discover -s data-adapter -p 'test_*.py' -v
+      - name: Larger-angle protocol
+        run: python -m unittest discover -s angle-study -p 'test_*.py' -v
+      - name: Current rigid data and replay checks
+        run: python -m unittest discover -s week4/rigid-insertion -p 'test_*.py' -v
+      - name: Current normalization checks
+        run: python -m unittest discover -s week4/data-adapter -p 'test_*.py' -v
+      - name: Explicit soft mesh and penetration geometry
+        run: python -m unittest discover -s soft-contact-week4 -p 'test_*.py' -v

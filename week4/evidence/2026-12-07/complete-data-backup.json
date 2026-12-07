@@ -1,0 +1,9 @@
+{
+  "archive": "/home/hpc-mkaraman/research-backups/week4-complete-2160646.tar.gz",
+  "bytes": 1428753911,
+  "sha256": "99269fdd8b8c34d14eb7eaf89d6a80ef679bbc70e4d0479a63a87a8c6c9b6d2a",
+  "gzip_crc_verified": true,
+  "tar_listing_verified": true,
+  "raw_angle_and_soft_runs_included": true,
+  "runtime_dependencies_excluded": true
+}

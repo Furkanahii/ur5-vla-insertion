@@ -1,4 +1,9 @@
-# Başlatılan işlerin kapanış envanteri
+# Çalışmaların durum kaydı
+
+7 Aralık güncel denetimi ve açık araştırma işleri [durum sayfasında](docs/STATUS_TR.md), yeni rijit kaynak ve yeniden üretim adımları [4. hafta paketinde](week4/README.md) bulunur.
+
+Aşağıdaki 15 Kasım kaydı, o tarihteki teslimin tarihsel envanteridir.
+
 
 15 Kasım 2026'da ikinci hafta kapsamı için kontrol edildi. Tamamlanmış küçük pilot ile henüz başlanmamış araştırma aşaması ayrı kaydedilir. Tarihsel başarısız tanılar korunur; kabul edilmiş nihai çıktıların yerine kullanılmaz.
 

@@ -1,0 +1,481 @@
+{
+  "purpose": "exploratory protocol comparison, not training or statistical evaluation",
+  "cases": [
+    {
+      "id": "prealign_x_+0",
+      "protocol": "prealign",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "pilot",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2088847",
+      "task_success": true
+    },
+    {
+      "id": "prealign_x_-5",
+      "protocol": "prealign",
+      "rotvec_x_deg": -5,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102356",
+      "task_success": true
+    },
+    {
+      "id": "prealign_x_+5",
+      "protocol": "prealign",
+      "rotvec_x_deg": 5,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "pilot",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2088850",
+      "task_success": true
+    },
+    {
+      "id": "prealign_x_-10",
+      "protocol": "prealign",
+      "rotvec_x_deg": -10,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102376",
+      "task_success": true
+    },
+    {
+      "id": "prealign_x_+10",
+      "protocol": "prealign",
+      "rotvec_x_deg": 10,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2088861",
+      "task_success": true
+    },
+    {
+      "id": "prealign_x_-15",
+      "protocol": "prealign",
+      "rotvec_x_deg": -15,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102392",
+      "task_success": true
+    },
+    {
+      "id": "prealign_x_+15",
+      "protocol": "prealign",
+      "rotvec_x_deg": 15,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2088873",
+      "task_success": true
+    },
+    {
+      "id": "prealign_y_-5",
+      "protocol": "prealign",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": -5,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102362",
+      "task_success": true
+    },
+    {
+      "id": "prealign_y_+5",
+      "protocol": "prealign",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": 5,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102357",
+      "task_success": true
+    },
+    {
+      "id": "prealign_y_-10",
+      "protocol": "prealign",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": -10,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102380",
+      "task_success": true
+    },
+    {
+      "id": "prealign_y_+10",
+      "protocol": "prealign",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": 10,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102377",
+      "task_success": true
+    },
+    {
+      "id": "prealign_y_-15",
+      "protocol": "prealign",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": -15,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102348",
+      "task_success": true
+    },
+    {
+      "id": "prealign_y_+15",
+      "protocol": "prealign",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": 15,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102394",
+      "task_success": true
+    },
+    {
+      "id": "hold_tilt_x_+0",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "pilot",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102351",
+      "task_success": true
+    },
+    {
+      "id": "hold_tilt_x_-5",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": -5,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102352",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_x_+5",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": 5,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "pilot",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2088855",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_x_-10",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": -10,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102371",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_x_+10",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": 10,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102370",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_x_-15",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": -15,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102382",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_x_+15",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": 15,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102381",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_y_-5",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": -5,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102355",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_y_+5",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": 5,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102354",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_y_-10",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": -10,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102375",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_y_+10",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": 10,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102374",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_y_-15",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": -15,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102385",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_y_+15",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": 15,
+      "status": "completed_audited",
+      "phase": "conditional_expansion",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102384",
+      "task_success": false
+    },
+    {
+      "id": "prealign_x_-20",
+      "protocol": "prealign",
+      "rotvec_x_deg": -20,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "high_angle_extension",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102395",
+      "task_success": true
+    },
+    {
+      "id": "prealign_x_+20",
+      "protocol": "prealign",
+      "rotvec_x_deg": 20,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "high_angle_extension",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102346",
+      "task_success": true
+    },
+    {
+      "id": "prealign_y_-20",
+      "protocol": "prealign",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": -20,
+      "status": "completed_audited",
+      "phase": "high_angle_extension",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102350",
+      "task_success": true
+    },
+    {
+      "id": "prealign_y_+20",
+      "protocol": "prealign",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": 20,
+      "status": "completed_audited",
+      "phase": "high_angle_extension",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102417",
+      "task_success": true
+    },
+    {
+      "id": "hold_tilt_x_-20",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": -20,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "high_angle_extension",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102363",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_x_+20",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": 20,
+      "rotvec_y_deg": 0,
+      "status": "completed_audited",
+      "phase": "high_angle_extension",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102361",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_y_-20",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": -20,
+      "status": "completed_audited",
+      "phase": "high_angle_extension",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102379",
+      "task_success": false
+    },
+    {
+      "id": "hold_tilt_y_+20",
+      "protocol": "hold_tilt",
+      "rotvec_x_deg": 0,
+      "rotvec_y_deg": 20,
+      "status": "completed_audited",
+      "phase": "high_angle_extension",
+      "offset_xy_mm": [
+        0,
+        0
+      ],
+      "run_id": "2102378",
+      "task_success": false
+    }
+  ]
+}

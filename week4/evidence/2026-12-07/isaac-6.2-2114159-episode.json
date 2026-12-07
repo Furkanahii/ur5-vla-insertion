@@ -1,0 +1,139 @@
+{
+  "schema_version": "ur5_episode_v1",
+  "task_id": "ur5_rigid_peg_insertion_v2",
+  "language_instruction": "Insert the peg into the hole.",
+  "exporter_sha256": "bd4b26f3383bf6e16598fc2e90cdd406c278203a02459c687ccc1cde0650f135",
+  "transition_count": 150,
+  "observation_count": 151,
+  "control_hz": 20,
+  "action_names": [
+    "dx_m",
+    "dy_m",
+    "dz_m",
+    "drot_x_rad",
+    "drot_y_rad",
+    "drot_z_rad",
+    "fixed_tool_command"
+  ],
+  "action_normalized": false,
+  "native_action_chunk_length": 1,
+  "rotation_convention": "base-frame rotvec, q_target = q_delta * q_observed, wxyz quaternions",
+  "proprio_names": [
+    "tcp_x_m",
+    "tcp_y_m",
+    "tcp_z_m",
+    "tcp_rx_rad",
+    "tcp_ry_rad",
+    "tcp_rz_rad",
+    "fixed_gripper_0",
+    "fixed_gripper_1"
+  ],
+  "joint_names": [
+    "shoulder_pan_joint",
+    "shoulder_lift_joint",
+    "elbow_joint",
+    "wrist_1_joint",
+    "wrist_2_joint",
+    "wrist_3_joint"
+  ],
+  "base_pose_world_m_wxyz": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "split": "geometry_validation_only",
+  "scenario_id": null,
+  "manifest_sha256": null,
+  "normalization": {
+    "fit_on": "training insertion episodes only",
+    "action_normalization_mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "statistics_fitted": false
+  },
+  "tool": {
+    "kind": "fixed_massive_peg",
+    "controlled_link": "PegTool",
+    "tcp_offset_tool_m": [
+      0,
+      0,
+      0.072
+    ],
+    "tcp_offset_m_wxyz": [
+      0,
+      0,
+      0.072,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "axis_convention": "Tool body +Z points down shaft; TCP +Z points toward wrist.",
+    "mount_quaternion_wxyz": [
+      -0.6831960415497119,
+      -0.18178356581036187,
+      -0.18232769663907344,
+      0.6833407020296421
+    ],
+    "mass_properties": {
+      "mass_kg": 0.06586788821222504,
+      "center_of_mass_tool_m": [
+        0,
+        0,
+        0.018857142857142857
+      ],
+      "diagonal_inertia_kg_m2": [
+        2.8782922906125766e-05,
+        2.8782922906125766e-05,
+        3.2369362207150593e-06
+      ]
+    }
+  },
+  "camera": {
+    "camera_intrinsics": [
+      [
+        916.2490844726562,
+        0.0,
+        320.0
+      ],
+      [
+        0.0,
+        916.2490844726562,
+        240.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "camera_position_world_m": [
+      0.8199999928474426,
+      0.4000000059604645,
+      0.4300000071525574
+    ],
+    "camera_orientation_ros_wxyz": [
+      0.17842885851860046,
+      -0.3190985918045044,
+      -0.8123944401741028,
+      0.45426270365715027
+    ]
+  },
+  "robot_gravity_disabled": false,
+  "gravity_compensation": true,
+  "expert_uses_ground_truth": true,
+  "eligible_for_insertion_dataset": false,
+  "eligible_for_insertion_training": false,
+  "exclusion_reason": "Physics validation or failed episode; excluded from dataset.",
+  "contact_wrench_validated": false
+}
