@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-12-07T19:45:02.253894+00:00",
+  "repository_commit": "7b59a1c8de5f4b08aa5e368ff6653409dece9d9b",
+  "clean_checkout": true,
+  "openvla_oft_commit": "e4287e94541f459edc4feabc4e181f537cd569a8",
+  "python": "3.10.14 | packaged by conda-forge | (main, Mar 20 2024, 12:45:18) [GCC 12.3.0]",
+  "pip_check": "No broken requirements found.",
+  "dataset": "/scratch/hpc-mkaraman/vla-hpc/week4-canonical/builds/2160626",
+  "manifest_sha256": "92c906c40261a90651ed609ff0da300456491e220afcc63bc225d771a6e77483",
+  "train_statistics_sha256": "bd466161d8b010d97cccdf06ecdd0b7119f973336c331bfffd3356a93633b535",
+  "manifest_file_sha256": "98e6cef234314a0bc88615393ded9d3cef48482bcb76f7efaa33a1a1b0c1b9b6",
+  "checkpoint_snapshot": "95220f9a3421a7ff12d4218e73d09ade830fa9a3",
+  "cached_weight_shards_present": 4,
+  "checkpoint_weights_cryptographically_rehashed": false,
+  "isaac_container_present": true,
+  "isaac_container_bytes": 8341860352,
+  "simulation_launched": false,
+  "model_weights_loaded": false,
+  "training_started": false,
+  "adapter": {
+    "passed": true,
+    "manifest_sha256": "92c906c40261a90651ed609ff0da300456491e220afcc63bc225d771a6e77483",
+    "split_episode_counts": {
+      "train": 8,
+      "validation": 2,
+      "test": 2
+    },
+    "tfds_observations_verified_pixel_for_pixel": 1812,
+    "native_actions_verified": 1800,
+    "chunks_verified_against_native_actions": {
+      "train": 1144,
+      "validation": 286
+    },
+    "chunk_tail_policy": "Discard final 7 start indices; no chunk crosses an episode; terminal placeholder excluded.",
+    "upstream_training_batch_shapes": {
+      "pixel_values": [
+        2,
+        6,
+        224,
+        224
+      ],
+      "proprio": [
+        2,
+        8
+      ],
+      "input_ids": [
+        2,
+        80
+      ],
+      "attention_mask": [
+        2,
+        80
+      ],
+      "labels": [
+        2,
+        80
+      ],
+      "actions": [
+        2,
+        8,
+        7
+      ]
+    },
+    "supervised_action_tokens_per_example": [
+      56,
+      56
+    ],
+    "statistics_unchanged_after_validation": true,
+    "profile": {
+      "task": "ur5_rigid_peg_insertion_v2",
+      "action_dim": 7,
+      "proprio_dim": 8,
+      "action_chunk_length": 8,
+      "normalization": "bounds_q99",
+      "num_images_in_input": 1,
+      "use_proprio": true,
+      "action_convention": "base-frame translation and left-multiplied rotation vector deltas; fixed tool command zero"
+    },
+    "model_weights_loaded": false,
+    "training_started": false
+  }
+}

@@ -13,6 +13,7 @@ Bu dosya paylaşılan Git deposunda sürümlenir. Yeni iş başlatmadan kapsam v
 | W4-02 | Teknik olarak tamam | 12 rijit gösterim, 12 bağımsız replay, açık/kenar/kapalı fizik kontrolleri. Yeniden denetim `2160583` |
 | W4-03 | Teknik olarak tamam | Donmuş 8/2/2 ayrımı, eğitimden normalizasyon, RLDS/TFDS ve gerçek processor/collator doğrulaması. Yeni yapım `2160626` |
 | W4-04 | Teknik olarak tamam | 34 açı koşulu, 11.546 ham görüntü yeniden denetimi `2160637`, kalıcı yedek `2160646` |
+| W4-05 | Teknik olarak tamam | GitHub yayını ve temiz klondan 5. hafta devri. 23 kaynak eşleşti, 66 CPU testi geçti, VALAR native batch işi `2161587` tamamlandı |
 | SOFT-01 | Fizik doğrulaması açık | Girişim, ağ ters dönmesi, tekrarlanabilirlik, kuvvet erişimi ve malzeme kalibrasyonu. Planın izin verdiği biçimde rijit ana hat devam edebilir |
 | TRAIN-01 | 5–6. hafta, başlanmadı | Gösterim kapsamını genişletme ve yeni sürümlü ayrım, `UR5RLDSDataset` eğitim girişine bağlama, ilk fine-tuning ve öğrenilmiş UR5 kapalı çevrim. Başlangıç `week4/HANDOFF_WEEK5.md` |
 

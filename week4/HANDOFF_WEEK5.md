@@ -8,6 +8,12 @@ Rijit görev, uzman gösterimleri, replay ve model veri adaptörü hazır. Öğr
 
 Yumuşak temas yapılabilirlik deneyi ve raporu tamamlandı. Fizik kalite kapısı geçmedi. [Asıl plan](../project-plan-source.txt), bu durumda engeli raporlayarak rijit VLA hattıyla devam etmeyi açıkça öngörüyor.
 
+## Devir doğrulaması
+
+7 Aralıkta GitHub’dan yeni klon alındı. Yedi grupta 66 CPU testi temiz klonda ve [GitHub Actions üzerinde](https://github.com/Furkanahii/ur5-vla-insertion/actions/runs/47902309415) geçti. VALAR’daki temiz klon denetimi `2161587`, `7b59a1c8de5f4b08aa5e368ff6653409dece9d9b` kaynak commit’iyle tamamlandı. 1.812 gözlem piksel piksel, 1.800 eylem, 1.144 eğitim ve 286 doğrulama chunk’ı ile gerçek processor/collator batch’i geçti. 23 güncel görev/adaptör kaynak dosyası canonical veri yapımının kaynağıyla birebir eşleşti.
+
+[Makine tarafından üretilen devir kanıtı](evidence/2026-12-07/handoff-valar-2161587.json) model ağırlığı yüklenmediğini, eğitim başlamadığını ve simülasyon yeniden başlatılmadığını da kaydeder. Mevcut hesabın dosya/ortam erişimi sınandı. Başka bir kullanıcının erişimi bu sonuçtan çıkarılamaz.
+
 ## 3–4. hafta kapsamının karşılığı
 
 | Plandaki iş | Tamamlanan çıktı ve kanıt | Kalan sınır |
@@ -38,6 +44,7 @@ Bu belgedeki göreli kod yolları `week4/` içindedir. Depo kökündeki `rigid-i
 | `data-adapter/smoke_adapter.py` | Ham kayıtla piksel/eylem/chunk ve gerçek batch karşılaştırması |
 | `build_adapter.slurm` | Yeni bir 12 gösterimli diziden ayrı TFDS yapımı |
 | `check_handoff.slurm`, `check_handoff.py` | Temiz klondan mevcut veriyi ve gerçek yükleyici batch’ini tekrar doğrulama |
+| `archive_data.slurm` | 7 Aralık tarihli veri yedeğini üreten, mevcut scratch yollarına bağlı arşivleme betiği |
 
 ## VALAR dosyaları ve sürümler
 

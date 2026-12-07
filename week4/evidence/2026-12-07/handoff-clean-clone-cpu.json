@@ -1,0 +1,43 @@
+{
+  "repository_commit": "4f3caa8e91eaef0660319b86245da5e04732f626",
+  "fresh_public_github_clone": true,
+  "tests": 66,
+  "suites": [
+    {
+      "suite": "ur5-pilot",
+      "tests": 14,
+      "passed": true
+    },
+    {
+      "suite": "rigid-insertion",
+      "tests": 11,
+      "passed": true
+    },
+    {
+      "suite": "data-adapter",
+      "tests": 3,
+      "passed": true
+    },
+    {
+      "suite": "angle-study",
+      "tests": 7,
+      "passed": true
+    },
+    {
+      "suite": "week4/rigid-insertion",
+      "tests": 24,
+      "passed": true
+    },
+    {
+      "suite": "week4/data-adapter",
+      "tests": 3,
+      "passed": true
+    },
+    {
+      "suite": "soft-contact-week4",
+      "tests": 4,
+      "passed": true
+    }
+  ],
+  "clean_after_tests": true
+}

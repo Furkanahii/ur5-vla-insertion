@@ -13,6 +13,7 @@ Rijit görev ve veri hattı teknik kontrolleri tamamlandı. 4. haftanın ayrı y
 | Büyük açılar | 34 kayıt ve VALAR’daki 11.546 ham görüntü doğrulandı, yerel sunum klasöründe 53 MP4 çözüldü |
 | Yumuşak temas | 16 matris koşulu ve 5 ek deneme tamamlandı, kararlılık/tekrar/girişim sınırları raporlandı |
 | Kaynak testleri | Yedi ana test grubunda 66 CPU testi geçti |
+| 5. hafta teknik devri | Temiz GitHub klonu, 23 kaynak hash eşleşmesi, VALAR gerçek batch denetimi 2161587 geçti. Başlangıç rehberi `week4/HANDOFF_WEEK5.md` |
 | Öğrenilmiş UR5 politikası | Fine-tuning ve kapalı çevrim değerlendirme 5-6. hafta aşamasında |
 | Fiziksel UR5 | Flanş/tool ve kamera kalibrasyonu ile laboratuvar denemeleri sonraki aşamada |
 
