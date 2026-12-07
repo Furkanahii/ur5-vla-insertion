@@ -2,6 +2,8 @@
 
 7 Aralık kaynakları için [4. hafta paketi](../week4/README.md), [yumuşak yapılabilirlik](../week4/SOFT_FEASIBILITY.md), [büyük açı kaynakları](../angle-study/README.md) ve [durum sayfası](STATUS_TR.md) kullanılabilir.
 
+Yeni sorumlu için [5. hafta teknik devri](../week4/HANDOFF_WEEK5.md), [yerçekimi paneli](../gravity-lab/README.md) ve [deneysel keşif araçları](../interactive-lab/README_TR.md) eklenmiştir. Kişisel toplantı hazırlığı bu haritanın ve deponun dışındadır.
+
 Aşağıdaki bölüm 17 Kasım tesliminin tarihsel dosya haritasıdır.
 
 # Dosya haritası

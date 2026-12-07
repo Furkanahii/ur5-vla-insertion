@@ -9,8 +9,12 @@ Bu dosya paylaşılan Git deposunda sürümlenir. Yeni iş başlatmadan kapsam v
 | W2-03 | Teknik olarak tamam | Ortak şema ve delta replay; `2025475`, 14 test |
 | W2-04 | Teknik olarak tamam | Kurulum/kayıt doğrulayıcıları ve sürümlü teslim |
 | TEAM-01 | Öğrenci incelemesi bekliyor | Furkan ve Maho, teslim rehberindeki beş maddeyi birlikte okuyup tarih ve not ekleyecek |
-| W4-01 | Başlatılmadı | Ayrı rijit–yumuşak temas yapılabilirlik deneyi ve kararlılık raporu |
-| TRAIN-01 | Başlatılmadı | Daha geniş veri kapsamı, UR5 eğitim girişi ve ilk öğrenilmiş kapalı çevrim denemesi |
+| W4-01 | Deney ve rapor tamam | 16 koşul ve 5 ek yumuşak temas denemesi. Fizik kalite kapısı geçmedi. Kanıt ve açık sınırlar `week4/SOFT_FEASIBILITY.md` içinde |
+| W4-02 | Teknik olarak tamam | 12 rijit gösterim, 12 bağımsız replay, açık/kenar/kapalı fizik kontrolleri. Yeniden denetim `2160583` |
+| W4-03 | Teknik olarak tamam | Donmuş 8/2/2 ayrımı, eğitimden normalizasyon, RLDS/TFDS ve gerçek processor/collator doğrulaması. Yeni yapım `2160626` |
+| W4-04 | Teknik olarak tamam | 34 açı koşulu, 11.546 ham görüntü yeniden denetimi `2160637`, kalıcı yedek `2160646` |
+| SOFT-01 | Fizik doğrulaması açık | Girişim, ağ ters dönmesi, tekrarlanabilirlik, kuvvet erişimi ve malzeme kalibrasyonu. Planın izin verdiği biçimde rijit ana hat devam edebilir |
+| TRAIN-01 | 5–6. hafta, başlanmadı | Gösterim kapsamını genişletme ve yeni sürümlü ayrım, `UR5RLDSDataset` eğitim girişine bağlama, ilk fine-tuning ve öğrenilmiş UR5 kapalı çevrim. Başlangıç `week4/HANDOFF_WEEK5.md` |
 
 ## TEAM-01 inceleme notu
 

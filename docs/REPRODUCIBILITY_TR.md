@@ -1,5 +1,7 @@
 # Tekrar üretim
 
+7 Aralık güncel kaynak, veri ve temiz klon doğrulaması için [5. hafta teknik devri](../week4/HANDOFF_WEEK5.md) kullanılır. Aşağıdaki pilot bilgilerinin kapsamı tarihseldir.
+
 ## Üç ayrı kontrol seviyesi
 
 1. **CPU testleri:** GitHub klonunda README komutlarıyla çalışır. GPU, model ve ham veri gerektirmez.
@@ -12,7 +14,7 @@
 - UR5 referans işleri: Tesla T4; 4 CPU, 32 GiB RAM isteği.
 - OpenVLA-OFT / LIBERO referansı: A40; aynı UR5 görevine aktarılmış politika değildir.
 - Sabit container digest'i ve kaynak sürümleri teslim rehberinde kayıtlıdır.
-- A40 için UR5 başlatma komutu belgelenmiştir; bu cihazda yeni UR5 koşusu yapılmış sayılmaz. Isaac Sim 6.2.0 uyumluluğu test edilmedi.
+- Tarihsel pilot T4 kayıtlarını korur. Daha sonraki A40 deneyleri ve 27 Kasım ayrı Isaac Sim 6.2 referansı [güncel durum belgesinde](STATUS_TR.md) ayrılmıştır.
 
 ## Tam veriyi nerede tutuyoruz?
 

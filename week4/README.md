@@ -2,6 +2,8 @@
 
 The original plan assigns weeks 3-4 to the rigid UR5 insertion scene, Cartesian expert, synchronized episode logging, replayable demonstrations, episode schema, OpenVLA adapter and a separate rigid-soft contact feasibility report.
 
+Start from the [week 5 technical handoff](HANDOFF_WEEK5.md) for exact current VALAR paths, the clean-checkout data-loader check, backup recovery and the remaining training/policy implementation tasks. [Experiment recordings](EXPERIMENT_MEDIA.md) contain technical measurements and selected videos.
+
 ## Verified rigid pipeline
 
 The 25 November source snapshot is in `rigid-insertion/`. It records raw normal contact and raw wrist reaction data in evaluation fields, and supports independent delta-action replay. `data-adapter/` contains the corresponding adapter that explicitly excludes replay runs from demonstration training.

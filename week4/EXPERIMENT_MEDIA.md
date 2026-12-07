@@ -1,4 +1,4 @@
-# Deney videolarını sunarken
+# Deney kayıtları ve ölçüm kataloğu
 
 [+20 derece X, iki strateji](media/rigid_plus20deg_X_prealign_vs_hold_tilt.mp4), [yumuşak merkez kontrolü](media/soft_center_120Hz_coarse_control_2160592_0.mp4), [yumuşak 3 mm kayma ve ağ karşılaştırması](media/soft_offset3mm_120Hz_coarse_vs_fine_quality_limits.mp4), [yumuşak 1 mm hafif temas](media/soft_offset1mm_240Hz_fine_contact_accuracy_pending_2160635_7.mp4)
 
@@ -8,7 +8,7 @@ Yumuşak videolarda kinematik pim kullanılıyor. Ağ ters dönmesi ve geometrik
 
 ## Büyük açı koşulları
 
-Tüm ham PNG kayıtları VALAR’da yeniden kontrol edildi. Çalışma alanındaki sunum-videolari klasörü her koşulun ayrı videosunu içeriyor. Buradaki media klasörü sunumda öne çıkan kayıtları içeriyor.
+Tüm ham PNG kayıtları VALAR’da yeniden kontrol edildi. Her koşulun ayrı videosu [34 koşulluk video kataloğunda](../angle-study/media/conditions/README.md) bulunur. Ham kareler VALAR’daki açı arşivindedir. Buradaki media klasörü seçilmiş teknik karşılaştırma kayıtlarını içerir. [10 LIBERO referans kaydı](../audit/2026-11-15/libero-10/README.md) ve [üç yerçekimi modu](../gravity-lab/README.md) ayrıca erişilebilir.
 
 | Koşu | X / Y derece | Strateji | Son derinlik mm | Ham net normal tepe N | Görev sonucu |
 | --- | --- | --- | ---: | ---: | --- |

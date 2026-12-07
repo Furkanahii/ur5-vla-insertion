@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UR5 yerçekimi laboratuvarı</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#102027;color:#edf5f5;font:16px/1.55 system-ui,sans-serif}main{max-width:1060px;margin:auto;padding:24px}h1{font-size:clamp(25px,5vw,40px);line-height:1.1}h2{font-size:21px}p{max-width:76ch}.muted{color:#b6cdd1}.panel{background:#1a3039;border:1px solid #32505b;border-radius:12px;padding:18px;margin:18px 0}button,select{font:inherit;border:1px solid #63818b;color:#f5fbfc;background:#24414c;border-radius:8px;padding:8px 12px;cursor:pointer}button:disabled{opacity:.44;cursor:wait}button[aria-pressed=true]{background:#a4e4ce;color:#142e33;border-color:#a4e4ce}.controls{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 13px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}video,img{background:#081417;display:block;width:100%;border-radius:7px}.readings{display:flex;flex-wrap:wrap;gap:12px;font-variant-numeric:tabular-nums}.readings span{background:#253e47;padding:8px 12px;border-radius:7px}canvas{width:100%;height:230px;background:#12242a;border-radius:7px}input[type=range]{width:100%}.accent{color:#afe6d2}a{color:#afe6d2}@media(max-width:760px){main{padding:13px}.grid{grid-template-columns:1fr}.panel{padding:12px}}
+</style></head><body><main>
+<h1>UR5 yerçekimi laboratuvarı</h1>
+<p class="muted">Bileğin robot tabanına göre Z konumunu izle. Pilotun hedef hareketi +X yönünde 30 mm.</p>
+<section class="panel"><h2>Canlı Isaac Lab kontrolü</h2>
+<p id="live-status" role="status">VALAR bağlantısı kontrol ediliyor…</p>
+<div class="controls">
+<button data-command="on">Yerçekimi açık</button><button data-command="off">Yerçekimi kapalı</button><button data-command="comp">Açık + tork telafisi</button>
+<button id="status">Durumu kontrol et</button></div>
+<p class="muted">Mod seçmek sahneyi sıfırlar. Isınmaya basarak fizik adımlarını elle ilerlet. Sonra +X, −X veya IK sabit hedef komutu ver.</p>
+<div class="controls"><button data-command="reset">Sıfırla</button><button data-command="warmup">Isınmayı ilerlet (0,20 s)</button>
+<button data-command="joint_hold">Eklemleri tut (1 s)</button><button data-command="plus_x">+X 30 mm</button><button data-command="minus_x">−X 30 mm</button><button data-command="ik_hold">IK ile sabit hedef (2,50 s)</button></div>
+<div class="grid"><img id="camera" hidden alt="Canlı Isaac Sim kamera karesi"><canvas id="live-chart" role="img" aria-label="Manuel deneyde ölçülen ve hedeflenen bilek Z konumu"></canvas></div>
+<div class="readings" id="live-readings"></div>
+</section>
+<section class="panel"><h2>Kaydedilmiş deneyleri kare kare incele</h2>
+<video src="/gravity.mp4" controls playsinline preload="metadata"></video>
+<p class="muted">Üç video paneli gerçek kamera kayıtlarından. Video yarı hızda. Isınma, kayıttaki iki ölçüm uç değeriyle gösteriliyor.</p>
+<label for="case">Koşu</label> <select id="case"></select>
+<div class="controls"><button id="before">Isınma öncesi</button><button id="after">Isınma sonu</button><button id="finish">Hareket sonu</button></div>
+<label for="frame">Kayıt adımı ve Z konumu</label><input type="range" id="frame" min="0" max="51" value="51" step="1">
+<div class="readings" id="offline-readings"></div>
+<canvas id="offline-chart" role="img" aria-label="Önceki deneyde ölçülen ve hedeflenen bilek Z konumu"></canvas>
+<p><span class="accent">Yeşil</span> ölçülen Z. <span style="color:#ffd08e">Sarı kesikli</span> hedef Z. Soldaki kesikli yeşil, ısınmanın yalnız iki bilinen uç değerini birleştirir.</p>
+</section>
+</main><script>
+const el=id=>document.getElementById(id);
+function mm(value){return value==null?'—':value.toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})+' mm'}
+function metrics(node,values){
+ node.replaceChildren(...values.map(([label,value])=>{const item=document.createElement('span');item.textContent=label+' '+value;return item;}));
+}
+function chart(node,rows,index,endpointOnly=false){
+ const width=Math.max(280,node.clientWidth), height=230, dpr=window.devicePixelRatio||1;
+ node.width=width*dpr;node.height=height*dpr;const c=node.getContext('2d');c.scale(dpr,dpr);
+ const l=48,r=width-16,top=18,bottom=196;
+ let times=rows.map(v=>v.t), zs=rows.flatMap(v=>[v.z,v.target_z].filter(Number.isFinite));
+ const low=Math.min(195,...zs)-2, high=Math.max(260,...zs)+2, end=Math.max(0.2,...times);
+ const x=t=>l+(r-l)*t/end, y=z=>bottom-(bottom-top)*(z-low)/(high-low);
+ c.font='12px system-ui';c.textAlign='right';c.fillStyle='#bdd5d8';c.strokeStyle='#38545a';c.lineWidth=1;
+ for(let z=Math.ceil(low/10)*10;z<=high;z+=10){c.beginPath();c.moveTo(l,y(z));c.lineTo(r,y(z));c.stroke();c.fillText(z,l-5,y(z)+4)}
+ c.textAlign='left';c.fillText('Z (mm)',6,13);c.fillText('Fizik zamanı (s)',l,217);c.textAlign='right';c.fillText(end.toFixed(2),r,217);
+ function draw(key,color,dash,start=0,stop=rows.length) {
+  c.beginPath();c.strokeStyle=color;c.lineWidth=2;c.setLineDash(dash);let first=true;
+  for(const v of rows.slice(start,stop))if(Number.isFinite(v[key])){if(first)c.moveTo(x(v.t),y(v[key]));else c.lineTo(x(v.t),y(v[key]));first=false}
+  c.stroke();c.setLineDash([]);
+ }
+ draw('z','#a4e4ce',[],endpointOnly?1:0);
+ if(endpointOnly)draw('z','#a4e4ce',[3,4],0,2);
+ draw('target_z','#ffd08e',[5,4]);const row=rows[index];
+ if(row){c.fillStyle='#ecfff7';c.beginPath();c.arc(x(row.t),y(row.z),4,0,7);c.fill();}
+}
+let liveValues, records;
+function renderLive(){if(liveValues)chart(el('live-chart'),liveValues.history,liveValues.history.length-1)}
+async function live(command){
+ const buttons=[...document.querySelectorAll('[data-command]'),el('status')];buttons.forEach(b=>b.disabled=true);
+ el('live-status').textContent=command?'Fizik adımları hesaplanıyor…':'VALAR bağlantısı kontrol ediliyor…';
+ try {
+  const response=await fetch(command?'/live/'+command:'/live',command?{method:'POST',headers:{'X-Gravity-Lab':'manual'}}:{});
+  const value=await response.json();
+  if(value.error){el('live-status').textContent=value.error;return}
+  liveValues=value;
+  const modes={on:'Yerçekimi açık, telafi yok',off:'Yerçekimi kapalı',comp:'Yerçekimi açık ve tork telafili'};
+  el('live-status').textContent=modes[value.mode]+' · VALAR işi '+value.job;
+  document.querySelectorAll('[data-command]').forEach(b=>{if (['on','off','comp'].includes(b.dataset.command))b.setAttribute('aria-pressed',b.dataset.command===value.mode?'true':'false')});
+  el('camera').src='data:image/jpeg;base64,'+value.image;el('camera').hidden=false;
+  metrics(el('live-readings'),[['Başlangıç Z',mm(value.baseline_mm[2])],['Şimdiki Z',mm(value.xyz_mm[2])],['ΔZ',mm(value.xyz_mm[2]-value.baseline_mm[2])],['Hedef Z',mm(value.target_mm?.[2])],['Şimdiki X',mm(value.xyz_mm[0])]]);
+  renderLive();
+ }catch(e){el('live-status').textContent='Canlı veri alınamadı.'}
+ finally{buttons.forEach(b=>b.disabled=false)}
+}
+function replay(){
+ if(!records)return;
+ const r=records[el('case').value], i=Number(el('frame').value);
+ const rows=[{t:0,z:r.before[2],target_z:null},{t:.2,z:r.initial[2],target_z:r.initial[2]},
+             ...r.samples.map(s=>({...s,t:s.t+.2}))];
+ const sample=rows[i], stage=i===0?'Isınma öncesi':i===1?'Isınma sonu':'Kontrol adımı '+(i-1);
+ metrics(el('offline-readings'),[[stage,''],['Ölçülen Z',mm(sample.z)],['Hedef Z',mm(sample.target_z)],
+   ['İlk poza göre ΔZ',mm(sample.z-r.before[2])],['Isınmadaki düşüş',mm(r.warmup_drop)],
+   ['Hareket sonundaki toplam düşüş',mm(r.total_drop)]]);
+ chart(el('offline-chart'),rows,i,true);
+}
+document.querySelectorAll('[data-command]').forEach(b=>b.addEventListener('click',()=>live(b.dataset.command)));
+el('status').onclick=()=>live();
+el('frame').oninput=replay;el('case').onchange=replay;
+for(const [button,step] of [['before',0],['after',1],['finish',51]])el(button).onclick=()=>{el('frame').value=step;replay()};
+fetch('/records.json').then(r=>r.json()).then(data=>{records=data;el('case').replaceChildren(...Object.entries(data).map(([id,row])=>new Option(row.title,id)));el('case').value='2025274_4';replay()});
+window.addEventListener('resize',()=>{renderLive();replay()});
+live();
+</script></body></html>

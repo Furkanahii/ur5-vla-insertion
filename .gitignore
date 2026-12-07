@@ -16,6 +16,20 @@ __pycache__/
 *.key
 .DS_Store
 private-notes/
+# Personal meeting preparation and local delivery folders
+/output/
+/sunum-videolari/
+/week4-audit-*/
+/week4-handoff-audit-*/
+
+# Local interactive sessions, credentials and downloaded clients
+**/.runtime/
+**/sessions/
+.http-token
+.vnc-auth
+vnc-password
+/interactive-lab/bin/
+*.dmg
 
 /soft-contact-week4/runs/
 /angle-study/runs/
@@ -25,3 +39,4 @@ private-notes/
 /soft-contact-refined/runs/
 /soft-contact-week4/studies/
 /week4/builds/
+/week4/handoff-*.log

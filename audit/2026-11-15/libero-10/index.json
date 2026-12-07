@@ -1,0 +1,82 @@
+[
+  {
+    "episode": 1,
+    "file": "libero10_episode_01_success.mp4",
+    "source_filename": "2026_11_07-21_21_48--openvla_oft--episode=1--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4",
+    "run": "1952021",
+    "sha256": "9df7ec243e0ff2abca5954f5c507ad6705dc0da420eb7008e865fecf4514fec9",
+    "bytes": 148941
+  },
+  {
+    "episode": 2,
+    "file": "libero10_episode_02_success.mp4",
+    "source_filename": "2026_11_07-21_21_48--openvla_oft--episode=2--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4",
+    "run": "1952021",
+    "sha256": "690a633282fdca8054e0a9de85e7f6db1874f3e39330f1d92af898d132f09cd3",
+    "bytes": 134713
+  },
+  {
+    "episode": 3,
+    "file": "libero10_episode_03_success.mp4",
+    "source_filename": "2026_11_07-21_21_48--openvla_oft--episode=3--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+    "run": "1952021",
+    "sha256": "416a40ca145c43f0ca2a855892bb5c764c67f440e2373d52e4db9f9fefdea339",
+    "bytes": 128452
+  },
+  {
+    "episode": 4,
+    "file": "libero10_episode_04_success.mp4",
+    "source_filename": "2026_11_07-21_21_48--openvla_oft--episode=4--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4",
+    "run": "1952021",
+    "sha256": "f37218985dd34db07ff8f8399f274ff9596e4fe1166251a6fe569a9cb39324aa",
+    "bytes": 140855
+  },
+  {
+    "episode": 5,
+    "file": "libero10_episode_05_success.mp4",
+    "source_filename": "2026_11_07-21_21_48--openvla_oft--episode=5--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+    "run": "1952021",
+    "sha256": "aea524e56c01f7c806427b8b456ee5d5d848fc3343e703fa92b9e7a587cafc45",
+    "bytes": 94276
+  },
+  {
+    "episode": 6,
+    "file": "libero10_episode_06_success.mp4",
+    "source_filename": "2026_11_07-21_21_48--openvla_oft--episode=6--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4",
+    "run": "1952021",
+    "sha256": "4d78e8cb6a12af6009ef3ce1f7885d8a83ca570feb67546fc026b005b7a7df0e",
+    "bytes": 66172
+  },
+  {
+    "episode": 7,
+    "file": "libero10_episode_07_success.mp4",
+    "source_filename": "2026_11_07-21_21_48--openvla_oft--episode=7--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+    "run": "1952021",
+    "sha256": "1e19d248c275dc0ff6aab522b4d62c79a1c1d7b563a81257c63b6e1e73ee61c6",
+    "bytes": 147862
+  },
+  {
+    "episode": 8,
+    "file": "libero10_episode_08_success.mp4",
+    "source_filename": "2026_11_07-21_21_48--openvla_oft--episode=8--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4",
+    "run": "1952021",
+    "sha256": "05759573b48b853654d33542ef8b6285699fb9d71910e66c16027d052286d440",
+    "bytes": 117469
+  },
+  {
+    "episode": 9,
+    "file": "libero10_episode_09_success.mp4",
+    "source_filename": "2026_11_07-21_21_48--openvla_oft--episode=9--success=True--task=put_both_moka_pots_on_the_stove.mp4",
+    "run": "1952021",
+    "sha256": "50cf0b5d9951ad92c44327db0411c8a1ad9fa4b04697517c87bcede55dcde1d5",
+    "bytes": 185412
+  },
+  {
+    "episode": 10,
+    "file": "libero10_episode_10_success.mp4",
+    "source_filename": "2026_11_07-21_21_48--openvla_oft--episode=10--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4",
+    "run": "1952021",
+    "sha256": "f5811adfd7ed95de2841b135e7e4a7c86e40187cc4bf6eb19636bf94aea18d5b",
+    "bytes": 128030
+  }
+]

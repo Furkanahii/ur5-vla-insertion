@@ -1,0 +1,796 @@
+[
+  {
+    "file": "00deg_dik_referans_once_hizala_yerlestirme_basarili_kosu_2088847.mp4",
+    "sha256": "8cafe59ea7ac92d3b3ce1c8ee14d5b3b0d87d088cc6b20437887fca497a34321",
+    "bytes": 171732,
+    "run": "2088847",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      0,
+      0,
+      0
+    ],
+    "initial_tilt_deg": 0.0,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.00060963630676,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 250
+  },
+  {
+    "file": "05deg_X_arti_once_hizala_yerlestirme_basarili_kosu_2088850.mp4",
+    "sha256": "8e1d567c92e05f1fb8814353d757e6231016908c2f22866772a5e9b95e2f9f97",
+    "bytes": 205374,
+    "run": "2088850",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      4.999999999999906,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 4.99950013298114,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.000624537467953,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 270
+  },
+  {
+    "file": "05deg_X_arti_egimi_koru_kuvvet_esiginde_durdu_kosu_2088855.mp4",
+    "sha256": "ea7add9d413099f2dec3852b75f9a164a51ecda555889ebf76c7212e3b15ccb7",
+    "bytes": 189631,
+    "run": "2088855",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      4.999999999999906,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 4.99950013298114,
+    "final_tilt_deg": 5.125226600908263,
+    "final_depth_mm": 14.980408430099484,
+    "peak_net_normal_n_raw": 5.733400821685791,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 230,
+    "first_contact": {
+      "step": 200,
+      "time_s": 10.05,
+      "tilt_deg": 5.018817195450574,
+      "depth_mm": 8.721637606620785
+    },
+    "frames": 270
+  },
+  {
+    "file": "10deg_X_arti_once_hizala_yerlestirme_basarili_kosu_2088861.mp4",
+    "sha256": "f52529d665dd57bc574fc019206273e0b90bab7cf9fdf7c92e820c149cf08698",
+    "bytes": 245574,
+    "run": "2088861",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      9.999999999999984,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 9.999657364633126,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.00077354907989,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 320
+  },
+  {
+    "file": "15deg_X_arti_once_hizala_yerlestirme_basarili_kosu_2088873.mp4",
+    "sha256": "22e487f8ede9b3196bcc2ca801e36e4219ce9b21123f5aaec418aada5ef7db60",
+    "bytes": 276800,
+    "run": "2088873",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      15.000000000000027,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 14.9996123140747,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.00053513050079,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 370
+  },
+  {
+    "file": "20deg_X_arti_once_hizala_yerlestirme_basarili_kosu_2102346.mp4",
+    "sha256": "cb02c2c6944e39d2d5714cf255f89273d1a325437b4b3ecc45dda3d4f802620d",
+    "bytes": 314748,
+    "run": "2102346",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      20.000000000000025,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 19.99958269665344,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.000624537467953,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 420
+  },
+  {
+    "file": "15deg_Y_eksi_once_hizala_yerlestirme_basarili_kosu_2102348.mp4",
+    "sha256": "568f99a224bda6df4c2a8a0cdecf7212bf66e113bbc91f1145d1daf6578af110",
+    "bytes": 273559,
+    "run": "2102348",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      0.0,
+      -15.000000000000027,
+      0.0
+    ],
+    "initial_tilt_deg": 15.000083272552658,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.00060963630676,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 371
+  },
+  {
+    "file": "20deg_Y_eksi_once_hizala_yerlestirme_basarili_kosu_2102350.mp4",
+    "sha256": "f67294e3cd51fbed1cb0fe222e2be5ad7b7cb1bef93813d96719f68e656b0217",
+    "bytes": 306451,
+    "run": "2102350",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      0.0,
+      -20.000000000000025,
+      0.0
+    ],
+    "initial_tilt_deg": 20.00001536995502,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.00060963630676,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 421
+  },
+  {
+    "file": "00deg_dik_referans_egimi_koru_yerlestirme_basarili_kosu_2102351.mp4",
+    "sha256": "80aef3d409e3905795f0bf072c786e26c3239ce3d701573b12a7855402f246a9",
+    "bytes": 171727,
+    "run": "2102351",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      0,
+      0,
+      0
+    ],
+    "initial_tilt_deg": 0.0,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.00060963630676,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 250
+  },
+  {
+    "file": "05deg_X_eksi_egimi_koru_kuvvet_esiginde_durdu_kosu_2102352.mp4",
+    "sha256": "83525716de719bb411db9fc0f37473bf4935ac4709cf15a8dc4ce912343cf200",
+    "bytes": 200782,
+    "run": "2102352",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      -4.999999999999906,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 4.9996567318899405,
+    "final_tilt_deg": 5.079608347014059,
+    "final_depth_mm": 15.17817664146423,
+    "peak_net_normal_n_raw": 15.257118225097656,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 231,
+    "first_contact": {
+      "step": 199,
+      "time_s": 10.0,
+      "tilt_deg": 5.029191771753823,
+      "depth_mm": 8.50284385681152
+    },
+    "frames": 270
+  },
+  {
+    "file": "05deg_Y_arti_egimi_koru_kuvvet_esiginde_durdu_kosu_2102354.mp4",
+    "sha256": "3a1ce4ca0300479d01fafcfec890a8a75c8c50d723822881ee2b4e4dfefbeb89",
+    "bytes": 185627,
+    "run": "2102354",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      0.0,
+      4.999999999999906,
+      0.0
+    ],
+    "initial_tilt_deg": 4.999656735032256,
+    "final_tilt_deg": 5.072036020529069,
+    "final_depth_mm": 9.318190693855282,
+    "peak_net_normal_n_raw": 20.55821990966797,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 204,
+    "first_contact": {
+      "step": 198,
+      "time_s": 9.95,
+      "tilt_deg": 5.008261795079142,
+      "depth_mm": 8.279475450515744
+    },
+    "frames": 270
+  },
+  {
+    "file": "05deg_Y_eksi_egimi_koru_kuvvet_esiginde_durdu_kosu_2102355.mp4",
+    "sha256": "69f1dc46fded0e7b7dc240c96743a7c5416508d47e4055dc644abc973dd10458",
+    "bytes": 180733,
+    "run": "2102355",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      0.0,
+      -4.999999999999906,
+      0.0
+    ],
+    "initial_tilt_deg": 4.999969918883452,
+    "final_tilt_deg": 5.098551336922601,
+    "final_depth_mm": 10.239514589309689,
+    "peak_net_normal_n_raw": 15.083601951599121,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 209,
+    "first_contact": {
+      "step": 196,
+      "time_s": 9.85,
+      "tilt_deg": 5.002161194514276,
+      "depth_mm": 7.837954044342038
+    },
+    "frames": 270
+  },
+  {
+    "file": "05deg_X_eksi_once_hizala_yerlestirme_basarili_kosu_2102356.mp4",
+    "sha256": "de711091183b62a7e775a434f097d2e6665dd01f0bb22f38fbaa7b82f3ed96f7",
+    "bytes": 208322,
+    "run": "2102356",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      -4.999999999999906,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 4.9996567318899405,
+    "final_tilt_deg": 0.03956413259460597,
+    "final_depth_mm": 20.000564932823178,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 270
+  },
+  {
+    "file": "05deg_Y_arti_once_hizala_yerlestirme_basarili_kosu_2102357.mp4",
+    "sha256": "21e3f4a4d3f7b6ee3e430cc38574c937dacc6b961930c53cfe6a349f01f0573e",
+    "bytes": 206322,
+    "run": "2102357",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      0.0,
+      4.999999999999906,
+      0.0
+    ],
+    "initial_tilt_deg": 4.999656735032256,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.00060963630676,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 270
+  },
+  {
+    "file": "20deg_X_arti_egimi_koru_kuvvet_esiginde_durdu_kosu_2102361.mp4",
+    "sha256": "9f34946b6ac4609e450ad97b3f6daf9c00cfb1fd3f1f076aea39204b1f1284ba",
+    "bytes": 233548,
+    "run": "2102361",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      20.000000000000025,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 19.99958269665344,
+    "final_tilt_deg": 20.362784318441594,
+    "final_depth_mm": 4.127073168754575,
+    "peak_net_normal_n_raw": 6.0808000564575195,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 347,
+    "first_contact": {
+      "step": 323,
+      "time_s": 16.2,
+      "tilt_deg": 20.138379367073977,
+      "depth_mm": 2.4297713041305515
+    },
+    "frames": 420
+  },
+  {
+    "file": "05deg_Y_eksi_once_hizala_yerlestirme_basarili_kosu_2102362.mp4",
+    "sha256": "51037a42fb132a0bb1daf38be09fac72437e7912f01ed36b5fb024580968ea63",
+    "bytes": 205569,
+    "run": "2102362",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      0.0,
+      -4.999999999999906,
+      0.0
+    ],
+    "initial_tilt_deg": 4.999969918883452,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.00060963630676,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 270
+  },
+  {
+    "file": "20deg_X_eksi_egimi_koru_kuvvet_esiginde_durdu_kosu_2102363.mp4",
+    "sha256": "9af59d94ffe6dd6bfbbce3598c7fc60a5012f6a217361a07b417406c7c1caa01",
+    "bytes": 250814,
+    "run": "2102363",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      -20.000000000000025,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 19.99954336243089,
+    "final_tilt_deg": 20.439859679773274,
+    "final_depth_mm": 3.96381604671478,
+    "peak_net_normal_n_raw": 5.1576619148254395,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 336,
+    "first_contact": {
+      "step": 323,
+      "time_s": 16.2,
+      "tilt_deg": 20.14169812842666,
+      "depth_mm": 2.4191169738769505
+    },
+    "frames": 420
+  },
+  {
+    "file": "10deg_X_arti_egimi_koru_kuvvet_esiginde_durdu_kosu_2102370.mp4",
+    "sha256": "744bb204b2ba69d8ff2ea9f47f86c32482d9bb65af6100ad67a93090d20410f3",
+    "bytes": 205395,
+    "run": "2102370",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      9.999999999999984,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 9.999657364633126,
+    "final_tilt_deg": 10.141814751405034,
+    "final_depth_mm": 8.489760637283322,
+    "peak_net_normal_n_raw": 6.514016628265381,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 261,
+    "first_contact": {
+      "step": 240,
+      "time_s": 12.05,
+      "tilt_deg": 10.140300954058427,
+      "depth_mm": 6.321015834808347
+    },
+    "frames": 320
+  },
+  {
+    "file": "10deg_X_eksi_egimi_koru_kuvvet_esiginde_durdu_kosu_2102371.mp4",
+    "sha256": "31de3c8940667754d944dd56c9b88c0d712dd55d166e7367224d7e6ba90a3d30",
+    "bytes": 225171,
+    "run": "2102371",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      -9.999999999999984,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 9.9996573642839,
+    "final_tilt_deg": 10.50954838480161,
+    "final_depth_mm": 8.148732662200924,
+    "peak_net_normal_n_raw": 10.20209789276123,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 260,
+    "first_contact": {
+      "step": 240,
+      "time_s": 12.05,
+      "tilt_deg": 10.143704079629018,
+      "depth_mm": 6.3231168985366795
+    },
+    "frames": 320
+  },
+  {
+    "file": "10deg_Y_arti_egimi_koru_kuvvet_esiginde_durdu_kosu_2102374.mp4",
+    "sha256": "965ab8e05eda8656040c1215441832e6dceb775d523de2128f6a76eee78b189c",
+    "bytes": 223490,
+    "run": "2102374",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      0.0,
+      9.999999999999984,
+      0.0
+    ],
+    "initial_tilt_deg": 9.999657366150263,
+    "final_tilt_deg": 10.02963953109021,
+    "final_depth_mm": 8.494201183319088,
+    "peak_net_normal_n_raw": 5.411465644836426,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 257,
+    "first_contact": {
+      "step": 230,
+      "time_s": 11.55,
+      "tilt_deg": 10.008587582506578,
+      "depth_mm": 4.223260164260862
+    },
+    "frames": 320
+  },
+  {
+    "file": "10deg_Y_eksi_egimi_koru_kuvvet_esiginde_durdu_kosu_2102375.mp4",
+    "sha256": "8c3a5f2ee5b3bfdc445ce1ba3e808419d21e17b22771e2b8171003df153ab9cc",
+    "bytes": 201051,
+    "run": "2102375",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      0.0,
+      -9.999999999999984,
+      0.0
+    ],
+    "initial_tilt_deg": 10.000284309031736,
+    "final_tilt_deg": 10.296234820740384,
+    "final_depth_mm": 8.37481307983398,
+    "peak_net_normal_n_raw": 5.29827356338501,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 262,
+    "first_contact": {
+      "step": 234,
+      "time_s": 11.75,
+      "tilt_deg": 10.036499945496168,
+      "depth_mm": 4.73341631889343
+    },
+    "frames": 321
+  },
+  {
+    "file": "10deg_X_eksi_once_hizala_yerlestirme_basarili_kosu_2102376.mp4",
+    "sha256": "ce12bfaf8af8ef913b4de76fc19d665e8a3cf4e1408c42fa3ac1593c39054049",
+    "bytes": 251143,
+    "run": "2102376",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      -9.999999999999984,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 9.9996573642839,
+    "final_tilt_deg": 0.03956413259460597,
+    "final_depth_mm": 20.000564932823178,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 320
+  },
+  {
+    "file": "10deg_Y_arti_once_hizala_yerlestirme_basarili_kosu_2102377.mp4",
+    "sha256": "aed734cb71e0d8ffd706157dc64260f9c7cd2596105638698512345a0c1b12cb",
+    "bytes": 246598,
+    "run": "2102377",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      0.0,
+      9.999999999999984,
+      0.0
+    ],
+    "initial_tilt_deg": 9.999657366150263,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.00060963630676,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 320
+  },
+  {
+    "file": "20deg_Y_arti_egimi_koru_kuvvet_esiginde_durdu_kosu_2102378.mp4",
+    "sha256": "74f8bba2a9725b136ef90b0d8dfb38ea6e816ee3a2b774ff3dea52a0b437c06a",
+    "bytes": 251220,
+    "run": "2102378",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      0.0,
+      20.000000000000025,
+      0.0
+    ],
+    "initial_tilt_deg": 19.999858035496764,
+    "final_tilt_deg": 20.075134719957134,
+    "final_depth_mm": 4.03344917297363,
+    "peak_net_normal_n_raw": 5.143044948577881,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 336,
+    "first_contact": {
+      "step": 318,
+      "time_s": 15.95,
+      "tilt_deg": 20.008547751386423,
+      "depth_mm": 1.5109657049179048
+    },
+    "frames": 420
+  },
+  {
+    "file": "20deg_Y_eksi_egimi_koru_kuvvet_esiginde_durdu_kosu_2102379.mp4",
+    "sha256": "d05e88f06f85d51a091f6ca1d32d52daec637ecacb057c0b2ef260e8714addc5",
+    "bytes": 238572,
+    "run": "2102379",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      0.0,
+      -20.000000000000025,
+      0.0
+    ],
+    "initial_tilt_deg": 20.00001536995502,
+    "final_tilt_deg": 20.342580521197792,
+    "final_depth_mm": 4.021409034729001,
+    "peak_net_normal_n_raw": 7.076894283294678,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 342,
+    "first_contact": {
+      "step": 321,
+      "time_s": 16.1,
+      "tilt_deg": 20.03974161666091,
+      "depth_mm": 1.7611263990402193
+    },
+    "frames": 421
+  },
+  {
+    "file": "10deg_Y_eksi_once_hizala_yerlestirme_basarili_kosu_2102380.mp4",
+    "sha256": "fe206ee5fa0344fbfa10e0693666522e0af2a55465d3102f8011ce88dd2bab5c",
+    "bytes": 242603,
+    "run": "2102380",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      0.0,
+      -9.999999999999984,
+      0.0
+    ],
+    "initial_tilt_deg": 10.000284309031736,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.00060963630676,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 321
+  },
+  {
+    "file": "15deg_X_arti_egimi_koru_kuvvet_esiginde_durdu_kosu_2102381.mp4",
+    "sha256": "0a6bec3a6b4254187316e083872ebe9bd9b0be8037882d915efde63176b2806a",
+    "bytes": 216544,
+    "run": "2102381",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      15.000000000000027,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 14.9996123140747,
+    "final_tilt_deg": 15.248896774546713,
+    "final_depth_mm": 5.605774998664853,
+    "peak_net_normal_n_raw": 5.622068405151367,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 303,
+    "first_contact": {
+      "step": 279,
+      "time_s": 14.0,
+      "tilt_deg": 15.140435776951781,
+      "depth_mm": 3.811719894409177
+    },
+    "frames": 370
+  },
+  {
+    "file": "15deg_X_eksi_egimi_koru_kuvvet_esiginde_durdu_kosu_2102382.mp4",
+    "sha256": "3041530af70fc74e46f4aec770a2b39e1164c6721325924db578503cacdbd9ea",
+    "bytes": 232339,
+    "run": "2102382",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      -15.000000000000027,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 14.999612313461405,
+    "final_tilt_deg": 15.630427628985078,
+    "final_depth_mm": 5.367907762527463,
+    "peak_net_normal_n_raw": 5.45178747177124,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 297,
+    "first_contact": {
+      "step": 279,
+      "time_s": 14.0,
+      "tilt_deg": 15.142878352670799,
+      "depth_mm": 3.803121924400327
+    },
+    "frames": 370
+  },
+  {
+    "file": "15deg_Y_arti_egimi_koru_kuvvet_esiginde_durdu_kosu_2102384.mp4",
+    "sha256": "720a86cf2dfdd791b988d6997eb68891004514ad02c432a915120d3c58606cea",
+    "bytes": 234888,
+    "run": "2102384",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      0.0,
+      15.000000000000027,
+      0.0
+    ],
+    "initial_tilt_deg": 14.999716973335165,
+    "final_tilt_deg": 15.02983209719854,
+    "final_depth_mm": 5.576777338981626,
+    "peak_net_normal_n_raw": 5.044498920440674,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 294,
+    "first_contact": {
+      "step": 273,
+      "time_s": 13.7,
+      "tilt_deg": 15.011434077964523,
+      "depth_mm": 2.607437849044797
+    },
+    "frames": 370
+  },
+  {
+    "file": "15deg_Y_eksi_egimi_koru_kuvvet_esiginde_durdu_kosu_2102385.mp4",
+    "sha256": "6be175e54ab4bda10998ae4fd6b04a19392ceffe6e4ef1e5d63d0eee293d067c",
+    "bytes": 209638,
+    "run": "2102385",
+    "protocol": "hold_tilt",
+    "requested_rotvec_deg": [
+      0.0,
+      -15.000000000000027,
+      0.0
+    ],
+    "initial_tilt_deg": 15.000083272552658,
+    "final_tilt_deg": 15.32539298100942,
+    "final_depth_mm": 5.516248822212217,
+    "peak_net_normal_n_raw": 5.012009143829346,
+    "task_success": false,
+    "guard_triggered": true,
+    "guard_first_control_step": 299,
+    "first_contact": {
+      "step": 275,
+      "time_s": 13.8,
+      "tilt_deg": 15.030924650252203,
+      "depth_mm": 2.724844098091123
+    },
+    "frames": 371
+  },
+  {
+    "file": "15deg_X_eksi_once_hizala_yerlestirme_basarili_kosu_2102392.mp4",
+    "sha256": "4fb756c6fda7c6d434238ba0c59bc551e24b0eae7b2aa3f1f691cd4540182dee",
+    "bytes": 284799,
+    "run": "2102392",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      -15.000000000000027,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 14.999612313461405,
+    "final_tilt_deg": 0.03956409600452917,
+    "final_depth_mm": 20.000594735145565,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 370
+  },
+  {
+    "file": "15deg_Y_arti_once_hizala_yerlestirme_basarili_kosu_2102394.mp4",
+    "sha256": "338be7bd9aec4dcb28b8281b172b95c902e155ebf7b710838b2190b8994bad2b",
+    "bytes": 280321,
+    "run": "2102394",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      0.0,
+      15.000000000000027,
+      0.0
+    ],
+    "initial_tilt_deg": 14.999716973335165,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.00060963630676,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 370
+  },
+  {
+    "file": "20deg_X_eksi_once_hizala_yerlestirme_basarili_kosu_2102395.mp4",
+    "sha256": "cbfd9611d1edaf906e8264b21e954a4a87199747df0c00b7ea1f1f2cf21f8d41",
+    "bytes": 324404,
+    "run": "2102395",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      -20.000000000000025,
+      0.0,
+      0.0
+    ],
+    "initial_tilt_deg": 19.99954336243089,
+    "final_tilt_deg": 0.03956413259460597,
+    "final_depth_mm": 20.000564932823178,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 420
+  },
+  {
+    "file": "20deg_Y_arti_once_hizala_yerlestirme_basarili_kosu_2102417.mp4",
+    "sha256": "03967c76fc7bdd253847433e580b7fc2bcdfe5429050b239d02224f5a3ef5870",
+    "bytes": 318265,
+    "run": "2102417",
+    "protocol": "prealign",
+    "requested_rotvec_deg": [
+      0.0,
+      20.000000000000025,
+      0.0
+    ],
+    "initial_tilt_deg": 19.999858035496764,
+    "final_tilt_deg": 0.0,
+    "final_depth_mm": 20.00060963630676,
+    "peak_net_normal_n_raw": 0.0,
+    "task_success": true,
+    "guard_triggered": false,
+    "guard_first_control_step": null,
+    "first_contact": null,
+    "frames": 420
+  }
+]

@@ -1,6 +1,8 @@
 # Larger-angle study
 
-This isolated experiment preserves the historical 4° limit and dataset in `../vla-hpc`.
+This isolated experiment preserves the historical 4° limit and dataset in the repository-root `rigid-insertion/` pilot.
+
+All 34 completed condition videos are available in the [technical recording catalog](media/conditions/README.md), with checksums in `media/conditions/index.json`. Raw images remain in the VALAR archive.
 It is not a trained VLA, a force-recovery controller, or a hardware experiment.
 
 ## Questions and sequence
@@ -38,7 +40,7 @@ sbatch --partition=ai --account=ai --qos=ai --gres=gpu:tesla_t4:1 --export=ALL,A
 
 The final arguments select the protocol and the signed X/Y rotation components, for example `prealign 20 0` or `hold_tilt 0 -20`. On 25 November, `sweep.slurm` was used with `matrix-05-to-15.tsv` and `matrix-20.tsv` in a separate VALAR expansion directory. It renders a run's video after checking its recorded data.
 
-On the Mac, rebuild the viewer and presentation folder with `python3 angle-study/prepare_viewer.py` and `python3 angle-study/export_presentation.py` from the project root. See [results.json](results.json) for measured results and [planned_cases.json](planned_cases.json) for coverage. The [presentation video guide](../week4/VIDEO_GUIDE.md) links each named file and lists command, measured tilt, depth, force and outcome.
+With the full run videos restored under `angle-study/runs`, export descriptively named video copies with `python3 angle-study/export_presentation.py` from the repository root. Its generated `sunum-videolari` directory stays local and ignored. The personal meeting viewer is outside this repository. See [results.json](results.json) for measured results and [planned_cases.json](planned_cases.json) for coverage. The [experiment media catalog](../week4/EXPERIMENT_MEDIA.md) links each named file and lists command, measured tilt, depth, force and outcome.
 
 ## Reporting and later data use
 

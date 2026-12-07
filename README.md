@@ -4,7 +4,7 @@ A research project on adapting OpenVLA-OFT to peg-in-hole insertion using simula
 
 [![CPU checks](https://github.com/Furkanahii/ur5-vla-insertion/actions/workflows/cpu-checks.yml/badge.svg)](https://github.com/Furkanahii/ur5-vla-insertion/actions/workflows/cpu-checks.yml)
 
-[Current status in Turkish](docs/STATUS_TR.md) · [Week 4 pipeline](week4/README.md) · [Soft-contact feasibility](week4/SOFT_FEASIBILITY.md) · [HPC setup](HPC_SETUP.md) · [Episode schema](ur5-pilot/EPISODE_SCHEMA.md)
+[Current status in Turkish](docs/STATUS_TR.md) · [Week 5 technical handoff](week4/HANDOFF_WEEK5.md) · [Week 4 pipeline](week4/README.md) · [Soft-contact feasibility](week4/SOFT_FEASIBILITY.md) · [HPC setup](HPC_SETUP.md) · [Episode schema](ur5-pilot/EPISODE_SCHEMA.md)
 
 ## Verified results
 
@@ -31,9 +31,12 @@ The soft-contact feasibility gate remains open. Some aggressive contact conditio
 | Recording | What to look for |
 | --- | --- |
 | [Pretrained VLA in LIBERO](audit/2026-11-15/libero-demo.mp4) | Model-driven manipulation with Panda |
+| [All 10 LIBERO reference recordings](audit/2026-11-15/libero-10/README.md) | One successful reference episode per task |
 | [UR5 motion](deliverables/week2/ur5-motion.mp4) | Camera, Cartesian control and gravity compensation |
 | [Rigid insertion](deliverables/handoff-2026-11-16/UR5_Yerlestirme_Referans.mp4) | Scripted alignment before descent |
 | [+20 degree paired strategies](week4/media/rigid_plus20deg_X_prealign_vs_hold_tilt.mp4) | Same signed base-X start, prealignment versus held tilt |
+| [All 34 larger-angle recordings](angle-study/media/conditions/README.md) | Signed angle, axis, strategy and outcome in each filename |
+| [Gravity diagnostic panel](gravity-lab/README.md) | Three recorded modes and an optional manual controller |
 | [Soft contact, coarse and fine mesh](week4/media/soft_offset3mm_120Hz_coarse_vs_fine_quality_limits.mp4) | Real deformation with documented numerical quality limits |
 | [Gentler soft contact](week4/media/soft_offset1mm_240Hz_fine_contact_accuracy_pending_2160635_7.mp4) | Positive sampled element volumes, contact-accuracy review still open |
 
@@ -51,8 +54,12 @@ Each larger-angle condition was attempted once. The comparison at +20 degrees ab
 | `rigid-insertion/` and `data-adapter/` | Historical 15 November pilot matching its archived hashes |
 | `deliverables/` and `audit/` | Dated deliveries, source plan, reference recordings and checks |
 | `docs/` | Getting started, status and provenance |
+| `gravity-lab/` | Recorded gravity comparison and optional manual diagnostic panel |
+| `interactive-lab/` | Experimental scene exploration clients, with explicit connection limitations |
 
 The historical pilot remains available with its original source hashes. Each new experiment records a separate source snapshot. Raw images, runtime containers and model weights are stored in the working data archive. [Setup and storage](HPC_SETUP.md)
+
+Personal meeting notes, speaking scripts and preparation PDFs stay outside this repository. The technical handoff includes exact VALAR data/runtime paths and a clean-checkout adapter check. Fine-tuning entry integration and a learned-policy execution branch remain weeks 5-6 work.
 
 ## CPU checks
 
