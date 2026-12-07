@@ -44,11 +44,17 @@ def main():
     require(all((checkpoint / name).is_file() and (checkpoint / name).stat().st_size > 0 for name in shards), 'Missing cached weight shards.')
     container = args.runtime_root / 'ur5-pilot/.runtime/isaac-lab-2.3.0-amd64.sif'
     require(container.is_file() and container.stat().st_size > 0, 'Isaac Lab container missing.')
-    expected = {'dataset_manifest.json': MANIFEST_SHA, 'train_statistics.json': STATS_SHA}
+    sys.path.insert(0, str(repo / 'week4/rigid-insertion'))
+    from dataset_manifest import load_manifest
+    _, manifest_sha = load_manifest(args.dataset / 'dataset_manifest.json')
+    require(manifest_sha == MANIFEST_SHA, 'Unexpected canonical manifest content.')
+    manifest_file_sha = hashlib.sha256((args.dataset / 'dataset_manifest.json').read_bytes()).hexdigest()
+    expected = {'dataset_manifest.json': manifest_file_sha, 'train_statistics.json': STATS_SHA}
     for name, digest in expected.items():
         require(hashlib.sha256((args.dataset / name).read_bytes()).hexdigest() == digest, f'Unexpected {name}.')
     summary = json.loads((args.dataset / 'build_summary.json').read_text())
     require(summary['split_episode_counts'] == {'train': 8, 'val': 2, 'test': 2}, 'Unexpected split.')
+    require(summary['manifest_sha256'] == MANIFEST_SHA, 'Manifest provenance changed.')
     require(summary['train_statistics_sha256'] == STATS_SHA, 'Statistics provenance changed.')
     pip_check = run(sys.executable, '-m', 'pip', 'check')
     # The smoke checker writes a report. Keep the original dataset unchanged.
@@ -78,6 +84,7 @@ def main():
               'repository_commit': commit, 'clean_checkout': True, 'openvla_oft_commit': OFT_COMMIT,
               'python': sys.version, 'pip_check': pip_check, 'dataset': str(args.dataset),
               'manifest_sha256': MANIFEST_SHA, 'train_statistics_sha256': STATS_SHA,
+              'manifest_file_sha256': manifest_file_sha,
               'checkpoint_snapshot': SNAPSHOT, 'cached_weight_shards_present': len(shards),
               'checkpoint_weights_cryptographically_rehashed': False,
               'isaac_container_present': True, 'isaac_container_bytes': container.stat().st_size,

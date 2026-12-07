@@ -91,7 +91,7 @@ Yeni GPU deneyini de temiz klondan başlatmak için `VLA_PROJECT_ROOT=/scratch/h
 - Test ayrımı eğitim/hiperparametre seçimi için kullanılmaz. Yükleyici `train` ve `validation` sunar, `test` çağrısını bilinçli olarak reddeder. TFDS testi teknik olarak piksel/eylem tutarlılığı için denetlenmiştir.
 - Ham net normal kuvvet ve bilek tepkisi kalibre edilmiş dış temas wrench’i sayılmaz. Güvenilir kuvvet koşullu eğitim için mevcut kanıt yeterli değildir.
 
-Manifest SHA256 `92c906c40261a90651ed609ff0da300456491e220afcc63bc225d771a6e77483`, eğitim istatistiği SHA256 `bd466161d8b010d97cccdf06ecdd0b7119f973336c331bfffd3356a93633b535`.
+Manifestin kanonik JSON içeriği SHA256 `92c906c40261a90651ed609ff0da300456491e220afcc63bc225d771a6e77483`, eğitim istatistiği SHA256 `bd466161d8b010d97cccdf06ecdd0b7119f973336c331bfffd3356a93633b535`.
 
 ## 5–6. haftada uygulanacak işler
 
