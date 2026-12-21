@@ -1,0 +1,32 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>Isaac Sim</title>
+<style>html,body{margin:0;height:100%;background:#1b1b1b;overflow:hidden;font:13px system-ui;color:#ddd}
+canvas{display:block;margin:auto;max-width:100vw;max-height:100vh;outline:none}
+#s{position:fixed;right:8px;bottom:8px;background:#000a;padding:4px 8px;border-radius:4px;pointer-events:none}</style>
+<canvas id="c" tabindex="0" width="1600" height="900"></canvas><div id="s" role="status">Bağlanıyor…</div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),s=document.getElementById('s');let ws,n=0,move=null;
+const send=e=>{if(ws&&ws.readyState===1)ws.send(JSON.stringify(e))};
+function open(){ws=new WebSocket(`ws://${location.host}/ws`);ws.binaryType='blob';
+ ws.onopen=()=>{s.textContent='Görüntü bekleniyor…'};
+ ws.onclose=e=>{s.style.display='';if(e.code===4001){s.textContent='Başka bir sekmede açıldı. Buradan sürdürmek için sayfayı yenileyin.';return}s.textContent='Bağlantı kesildi, yeniden deneniyor…';setTimeout(open,3000)};
+ ws.onmessage=async m=>{const b=await createImageBitmap(m.data);if(c.width!==b.width||c.height!==b.height){c.width=b.width;c.height=b.height}
+  g.drawImage(b,0,0);b.close();n++;window.framesReceived=n;s.style.display='none';send({t:'ack'})}}
+open();
+const mod=e=>(e.shiftKey?1:0)|((e.ctrlKey||e.metaKey)?2:0)|(e.altKey?4:0);
+// Keep the editor's modifier keys equal to the real ones, also after the page lost focus.
+const M=[['shiftKey','LEFT_SHIFT'],['ctrlKey','LEFT_CONTROL'],['altKey','LEFT_ALT']],held={};
+const sync=e=>{for(const [f,k] of M){const on=f==='ctrlKey'?(e.ctrlKey||e.metaKey):e[f];if(!!held[k]!==on){held[k]=on;send({t:'k',key:k,down:on,mod:mod(e)})}}};
+const pos=e=>{const r=c.getBoundingClientRect();return{x:(e.clientX-r.left)*c.width/r.width,y:(e.clientY-r.top)*c.height/r.height}};
+const B=['LEFT','MIDDLE','RIGHT'];
+const flush=()=>{if(move){send(move);move=null}};setInterval(flush,33);
+c.onpointermove=e=>{sync(e);move={t:'m',k:'MOVE',...pos(e),mod:mod(e)}};
+c.onpointerdown=e=>{c.focus();sync(e);try{c.setPointerCapture(e.pointerId)}catch{}flush();send({t:'m',k:'MOVE',...pos(e),mod:mod(e)});send({t:'m',k:B[e.button]+'_BUTTON_DOWN',...pos(e),mod:mod(e)});e.preventDefault()};
+c.onpointerup=e=>{flush();send({t:'m',k:B[e.button]+'_BUTTON_UP',...pos(e),mod:mod(e)})};
+c.oncontextmenu=e=>e.preventDefault();
+let wheel=0,wmod=0;c.onwheel=e=>{e.preventDefault();wheel+=e.deltaY;wmod=mod(e)};setInterval(()=>{if(Math.abs(wheel)>=4){send({t:'m',k:'SCROLL',x:0,y:Math.max(-5,Math.min(5,-wheel/40)),mod:wmod});wheel=0}},60);
+const K={Escape:'ESCAPE',Enter:'ENTER',Backspace:'BACKSPACE',Delete:'DEL',Tab:'TAB',Space:'SPACE',ArrowLeft:'LEFT',ArrowRight:'RIGHT',ArrowUp:'UP',ArrowDown:'DOWN',Home:'HOME',End:'END',PageUp:'PAGE_UP',PageDown:'PAGE_DOWN',
+ Minus:'MINUS',Equal:'EQUAL',Period:'PERIOD',Comma:'COMMA'};
+const key=e=>K[e.code]||(/^Key[A-Z]$/.test(e.code)?e.code[3]:/^Digit\d$/.test(e.code)?'KEY_'+e.code[5]:/^F\d+$/.test(e.code)?e.code:null);
+c.onkeydown=e=>{sync(e);const k=key(e);if(k)send({t:'k',key:k,down:true,mod:mod(e)});if(e.key.length===1&&!e.ctrlKey&&!e.metaKey)send({t:'c',ch:e.key,mod:0});e.preventDefault()};
+c.onkeyup=e=>{sync(e);const k=key(e);if(k)send({t:'k',key:k,down:false,mod:mod(e)});e.preventDefault()};
+</script></html>
