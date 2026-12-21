@@ -5,7 +5,7 @@ opposite sides). The aggregate normal and friction vectors partly cancel, so sqr
 aggregate is not a friction coefficient. The detailed PhysX point data report zero normal impulse at the
 rim-edge points while still reporting their friction anchors; the aggregate normal force matrix does include
 that load. We therefore
-  1. cluster normal points and friction anchors into spatial patches (hole frame, single linkage),
+  1. cluster normal points and friction anchors into contact sides (azimuth around the hole axis, single linkage),
   2. take each patch's reported point normals, and assign the residual (aggregate - sum of point normals)
      to the single patch whose friction is non-zero but whose reported normal is zero ("inferred" patch),
   3. per patch: Fn, unit normal n, tangential friction in the basis
@@ -20,7 +20,7 @@ import argparse, csv, gzip, json, math
 from pathlib import Path
 import numpy as np
 
-LINK_MM = 1.5          # single-linkage distance for one patch
+LINK_DEG = 25.0        # single-linkage azimuth gap (deg) for one contact side
 FN_MIN = 0.05          # N, below this a ratio is undefined
 SLIP_MIN = 0.5e-3      # m/s, slip speed separating sliding from sticking
 ZERO = 1e-6
@@ -34,15 +34,20 @@ def quat_rotate(q, v):
 
 
 def clusters(points_mm):
-    n = len(points_mm); label = [-1] * n; k = 0
+    """Group contact points by the side of the hole they touch (azimuth around the hole axis, single linkage).
+
+    A tilted peg touches the wall along a line that can span several millimetres in depth, so distance-based
+    clustering would split one physical contact. Contacts on opposite sides stay separate."""
+    az = np.degrees(np.arctan2(points_mm[:, 1], points_mm[:, 0]))
+    n = len(az); label = [-1] * n; k = 0
     for i in range(n):
         if label[i] >= 0:
             continue
         label[i] = k; stack = [i]
         while stack:
             a = stack.pop()
-            d = np.linalg.norm(points_mm - points_mm[a], axis=1)
-            for b in np.where((d < LINK_MM))[0]:
+            d = np.abs((az - az[a] + 180) % 360 - 180)
+            for b in np.where(d < LINK_DEG)[0]:
                 if label[b] < 0:
                     label[b] = k; stack.append(b)
         k += 1
@@ -166,7 +171,7 @@ def run(run_dir, out_dir):
                    mu_sticking=dict(n=len(stats['mu_sticking']), median=q(stats['mu_sticking'], 50), p90=q(stats['mu_sticking'], 90), max=max(stats['mu_sticking'], default=None)),
                    patch_vs_newton_euler_torque=dict(n=len(stats['torque_diff']), median_diff_nm=q(stats['torque_diff'], 50), p90_diff_nm=q(stats['torque_diff'], 90),
                                                      median_ne_norm_nm=q(stats['torque_ne'], 50)),
-                   material=dict(static=0.4, dynamic=0.3), link_mm=LINK_MM, fn_min_n=FN_MIN, slip_min_m_s=SLIP_MIN)
+                   material=dict(static=0.4, dynamic=0.3), link_deg=LINK_DEG, fn_min_n=FN_MIN, slip_min_m_s=SLIP_MIN)
     (out_dir / f'{name}-patch-summary.json').write_text(json.dumps(summary, indent=2) + '\n')
     return summary
 
