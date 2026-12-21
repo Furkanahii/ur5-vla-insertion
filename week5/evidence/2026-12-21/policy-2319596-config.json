@@ -1,0 +1,201 @@
+{
+  "task_id": "ur5_rigid_peg_insertion_v2",
+  "tcp_frame": "tip_z_up_v1",
+  "scenario": "aligned",
+  "spec": {
+    "peg_radius_m": 0.004,
+    "shaft_length_m": 0.06,
+    "adapter_radius_m": 0.012,
+    "adapter_length_m": 0.012,
+    "hole_radius_m": 0.00475,
+    "fixture_outer_radius_m": 0.03,
+    "hole_depth_m": 0.025,
+    "mesh_segments": 128,
+    "approach_gap_m": 0.025,
+    "insertion_depth_m": 0.02,
+    "success_depth_m": 0.018,
+    "radial_margin_m": 0.0001,
+    "success_hold_steps": 10,
+    "control_hz": 20,
+    "physics_hz": 120,
+    "tip_offset_m": 0.072,
+    "effective_hole_radius_m": 0.00474856938880697,
+    "radial_clearance_m": 0.0007485693888069703
+  },
+  "dataset_case": {
+    "id": "case-5ef433a133ddd7d7",
+    "split": "validation",
+    "parameters": {
+      "offset_x_mm": 3.704,
+      "offset_y_mm": 6.611,
+      "tilt_x_deg": -0.358,
+      "tilt_y_deg": -2.348
+    },
+    "ood_kind": null
+  },
+  "manifest_sha256": "118049668b99c3240c74d4ac5b4bbce7eafb0d52e9f24382c4764918784bc619",
+  "requested_initial_tcp_quaternion_wxyz": [
+    0.9997852041271743,
+    -0.0031239156737862947,
+    -0.020488698329749214,
+    0.0
+  ],
+  "measured_initial_tcp_quaternion_wxyz": [
+    -0.9997851848602295,
+    0.0031205415725708008,
+    0.020488204434514046,
+    1.8477439880371094e-06
+  ],
+  "measured_initial_axis_tilt_deg": 2.3752418797926453,
+  "initial_preparation_error": [
+    5.364418029785156e-07,
+    -1.1399388313293457e-06,
+    -3.084540367126465e-06,
+    -6.822348578989398e-06,
+    -9.752444338994606e-07,
+    3.559518232851967e-06,
+    0.0
+  ],
+  "preparation_control_steps": 40,
+  "geometry": {
+    "tool_body": "PegTool",
+    "mount_quaternion_wxyz": [
+      -0.6831960415497119,
+      -0.18178356581036187,
+      -0.18232769663907344,
+      0.6833407020296421
+    ],
+    "mass_properties": {
+      "mass_kg": 0.06586788821222504,
+      "center_of_mass_tool_m": [
+        0,
+        0,
+        0.018857142857142857
+      ],
+      "diagonal_inertia_kg_m2": [
+        2.8782922906125766e-05,
+        2.8782922906125766e-05,
+        3.2369362207150593e-06
+      ]
+    },
+    "hole_top_world_m": [
+      0.5535983328857422,
+      0.11582655012464524,
+      0.16107547569274902
+    ],
+    "fixture_offset_xy_m": [
+      0.0037040000000000003,
+      0.006611
+    ],
+    "hole_collider": "static_triangle_mesh",
+    "contact_offset_m": 5e-05,
+    "static_friction": 0.4,
+    "dynamic_friction": 0.3
+  },
+  "control_hz": 20,
+  "physics_hz": 120,
+  "joint_names": [
+    "shoulder_pan_joint",
+    "shoulder_lift_joint",
+    "elbow_joint",
+    "wrist_1_joint",
+    "wrist_2_joint",
+    "wrist_3_joint"
+  ],
+  "body_names": [
+    "base_link",
+    "shoulder_link",
+    "upper_arm_link",
+    "forearm_link",
+    "wrist_1_link",
+    "wrist_2_link",
+    "wrist_3_link",
+    "PegTool"
+  ],
+  "robot_gravity_disabled": false,
+  "gravity_compensation": true,
+  "joint_stiffness": [
+    800.0,
+    800.0,
+    800.0,
+    800.0,
+    800.0,
+    800.0
+  ],
+  "joint_damping": [
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    60.0,
+    60.0
+  ],
+  "joint_effort_limits_nm": [
+    150.0,
+    150.0,
+    150.0,
+    28.0,
+    28.0,
+    28.0
+  ],
+  "expert_uses_ground_truth": false,
+  "model_used": true,
+  "contact_wrench_validated": false,
+  "instrumentation": "week4-rigid-force-v1",
+  "six_axis_static_reference_job": "2100828",
+  "replay_source": null,
+  "replay_mode": null,
+  "joint_wrench_frame": "PegToolJoint child frame, localPos1 zero and localRot1 identity",
+  "joint_wrench_origin": "tool mounting anchor; total parent-on-child reaction",
+  "joint_wrench_units": [
+    "N",
+    "N",
+    "N",
+    "Nm",
+    "Nm",
+    "Nm"
+  ],
+  "physics_log": "contact_physics.jsonl",
+  "training_rgb_has_force_arrows": false,
+  "tool_tip_offset_local_m": [
+    0,
+    0,
+    0.072
+  ],
+  "camera_focal_length_mm": 30.0,
+  "camera_resolution": [
+    640,
+    480
+  ],
+  "probe_align_only": false,
+  "render_scale": 1,
+  "manifest_schema": "ur5_insertion_manifest_v2",
+  "camera_intrinsics": [
+    [
+      916.2490844726562,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      916.2490844726562,
+      240.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "camera_position_world_m": [
+    0.8199999928474426,
+    0.4000000059604645,
+    0.4300000071525574
+  ],
+  "camera_orientation_ros_wxyz": [
+    -0.17842884361743927,
+    0.3190985321998596,
+    0.812394380569458,
+    -0.45426273345947266
+  ]
+}

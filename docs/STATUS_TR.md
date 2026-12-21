@@ -1,6 +1,6 @@
 # Proje durumu
 
-21 Aralık 2026 güncellemesi: [5–6. hafta teknik sonuçları](../week5/README.md). V2 veri seti (323 bölüm), ilk 200 adım eğitim checkpoint’i, 75 sorgulu ilk model denemesi ve 42 koşullu haptik karşılaştırma tamamlandı. İlk öğrenilmiş politika insertion başarı ölçütüne ulaşmadı. Dinamik moment referansı ve temas pilotları tamamlandı. Genişletilmiş eğitim ve moment matrisi işleri devam ediyor.
+21 Aralık 2026 güncellemesi — [5–6. hafta teknik sonuçları](../week5/README.md). V2 veri seti (323 bölüm), 200/2.000/5.000 adım eğitimleri ve üç öğrenilmiş kapalı çevrim denemesi tamamlandı. Son doğrulama kaybı 0,15552. Öğrenilmiş politika henüz başarılı insertion yapamadı. 14 koşul × 3 tekrar içeren 42 koşulu dinamik kuvvet ve tork matrisi tamamlandı (86.400 fizik örneği). Kuvvet vektörleri ve dinamik uç momenti zaman, göreli poz ve hızla birlikte kaydedildi. Bağımsız temas momenti doğrulaması ve fiziksel UR5 kalibrasyonu açık.
 
 ## 7 Aralık 2026 tarihsel teslimi
 
@@ -31,7 +31,7 @@ Merkez kontrolleri ve temasla oluşan gerçek düğüm deformasyonu ölçüldü.
 - Görev başına tek LIBERO denemesi ve tek büyük-açı koşuları geniş bir başarı oranı belirlemiyor.
 - İlk 12 senaryoda başlangıç eğimi yaklaşık 1-2,69 derece. Sonraki 34 koşuda 5-20 derece ve iki kontrol stratejisi karşılaştırılıyor.
 - Kuvvet eşiği ölçülen pozu tutuyor, temas sonrasında geri çekilip yeniden hizalanan bir recovery algoritması henüz geliştirilmedi.
-- Ham net normal ve ham bilek tepkisi kendi ölçüm anlamlarıyla saklanıyor. Dinamik dış temas wrench doğrulaması açık.
+- Ham net normal ve ham bilek tepkisi kendi ölçüm anlamlarıyla saklanıyor. 7 Aralık tarihinde dinamik dış temas wrench doğrulaması açıktı. 21 Aralıkta bilinen hareketli yük referansı ve dinamik kuvvet kontrolü tamamlandı. Bağımsız temas momenti doğrulaması açık.
 - Küçük veri setinin test örneklerinde normalizasyon clipping var. Daha geniş gösterim kapsamı sonraki eğitim aşamasında gerekli.
 - Mac’teki açı klasörü hafif bir sayısal/video kopyası içeriyor. Ham görüntülerin tam kopyası VALAR’da yeniden denetlendi ve kalıcı yedeğe alındı.
 - İki öğrencinin ve danışmanın ortak şema incelemesi insan araştırma görüşmesi olarak sürdürülmeli.

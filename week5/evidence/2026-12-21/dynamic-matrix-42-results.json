@@ -1,0 +1,3487 @@
+{
+  "conditions": 14,
+  "runs": 42,
+  "all_runs_complete": true,
+  "physics_samples": 86400,
+  "contact_samples": 16779,
+  "point_normal_inconsistent_contact_samples": 11667,
+  "torque_validated": false,
+  "dynamic_wrench_known_load_validated": true,
+  "independent_contact_torque_ground_truth": false,
+  "max_force_reconstruction_residual_n": 0.0007409414262510763,
+  "friction_ratio_is_diagnostic": true,
+  "records": [
+    {
+      "index": 0,
+      "name": "aligned_center",
+      "x": 0,
+      "y": 0,
+      "speed": 2,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 0,
+      "run": "2319711",
+      "samples": 3000,
+      "contact_samples": 0,
+      "active_contact_samples": 0,
+      "task_success": true,
+      "guard_triggered": false,
+      "max_depth_mm": 20.005541920661923,
+      "first_contact_time_s": null,
+      "first_contact_pose_hole_m_wxyz": null,
+      "initial_descent_pose_hole_m_wxyz": [
+        1.9669532775878906e-06,
+        5.960464477539063e-08,
+        0.02499821496009827,
+        -0.9999999403953552,
+        -5.960464477539063e-08,
+        9.194816811941564e-06,
+        0.0
+      ],
+      "peak_normal_n": 0.0,
+      "peak_tangent_n": 0.0,
+      "peak_resultant_n": 0.0,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hole_tangential_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "resultant_contact_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "peak_normal_residual_n": 0.0,
+      "point_normal_inconsistent_contact_samples": 0,
+      "median_measured_descent_speed_mm_s": 2.0134449005126953,
+      "max_active_contact_angular_speed_rad_s": 0,
+      "max_diagnostic_torque_nm": 0.0,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 2.7919720803048526e-08,
+      "force_reconstruction_rms_n": 1.3520054698067517e-07,
+      "force_reconstruction_max_residual_n": 4.719882881768852e-07
+    },
+    {
+      "index": 1,
+      "name": "aligned_center",
+      "x": 0,
+      "y": 0,
+      "speed": 2,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 1,
+      "run": "2319720",
+      "samples": 3000,
+      "contact_samples": 0,
+      "active_contact_samples": 0,
+      "task_success": true,
+      "guard_triggered": false,
+      "max_depth_mm": 20.005541920661923,
+      "first_contact_time_s": null,
+      "first_contact_pose_hole_m_wxyz": null,
+      "initial_descent_pose_hole_m_wxyz": [
+        1.9669532775878906e-06,
+        5.960464477539063e-08,
+        0.02499821496009827,
+        -0.9999999403953552,
+        -5.960464477539063e-08,
+        9.194816811941564e-06,
+        0.0
+      ],
+      "peak_normal_n": 0.0,
+      "peak_tangent_n": 0.0,
+      "peak_resultant_n": 0.0,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hole_tangential_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "resultant_contact_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "peak_normal_residual_n": 0.0,
+      "point_normal_inconsistent_contact_samples": 0,
+      "median_measured_descent_speed_mm_s": 2.0134449005126953,
+      "max_active_contact_angular_speed_rad_s": 0,
+      "max_diagnostic_torque_nm": 0.0,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 2.7919720803048526e-08,
+      "force_reconstruction_rms_n": 1.3520054698067517e-07,
+      "force_reconstruction_max_residual_n": 4.719882881768852e-07
+    },
+    {
+      "index": 2,
+      "name": "aligned_center",
+      "x": 0,
+      "y": 0,
+      "speed": 2,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 2,
+      "run": "2319744",
+      "samples": 3000,
+      "contact_samples": 0,
+      "active_contact_samples": 0,
+      "task_success": true,
+      "guard_triggered": false,
+      "max_depth_mm": 20.005541920661923,
+      "first_contact_time_s": null,
+      "first_contact_pose_hole_m_wxyz": null,
+      "initial_descent_pose_hole_m_wxyz": [
+        1.9669532775878906e-06,
+        5.960464477539063e-08,
+        0.02499821496009827,
+        -0.9999999403953552,
+        -5.960464477539063e-08,
+        9.194816811941564e-06,
+        0.0
+      ],
+      "peak_normal_n": 0.0,
+      "peak_tangent_n": 0.0,
+      "peak_resultant_n": 0.0,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hole_tangential_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "resultant_contact_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "peak_normal_residual_n": 0.0,
+      "point_normal_inconsistent_contact_samples": 0,
+      "median_measured_descent_speed_mm_s": 2.0134449005126953,
+      "max_active_contact_angular_speed_rad_s": 0,
+      "max_diagnostic_torque_nm": 0.0,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 2.7919720803048526e-08,
+      "force_reconstruction_rms_n": 1.3520054698067517e-07,
+      "force_reconstruction_max_residual_n": 4.719882881768852e-07
+    },
+    {
+      "index": 3,
+      "name": "aligned_center",
+      "x": 0,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 0,
+      "run": "2319635",
+      "samples": 1380,
+      "contact_samples": 0,
+      "active_contact_samples": 0,
+      "task_success": true,
+      "guard_triggered": false,
+      "max_depth_mm": 20.014184594154354,
+      "first_contact_time_s": null,
+      "first_contact_pose_hole_m_wxyz": null,
+      "initial_descent_pose_hole_m_wxyz": [
+        5.543231964111328e-06,
+        -1.7136335372924805e-07,
+        0.024995055913925174,
+        -0.9999999403953552,
+        0.0,
+        2.2768177586840466e-05,
+        1.7881393432617188e-07
+      ],
+      "peak_normal_n": 0.0,
+      "peak_tangent_n": 0.0,
+      "peak_resultant_n": 0.0,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hole_tangential_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "resultant_contact_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "peak_normal_residual_n": 0.0,
+      "point_normal_inconsistent_contact_samples": 0,
+      "median_measured_descent_speed_mm_s": 4.973709583282471,
+      "max_active_contact_angular_speed_rad_s": 0,
+      "max_diagnostic_torque_nm": 0.0,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 8.01855168810625e-08,
+      "force_reconstruction_rms_n": 4.938270868251749e-07,
+      "force_reconstruction_max_residual_n": 1.4020956579519703e-06
+    },
+    {
+      "index": 4,
+      "name": "aligned_center",
+      "x": 0,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 1,
+      "run": "2319749",
+      "samples": 1380,
+      "contact_samples": 0,
+      "active_contact_samples": 0,
+      "task_success": true,
+      "guard_triggered": false,
+      "max_depth_mm": 20.014184594154354,
+      "first_contact_time_s": null,
+      "first_contact_pose_hole_m_wxyz": null,
+      "initial_descent_pose_hole_m_wxyz": [
+        5.543231964111328e-06,
+        -1.7136335372924805e-07,
+        0.024995055913925174,
+        -0.9999999403953552,
+        0.0,
+        2.2768177586840466e-05,
+        1.7881393432617188e-07
+      ],
+      "peak_normal_n": 0.0,
+      "peak_tangent_n": 0.0,
+      "peak_resultant_n": 0.0,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hole_tangential_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "resultant_contact_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "peak_normal_residual_n": 0.0,
+      "point_normal_inconsistent_contact_samples": 0,
+      "median_measured_descent_speed_mm_s": 4.973709583282471,
+      "max_active_contact_angular_speed_rad_s": 0,
+      "max_diagnostic_torque_nm": 0.0,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 8.01855168810625e-08,
+      "force_reconstruction_rms_n": 4.938270868251749e-07,
+      "force_reconstruction_max_residual_n": 1.4020956579519703e-06
+    },
+    {
+      "index": 5,
+      "name": "aligned_center",
+      "x": 0,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 2,
+      "run": "2319772",
+      "samples": 1380,
+      "contact_samples": 0,
+      "active_contact_samples": 0,
+      "task_success": true,
+      "guard_triggered": false,
+      "max_depth_mm": 20.014184594154354,
+      "first_contact_time_s": null,
+      "first_contact_pose_hole_m_wxyz": null,
+      "initial_descent_pose_hole_m_wxyz": [
+        5.543231964111328e-06,
+        -1.7136335372924805e-07,
+        0.024995055913925174,
+        -0.9999999403953552,
+        0.0,
+        2.2768177586840466e-05,
+        1.7881393432617188e-07
+      ],
+      "peak_normal_n": 0.0,
+      "peak_tangent_n": 0.0,
+      "peak_resultant_n": 0.0,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hole_tangential_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "resultant_contact_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "peak_normal_residual_n": 0.0,
+      "point_normal_inconsistent_contact_samples": 0,
+      "median_measured_descent_speed_mm_s": 4.973709583282471,
+      "max_active_contact_angular_speed_rad_s": 0,
+      "max_diagnostic_torque_nm": 0.0,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 8.01855168810625e-08,
+      "force_reconstruction_rms_n": 4.938270868251749e-07,
+      "force_reconstruction_max_residual_n": 1.4020956579519703e-06
+    },
+    {
+      "index": 6,
+      "name": "aligned_center",
+      "x": 0,
+      "y": 0,
+      "speed": 10,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 0,
+      "run": "2319773",
+      "samples": 840,
+      "contact_samples": 0,
+      "active_contact_samples": 0,
+      "task_success": true,
+      "guard_triggered": false,
+      "max_depth_mm": 20.02795326709747,
+      "first_contact_time_s": null,
+      "first_contact_pose_hole_m_wxyz": null,
+      "initial_descent_pose_hole_m_wxyz": [
+        1.1146068572998047e-05,
+        -5.811452865600586e-07,
+        0.024990347146987918,
+        -1.0,
+        0.0,
+        4.5896671508671716e-05,
+        5.960464477539062e-07
+      ],
+      "peak_normal_n": 0.0,
+      "peak_tangent_n": 0.0,
+      "peak_resultant_n": 0.0,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hole_tangential_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "resultant_contact_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "peak_normal_residual_n": 0.0,
+      "point_normal_inconsistent_contact_samples": 0,
+      "median_measured_descent_speed_mm_s": 9.884834289550781,
+      "max_active_contact_angular_speed_rad_s": 0,
+      "max_diagnostic_torque_nm": 0.0,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 2.5694425436014544e-07,
+      "force_reconstruction_rms_n": 1.7152724201079006e-06,
+      "force_reconstruction_max_residual_n": 5.101484363572338e-06
+    },
+    {
+      "index": 7,
+      "name": "aligned_center",
+      "x": 0,
+      "y": 0,
+      "speed": 10,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 1,
+      "run": "2319799",
+      "samples": 840,
+      "contact_samples": 0,
+      "active_contact_samples": 0,
+      "task_success": true,
+      "guard_triggered": false,
+      "max_depth_mm": 20.02795326709747,
+      "first_contact_time_s": null,
+      "first_contact_pose_hole_m_wxyz": null,
+      "initial_descent_pose_hole_m_wxyz": [
+        1.1146068572998047e-05,
+        -5.811452865600586e-07,
+        0.024990347146987918,
+        -1.0,
+        0.0,
+        4.5896671508671716e-05,
+        5.960464477539062e-07
+      ],
+      "peak_normal_n": 0.0,
+      "peak_tangent_n": 0.0,
+      "peak_resultant_n": 0.0,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hole_tangential_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "resultant_contact_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "peak_normal_residual_n": 0.0,
+      "point_normal_inconsistent_contact_samples": 0,
+      "median_measured_descent_speed_mm_s": 9.884834289550781,
+      "max_active_contact_angular_speed_rad_s": 0,
+      "max_diagnostic_torque_nm": 0.0,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 2.5694425436014544e-07,
+      "force_reconstruction_rms_n": 1.7152724201079006e-06,
+      "force_reconstruction_max_residual_n": 5.101484363572338e-06
+    },
+    {
+      "index": 8,
+      "name": "aligned_center",
+      "x": 0,
+      "y": 0,
+      "speed": 10,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 2,
+      "run": "2319829",
+      "samples": 840,
+      "contact_samples": 0,
+      "active_contact_samples": 0,
+      "task_success": true,
+      "guard_triggered": false,
+      "max_depth_mm": 20.02795326709747,
+      "first_contact_time_s": null,
+      "first_contact_pose_hole_m_wxyz": null,
+      "initial_descent_pose_hole_m_wxyz": [
+        1.1146068572998047e-05,
+        -5.811452865600586e-07,
+        0.024990347146987918,
+        -1.0,
+        0.0,
+        4.5896671508671716e-05,
+        5.960464477539062e-07
+      ],
+      "peak_normal_n": 0.0,
+      "peak_tangent_n": 0.0,
+      "peak_resultant_n": 0.0,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hole_tangential_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "resultant_contact_force_world_n": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "peak_normal_residual_n": 0.0,
+      "point_normal_inconsistent_contact_samples": 0,
+      "median_measured_descent_speed_mm_s": 9.884834289550781,
+      "max_active_contact_angular_speed_rad_s": 0,
+      "max_diagnostic_torque_nm": 0.0,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 2.5694425436014544e-07,
+      "force_reconstruction_rms_n": 1.7152724201079006e-06,
+      "force_reconstruction_max_residual_n": 5.101484363572338e-06
+    },
+    {
+      "index": 9,
+      "name": "aligned_offset",
+      "x": 0,
+      "y": 0,
+      "speed": 2,
+      "offset": 1,
+      "turn": 0,
+      "repeat": 0,
+      "run": "2319847",
+      "samples": 3000,
+      "contact_samples": 10,
+      "active_contact_samples": 10,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": -0.0009955167770414608,
+      "first_contact_time_s": 14.05,
+      "first_contact_pose_hole_m_wxyz": [
+        0.0009992122650146484,
+        2.2351741790771484e-08,
+        1.6660690307646053e-06,
+        -0.9999999403953552,
+        -5.960464477539063e-08,
+        -4.789997547050007e-06,
+        0.0
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        0.000971674919128418,
+        -5.736947059631348e-07,
+        0.02499729108810425,
+        -0.9999999403953552,
+        -5.960464477539063e-08,
+        8.505428922944702e-06,
+        5.364418029785156e-07
+      ],
+      "peak_normal_n": 112.81864237797163,
+      "peak_tangent_n": 72.46903829467693,
+      "peak_resultant_n": 40.6485610570098,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -101.16375732421875,
+          -27.854663848876953,
+          41.449462890625
+        ],
+        "hole_tangential_force_world_n": [
+          66.58729553222656,
+          15.212753295898438,
+          -24.21705436706543
+        ],
+        "resultant_contact_force_world_n": [
+          -34.57646179199219,
+          -12.641910552978516,
+          17.23240852355957
+        ]
+      },
+      "peak_normal_residual_n": 129.69064213507983,
+      "point_normal_inconsistent_contact_samples": 3,
+      "median_measured_descent_speed_mm_s": 2.009868621826172,
+      "max_active_contact_angular_speed_rad_s": 1.7313338142943906,
+      "max_diagnostic_torque_nm": 0.3837233382050786,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.29395137469262134,
+      "force_reconstruction_rms_n": 1.3993921001617168e-05,
+      "force_reconstruction_max_residual_n": 0.0007409414262510763
+    },
+    {
+      "index": 10,
+      "name": "aligned_offset",
+      "x": 0,
+      "y": 0,
+      "speed": 2,
+      "offset": 1,
+      "turn": 0,
+      "repeat": 1,
+      "run": "2319865",
+      "samples": 3000,
+      "contact_samples": 10,
+      "active_contact_samples": 10,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": -0.0009955167770414608,
+      "first_contact_time_s": 14.05,
+      "first_contact_pose_hole_m_wxyz": [
+        0.0009992122650146484,
+        2.2351741790771484e-08,
+        1.6660690307646053e-06,
+        -0.9999999403953552,
+        -5.960464477539063e-08,
+        -4.789997547050007e-06,
+        0.0
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        0.000971674919128418,
+        -5.736947059631348e-07,
+        0.02499729108810425,
+        -0.9999999403953552,
+        -5.960464477539063e-08,
+        8.505428922944702e-06,
+        5.364418029785156e-07
+      ],
+      "peak_normal_n": 112.81864237797163,
+      "peak_tangent_n": 72.46903829467693,
+      "peak_resultant_n": 40.6485610570098,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -101.16375732421875,
+          -27.854663848876953,
+          41.449462890625
+        ],
+        "hole_tangential_force_world_n": [
+          66.58729553222656,
+          15.212753295898438,
+          -24.21705436706543
+        ],
+        "resultant_contact_force_world_n": [
+          -34.57646179199219,
+          -12.641910552978516,
+          17.23240852355957
+        ]
+      },
+      "peak_normal_residual_n": 129.69064213507983,
+      "point_normal_inconsistent_contact_samples": 3,
+      "median_measured_descent_speed_mm_s": 2.009868621826172,
+      "max_active_contact_angular_speed_rad_s": 1.7313338142943906,
+      "max_diagnostic_torque_nm": 0.3837233382050786,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.29395137469262134,
+      "force_reconstruction_rms_n": 1.3993921001617168e-05,
+      "force_reconstruction_max_residual_n": 0.0007409414262510763
+    },
+    {
+      "index": 11,
+      "name": "aligned_offset",
+      "x": 0,
+      "y": 0,
+      "speed": 2,
+      "offset": 1,
+      "turn": 0,
+      "repeat": 2,
+      "run": "2319874",
+      "samples": 3000,
+      "contact_samples": 10,
+      "active_contact_samples": 10,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": -0.0009955167770414608,
+      "first_contact_time_s": 14.05,
+      "first_contact_pose_hole_m_wxyz": [
+        0.0009992122650146484,
+        2.2351741790771484e-08,
+        1.6660690307646053e-06,
+        -0.9999999403953552,
+        -5.960464477539063e-08,
+        -4.789997547050007e-06,
+        0.0
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        0.000971674919128418,
+        -5.736947059631348e-07,
+        0.02499729108810425,
+        -0.9999999403953552,
+        -5.960464477539063e-08,
+        8.505428922944702e-06,
+        5.364418029785156e-07
+      ],
+      "peak_normal_n": 112.81864237797163,
+      "peak_tangent_n": 72.46903829467693,
+      "peak_resultant_n": 40.6485610570098,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -101.16375732421875,
+          -27.854663848876953,
+          41.449462890625
+        ],
+        "hole_tangential_force_world_n": [
+          66.58729553222656,
+          15.212753295898438,
+          -24.21705436706543
+        ],
+        "resultant_contact_force_world_n": [
+          -34.57646179199219,
+          -12.641910552978516,
+          17.23240852355957
+        ]
+      },
+      "peak_normal_residual_n": 129.69064213507983,
+      "point_normal_inconsistent_contact_samples": 3,
+      "median_measured_descent_speed_mm_s": 2.009868621826172,
+      "max_active_contact_angular_speed_rad_s": 1.7313338142943906,
+      "max_diagnostic_torque_nm": 0.3837233382050786,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.29395137469262134,
+      "force_reconstruction_rms_n": 1.3993921001617168e-05,
+      "force_reconstruction_max_residual_n": 0.0007409414262510763
+    },
+    {
+      "index": 12,
+      "name": "aligned_offset",
+      "x": 0,
+      "y": 0,
+      "speed": 5,
+      "offset": 1,
+      "turn": 0,
+      "repeat": 0,
+      "run": "2319636",
+      "samples": 1380,
+      "contact_samples": 586,
+      "active_contact_samples": 13,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": -0.0009657144546537655,
+      "first_contact_time_s": 6.55,
+      "first_contact_pose_hole_m_wxyz": [
+        0.000997006893157959,
+        1.4901161193847656e-07,
+        2.2770166397123592e-06,
+        -1.0,
+        0.0,
+        -1.3965337529953104e-05,
+        -1.7881393432617188e-07
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        0.0009748935699462891,
+        -8.121132850646973e-07,
+        0.02499395322799683,
+        -0.9999999403953552,
+        0.0,
+        2.175502959289588e-05,
+        7.748603820800781e-07
+      ],
+      "peak_normal_n": 54.72685446950339,
+      "peak_tangent_n": 28.68631994725642,
+      "peak_resultant_n": 26.44219370921614,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -50.02839660644531,
+          -10.406574249267578,
+          19.5931453704834
+        ],
+        "hole_tangential_force_world_n": [
+          27.312915802001953,
+          3.085195541381836,
+          -8.209211349487305
+        ],
+        "resultant_contact_force_world_n": [
+          -22.71548080444336,
+          -7.321378707885742,
+          11.383934020996094
+        ]
+      },
+      "peak_normal_residual_n": 52.89937261519333,
+      "point_normal_inconsistent_contact_samples": 7,
+      "median_measured_descent_speed_mm_s": 4.9629807472229,
+      "max_active_contact_angular_speed_rad_s": 0.9336200797410031,
+      "max_diagnostic_torque_nm": 0.14181625949121657,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.11979480968873558,
+      "force_reconstruction_rms_n": 1.3311318375188951e-05,
+      "force_reconstruction_max_residual_n": 0.00046712343604508275
+    },
+    {
+      "index": 13,
+      "name": "aligned_offset",
+      "x": 0,
+      "y": 0,
+      "speed": 5,
+      "offset": 1,
+      "turn": 0,
+      "repeat": 1,
+      "run": "2319885",
+      "samples": 1380,
+      "contact_samples": 586,
+      "active_contact_samples": 13,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": -0.0009657144546537655,
+      "first_contact_time_s": 6.55,
+      "first_contact_pose_hole_m_wxyz": [
+        0.000997006893157959,
+        1.4901161193847656e-07,
+        2.2770166397123592e-06,
+        -1.0,
+        0.0,
+        -1.3965337529953104e-05,
+        -1.7881393432617188e-07
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        0.0009748935699462891,
+        -8.121132850646973e-07,
+        0.02499395322799683,
+        -0.9999999403953552,
+        0.0,
+        2.175502959289588e-05,
+        7.748603820800781e-07
+      ],
+      "peak_normal_n": 54.72685446950339,
+      "peak_tangent_n": 28.68631994725642,
+      "peak_resultant_n": 26.44219370921614,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -50.02839660644531,
+          -10.406574249267578,
+          19.5931453704834
+        ],
+        "hole_tangential_force_world_n": [
+          27.312915802001953,
+          3.085195541381836,
+          -8.209211349487305
+        ],
+        "resultant_contact_force_world_n": [
+          -22.71548080444336,
+          -7.321378707885742,
+          11.383934020996094
+        ]
+      },
+      "peak_normal_residual_n": 52.89937261519333,
+      "point_normal_inconsistent_contact_samples": 7,
+      "median_measured_descent_speed_mm_s": 4.9629807472229,
+      "max_active_contact_angular_speed_rad_s": 0.9336200797410031,
+      "max_diagnostic_torque_nm": 0.14181625949121657,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.11979480968873558,
+      "force_reconstruction_rms_n": 1.3311318375188951e-05,
+      "force_reconstruction_max_residual_n": 0.00046712343604508275
+    },
+    {
+      "index": 14,
+      "name": "aligned_offset",
+      "x": 0,
+      "y": 0,
+      "speed": 5,
+      "offset": 1,
+      "turn": 0,
+      "repeat": 2,
+      "run": "2319893",
+      "samples": 1380,
+      "contact_samples": 586,
+      "active_contact_samples": 13,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": -0.0009657144546537655,
+      "first_contact_time_s": 6.55,
+      "first_contact_pose_hole_m_wxyz": [
+        0.000997006893157959,
+        1.4901161193847656e-07,
+        2.2770166397123592e-06,
+        -1.0,
+        0.0,
+        -1.3965337529953104e-05,
+        -1.7881393432617188e-07
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        0.0009748935699462891,
+        -8.121132850646973e-07,
+        0.02499395322799683,
+        -0.9999999403953552,
+        0.0,
+        2.175502959289588e-05,
+        7.748603820800781e-07
+      ],
+      "peak_normal_n": 54.72685446950339,
+      "peak_tangent_n": 28.68631994725642,
+      "peak_resultant_n": 26.44219370921614,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -50.02839660644531,
+          -10.406574249267578,
+          19.5931453704834
+        ],
+        "hole_tangential_force_world_n": [
+          27.312915802001953,
+          3.085195541381836,
+          -8.209211349487305
+        ],
+        "resultant_contact_force_world_n": [
+          -22.71548080444336,
+          -7.321378707885742,
+          11.383934020996094
+        ]
+      },
+      "peak_normal_residual_n": 52.89937261519333,
+      "point_normal_inconsistent_contact_samples": 7,
+      "median_measured_descent_speed_mm_s": 4.9629807472229,
+      "max_active_contact_angular_speed_rad_s": 0.9336200797410031,
+      "max_diagnostic_torque_nm": 0.14181625949121657,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.11979480968873558,
+      "force_reconstruction_rms_n": 1.3311318375188951e-05,
+      "force_reconstruction_max_residual_n": 0.00046712343604508275
+    },
+    {
+      "index": 15,
+      "name": "aligned_offset",
+      "x": 0,
+      "y": 0,
+      "speed": 10,
+      "offset": 1,
+      "turn": 0,
+      "repeat": 0,
+      "run": "2319895",
+      "samples": 840,
+      "contact_samples": 6,
+      "active_contact_samples": 6,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": -0.00615131855011275,
+      "first_contact_time_s": 4.058333333333334,
+      "first_contact_pose_hole_m_wxyz": [
+        0.0009955763816833496,
+        1.646578311920166e-06,
+        9.806156158476131e-07,
+        -1.0,
+        -1.0371208190917969e-05,
+        4.514965439739171e-06,
+        8.58306884765625e-06
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        0.0009805560111999512,
+        -1.259148120880127e-06,
+        0.02498930406570435,
+        -1.0,
+        0.0,
+        4.509213613346219e-05,
+        1.1920928955078125e-06
+      ],
+      "peak_normal_n": 123.87075911827758,
+      "peak_tangent_n": 79.75175494538651,
+      "peak_resultant_n": 44.503038023328,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -110.16770935058594,
+          -30.036544799804688,
+          48.008819580078125
+        ],
+        "hole_tangential_force_world_n": [
+          72.85199737548828,
+          16.030635833740234,
+          -28.212543487548828
+        ],
+        "resultant_contact_force_world_n": [
+          -37.315711975097656,
+          -14.005908966064453,
+          19.796276092529297
+        ]
+      },
+      "peak_normal_residual_n": 138.70510606634076,
+      "point_normal_inconsistent_contact_samples": 3,
+      "median_measured_descent_speed_mm_s": 9.858012199401855,
+      "max_active_contact_angular_speed_rad_s": 1.8620197370014577,
+      "max_diagnostic_torque_nm": 0.41739607948129426,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.3130231743111621,
+      "force_reconstruction_rms_n": 2.052406451177047e-05,
+      "force_reconstruction_max_residual_n": 0.000566143111604411
+    },
+    {
+      "index": 16,
+      "name": "aligned_offset",
+      "x": 0,
+      "y": 0,
+      "speed": 10,
+      "offset": 1,
+      "turn": 0,
+      "repeat": 1,
+      "run": "2319898",
+      "samples": 840,
+      "contact_samples": 6,
+      "active_contact_samples": 6,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": -0.00615131855011275,
+      "first_contact_time_s": 4.058333333333334,
+      "first_contact_pose_hole_m_wxyz": [
+        0.0009955763816833496,
+        1.646578311920166e-06,
+        9.806156158476131e-07,
+        -1.0,
+        -1.0371208190917969e-05,
+        4.514965439739171e-06,
+        8.58306884765625e-06
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        0.0009805560111999512,
+        -1.259148120880127e-06,
+        0.02498930406570435,
+        -1.0,
+        0.0,
+        4.509213613346219e-05,
+        1.1920928955078125e-06
+      ],
+      "peak_normal_n": 123.87075911827758,
+      "peak_tangent_n": 79.75175494538651,
+      "peak_resultant_n": 44.503038023328,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -110.16770935058594,
+          -30.036544799804688,
+          48.008819580078125
+        ],
+        "hole_tangential_force_world_n": [
+          72.85199737548828,
+          16.030635833740234,
+          -28.212543487548828
+        ],
+        "resultant_contact_force_world_n": [
+          -37.315711975097656,
+          -14.005908966064453,
+          19.796276092529297
+        ]
+      },
+      "peak_normal_residual_n": 138.70510606634076,
+      "point_normal_inconsistent_contact_samples": 3,
+      "median_measured_descent_speed_mm_s": 9.858012199401855,
+      "max_active_contact_angular_speed_rad_s": 1.8620197370014577,
+      "max_diagnostic_torque_nm": 0.41739607948129426,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.3130231743111621,
+      "force_reconstruction_rms_n": 2.052406451177047e-05,
+      "force_reconstruction_max_residual_n": 0.000566143111604411
+    },
+    {
+      "index": 17,
+      "name": "aligned_offset",
+      "x": 0,
+      "y": 0,
+      "speed": 10,
+      "offset": 1,
+      "turn": 0,
+      "repeat": 2,
+      "run": "2319899",
+      "samples": 840,
+      "contact_samples": 6,
+      "active_contact_samples": 6,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": -0.00615131855011275,
+      "first_contact_time_s": 4.058333333333334,
+      "first_contact_pose_hole_m_wxyz": [
+        0.0009955763816833496,
+        1.646578311920166e-06,
+        9.806156158476131e-07,
+        -1.0,
+        -1.0371208190917969e-05,
+        4.514965439739171e-06,
+        8.58306884765625e-06
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        0.0009805560111999512,
+        -1.259148120880127e-06,
+        0.02498930406570435,
+        -1.0,
+        0.0,
+        4.509213613346219e-05,
+        1.1920928955078125e-06
+      ],
+      "peak_normal_n": 123.87075911827758,
+      "peak_tangent_n": 79.75175494538651,
+      "peak_resultant_n": 44.503038023328,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -110.16770935058594,
+          -30.036544799804688,
+          48.008819580078125
+        ],
+        "hole_tangential_force_world_n": [
+          72.85199737548828,
+          16.030635833740234,
+          -28.212543487548828
+        ],
+        "resultant_contact_force_world_n": [
+          -37.315711975097656,
+          -14.005908966064453,
+          19.796276092529297
+        ]
+      },
+      "peak_normal_residual_n": 138.70510606634076,
+      "point_normal_inconsistent_contact_samples": 3,
+      "median_measured_descent_speed_mm_s": 9.858012199401855,
+      "max_active_contact_angular_speed_rad_s": 1.8620197370014577,
+      "max_diagnostic_torque_nm": 0.41739607948129426,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.3130231743111621,
+      "force_reconstruction_rms_n": 2.052406451177047e-05,
+      "force_reconstruction_max_residual_n": 0.000566143111604411
+    },
+    {
+      "index": 18,
+      "name": "tilt10_center",
+      "x": 10,
+      "y": 0,
+      "speed": 2,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 0,
+      "run": "2319903",
+      "samples": 3420,
+      "contact_samples": 1071,
+      "active_contact_samples": 399,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 8.502337217330929,
+      "first_contact_time_s": 19.583333333333336,
+      "first_contact_pose_hole_m_wxyz": [
+        1.6689300537109375e-06,
+        2.52649188041687e-05,
+        -0.004057335734367368,
+        -0.9961879253387451,
+        -0.08723235130310059,
+        2.108518674504012e-05,
+        -0.00010305643081665039
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        3.2782554626464844e-06,
+        -4.544854164123535e-07,
+        0.024996724843978885,
+        -0.9961950778961182,
+        -0.0871509313583374,
+        1.1102390089945402e-05,
+        -2.5033950805664062e-06
+      ],
+      "peak_normal_n": 5.586820878010614,
+      "peak_tangent_n": 3.8772716319410723,
+      "peak_resultant_n": 5.952436629206845,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -5.350475788116455,
+          1.0930979251861572,
+          1.1790306568145752
+        ],
+        "hole_tangential_force_world_n": [
+          1.7524991035461426,
+          -0.09754958003759384,
+          3.4572339057922363
+        ],
+        "resultant_contact_force_world_n": [
+          -3.5979766845703125,
+          0.9955483451485634,
+          4.6362645626068115
+        ]
+      },
+      "peak_normal_residual_n": 10.229358650903073,
+      "point_normal_inconsistent_contact_samples": 812,
+      "median_measured_descent_speed_mm_s": 1.9848346710205078,
+      "max_active_contact_angular_speed_rad_s": 0.03480438607132162,
+      "max_diagnostic_torque_nm": 0.05447963108579167,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.10764514908014541,
+      "force_reconstruction_rms_n": 2.1736894443629937e-06,
+      "force_reconstruction_max_residual_n": 1.7642421782728923e-05
+    },
+    {
+      "index": 19,
+      "name": "tilt10_center",
+      "x": 10,
+      "y": 0,
+      "speed": 2,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 1,
+      "run": "2319931",
+      "samples": 3420,
+      "contact_samples": 1071,
+      "active_contact_samples": 399,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 8.502337217330929,
+      "first_contact_time_s": 19.583333333333336,
+      "first_contact_pose_hole_m_wxyz": [
+        1.6689300537109375e-06,
+        2.52649188041687e-05,
+        -0.004057335734367368,
+        -0.9961879253387451,
+        -0.08723235130310059,
+        2.108518674504012e-05,
+        -0.00010305643081665039
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        3.2782554626464844e-06,
+        -4.544854164123535e-07,
+        0.024996724843978885,
+        -0.9961950778961182,
+        -0.0871509313583374,
+        1.1102390089945402e-05,
+        -2.5033950805664062e-06
+      ],
+      "peak_normal_n": 5.586820878010614,
+      "peak_tangent_n": 3.8772716319410723,
+      "peak_resultant_n": 5.952436629206845,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -5.350475788116455,
+          1.0930979251861572,
+          1.1790306568145752
+        ],
+        "hole_tangential_force_world_n": [
+          1.7524991035461426,
+          -0.09754958003759384,
+          3.4572339057922363
+        ],
+        "resultant_contact_force_world_n": [
+          -3.5979766845703125,
+          0.9955483451485634,
+          4.6362645626068115
+        ]
+      },
+      "peak_normal_residual_n": 10.229358650903073,
+      "point_normal_inconsistent_contact_samples": 812,
+      "median_measured_descent_speed_mm_s": 1.9848346710205078,
+      "max_active_contact_angular_speed_rad_s": 0.03480438607132162,
+      "max_diagnostic_torque_nm": 0.05447963108579167,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.10764514908014541,
+      "force_reconstruction_rms_n": 2.1736894443629937e-06,
+      "force_reconstruction_max_residual_n": 1.7642421782728923e-05
+    },
+    {
+      "index": 20,
+      "name": "tilt10_center",
+      "x": 10,
+      "y": 0,
+      "speed": 2,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 2,
+      "run": "2319955",
+      "samples": 3420,
+      "contact_samples": 1071,
+      "active_contact_samples": 399,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 8.502337217330929,
+      "first_contact_time_s": 19.583333333333336,
+      "first_contact_pose_hole_m_wxyz": [
+        1.6689300537109375e-06,
+        2.52649188041687e-05,
+        -0.004057335734367368,
+        -0.9961879253387451,
+        -0.08723235130310059,
+        2.108518674504012e-05,
+        -0.00010305643081665039
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        3.2782554626464844e-06,
+        -4.544854164123535e-07,
+        0.024996724843978885,
+        -0.9961950778961182,
+        -0.0871509313583374,
+        1.1102390089945402e-05,
+        -2.5033950805664062e-06
+      ],
+      "peak_normal_n": 5.586820878010614,
+      "peak_tangent_n": 3.8772716319410723,
+      "peak_resultant_n": 5.952436629206845,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -5.350475788116455,
+          1.0930979251861572,
+          1.1790306568145752
+        ],
+        "hole_tangential_force_world_n": [
+          1.7524991035461426,
+          -0.09754958003759384,
+          3.4572339057922363
+        ],
+        "resultant_contact_force_world_n": [
+          -3.5979766845703125,
+          0.9955483451485634,
+          4.6362645626068115
+        ]
+      },
+      "peak_normal_residual_n": 10.229358650903073,
+      "point_normal_inconsistent_contact_samples": 812,
+      "median_measured_descent_speed_mm_s": 1.9848346710205078,
+      "max_active_contact_angular_speed_rad_s": 0.03480438607132162,
+      "max_diagnostic_torque_nm": 0.05447963108579167,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.10764514908014541,
+      "force_reconstruction_rms_n": 2.1736894443629937e-06,
+      "force_reconstruction_max_residual_n": 1.7642421782728923e-05
+    },
+    {
+      "index": 21,
+      "name": "tilt10_center",
+      "x": 10,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 0,
+      "run": "2319957",
+      "samples": 1800,
+      "contact_samples": 500,
+      "active_contact_samples": 170,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 8.478286743164059,
+      "first_contact_time_s": 10.841666666666667,
+      "first_contact_pose_hole_m_wxyz": [
+        -1.3113021850585938e-06,
+        6.951391696929932e-06,
+        -0.003957363843917844,
+        -0.9961921572685242,
+        -0.0871838927268982,
+        7.339112926274538e-07,
+        -3.9637088775634766e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        6.794929504394531e-06,
+        -8.568167686462402e-07,
+        0.024993714809417727,
+        -0.9961950778961182,
+        -0.0871504545211792,
+        2.495491389709059e-05,
+        -3.4570693969726562e-06
+      ],
+      "peak_normal_n": 7.1148668818433345,
+      "peak_tangent_n": 5.46966611618805,
+      "peak_resultant_n": 6.366662658486393,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -6.376811981201172,
+          1.9515246152877808,
+          2.479748249053955
+        ],
+        "hole_tangential_force_world_n": [
+          4.289386749267578,
+          -0.848596453666687,
+          3.2860755920410156
+        ],
+        "resultant_contact_force_world_n": [
+          -2.0874252319335938,
+          1.1029281616210938,
+          5.765823841094971
+        ]
+      },
+      "peak_normal_residual_n": 14.042252207210337,
+      "point_normal_inconsistent_contact_samples": 397,
+      "median_measured_descent_speed_mm_s": 4.906654357910156,
+      "max_active_contact_angular_speed_rad_s": 0.05341886199576106,
+      "max_diagnostic_torque_nm": 0.04070327908541455,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.13064319577257286,
+      "force_reconstruction_rms_n": 4.245866290634804e-06,
+      "force_reconstruction_max_residual_n": 0.00012416508726340004
+    },
+    {
+      "index": 22,
+      "name": "tilt10_center",
+      "x": 10,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 1,
+      "run": "2319959",
+      "samples": 1800,
+      "contact_samples": 500,
+      "active_contact_samples": 170,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 8.478286743164059,
+      "first_contact_time_s": 10.841666666666667,
+      "first_contact_pose_hole_m_wxyz": [
+        -1.3113021850585938e-06,
+        6.951391696929932e-06,
+        -0.003957363843917844,
+        -0.9961921572685242,
+        -0.0871838927268982,
+        7.339112926274538e-07,
+        -3.9637088775634766e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        6.794929504394531e-06,
+        -8.568167686462402e-07,
+        0.024993714809417727,
+        -0.9961950778961182,
+        -0.0871504545211792,
+        2.495491389709059e-05,
+        -3.4570693969726562e-06
+      ],
+      "peak_normal_n": 7.1148668818433345,
+      "peak_tangent_n": 5.46966611618805,
+      "peak_resultant_n": 6.366662658486393,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -6.376811981201172,
+          1.9515246152877808,
+          2.479748249053955
+        ],
+        "hole_tangential_force_world_n": [
+          4.289386749267578,
+          -0.848596453666687,
+          3.2860755920410156
+        ],
+        "resultant_contact_force_world_n": [
+          -2.0874252319335938,
+          1.1029281616210938,
+          5.765823841094971
+        ]
+      },
+      "peak_normal_residual_n": 14.042252207210337,
+      "point_normal_inconsistent_contact_samples": 397,
+      "median_measured_descent_speed_mm_s": 4.906654357910156,
+      "max_active_contact_angular_speed_rad_s": 0.05341886199576106,
+      "max_diagnostic_torque_nm": 0.04070327908541455,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.13064319577257286,
+      "force_reconstruction_rms_n": 4.245866290634804e-06,
+      "force_reconstruction_max_residual_n": 0.00012416508726340004
+    },
+    {
+      "index": 23,
+      "name": "tilt10_center",
+      "x": 10,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 2,
+      "run": "2319962",
+      "samples": 1800,
+      "contact_samples": 500,
+      "active_contact_samples": 170,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 8.478286743164059,
+      "first_contact_time_s": 10.841666666666667,
+      "first_contact_pose_hole_m_wxyz": [
+        -1.3113021850585938e-06,
+        6.951391696929932e-06,
+        -0.003957363843917844,
+        -0.9961921572685242,
+        -0.0871838927268982,
+        7.339112926274538e-07,
+        -3.9637088775634766e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        6.794929504394531e-06,
+        -8.568167686462402e-07,
+        0.024993714809417727,
+        -0.9961950778961182,
+        -0.0871504545211792,
+        2.495491389709059e-05,
+        -3.4570693969726562e-06
+      ],
+      "peak_normal_n": 7.1148668818433345,
+      "peak_tangent_n": 5.46966611618805,
+      "peak_resultant_n": 6.366662658486393,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -6.376811981201172,
+          1.9515246152877808,
+          2.479748249053955
+        ],
+        "hole_tangential_force_world_n": [
+          4.289386749267578,
+          -0.848596453666687,
+          3.2860755920410156
+        ],
+        "resultant_contact_force_world_n": [
+          -2.0874252319335938,
+          1.1029281616210938,
+          5.765823841094971
+        ]
+      },
+      "peak_normal_residual_n": 14.042252207210337,
+      "point_normal_inconsistent_contact_samples": 397,
+      "median_measured_descent_speed_mm_s": 4.906654357910156,
+      "max_active_contact_angular_speed_rad_s": 0.05341886199576106,
+      "max_diagnostic_torque_nm": 0.04070327908541455,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.13064319577257286,
+      "force_reconstruction_rms_n": 4.245866290634804e-06,
+      "force_reconstruction_max_residual_n": 0.00012416508726340004
+    },
+    {
+      "index": 24,
+      "name": "tilt10_center",
+      "x": 10,
+      "y": 0,
+      "speed": 10,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 0,
+      "run": "2319963",
+      "samples": 1260,
+      "contact_samples": 307,
+      "active_contact_samples": 91,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 8.512395501136776,
+      "first_contact_time_s": 7.95,
+      "first_contact_pose_hole_m_wxyz": [
+        -4.410743713378906e-06,
+        1.5556812286376953e-05,
+        -0.003989744067192075,
+        -0.9961888790130615,
+        -0.08722209930419922,
+        -1.1796917533501983e-05,
+        -8.26120376586914e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        1.2516975402832031e-05,
+        -1.5348196029663086e-06,
+        0.02498849940299988,
+        -0.9961952567100525,
+        -0.08714944124221802,
+        4.764476034324616e-05,
+        -5.125999450683594e-06
+      ],
+      "peak_normal_n": 8.350308686096797,
+      "peak_tangent_n": 6.459222841260953,
+      "peak_resultant_n": 7.956146311121947,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -6.941751480102539,
+          3.383334159851074,
+          3.176915407180786
+        ],
+        "hole_tangential_force_world_n": [
+          3.9863874912261963,
+          -1.8966286182403564,
+          2.9857096672058105
+        ],
+        "resultant_contact_force_world_n": [
+          -2.9553639888763428,
+          1.4867055416107178,
+          6.162625074386597
+        ]
+      },
+      "peak_normal_residual_n": 13.943277510975847,
+      "point_normal_inconsistent_contact_samples": 260,
+      "median_measured_descent_speed_mm_s": 9.81152057647705,
+      "max_active_contact_angular_speed_rad_s": 0.07987591934567838,
+      "max_diagnostic_torque_nm": 0.04589000061740425,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.17365436622512317,
+      "force_reconstruction_rms_n": 8.602788766432752e-06,
+      "force_reconstruction_max_residual_n": 0.00026363246085376067
+    },
+    {
+      "index": 25,
+      "name": "tilt10_center",
+      "x": 10,
+      "y": 0,
+      "speed": 10,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 1,
+      "run": "2319965",
+      "samples": 1260,
+      "contact_samples": 307,
+      "active_contact_samples": 91,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 8.512395501136776,
+      "first_contact_time_s": 7.95,
+      "first_contact_pose_hole_m_wxyz": [
+        -4.410743713378906e-06,
+        1.5556812286376953e-05,
+        -0.003989744067192075,
+        -0.9961888790130615,
+        -0.08722209930419922,
+        -1.1796917533501983e-05,
+        -8.26120376586914e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        1.2516975402832031e-05,
+        -1.5348196029663086e-06,
+        0.02498849940299988,
+        -0.9961952567100525,
+        -0.08714944124221802,
+        4.764476034324616e-05,
+        -5.125999450683594e-06
+      ],
+      "peak_normal_n": 8.350308686096797,
+      "peak_tangent_n": 6.459222841260953,
+      "peak_resultant_n": 7.956146311121947,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -6.941751480102539,
+          3.383334159851074,
+          3.176915407180786
+        ],
+        "hole_tangential_force_world_n": [
+          3.9863874912261963,
+          -1.8966286182403564,
+          2.9857096672058105
+        ],
+        "resultant_contact_force_world_n": [
+          -2.9553639888763428,
+          1.4867055416107178,
+          6.162625074386597
+        ]
+      },
+      "peak_normal_residual_n": 13.943277510975847,
+      "point_normal_inconsistent_contact_samples": 260,
+      "median_measured_descent_speed_mm_s": 9.81152057647705,
+      "max_active_contact_angular_speed_rad_s": 0.07987591934567838,
+      "max_diagnostic_torque_nm": 0.04589000061740425,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.17365436622512317,
+      "force_reconstruction_rms_n": 8.602788766432752e-06,
+      "force_reconstruction_max_residual_n": 0.00026363246085376067
+    },
+    {
+      "index": 26,
+      "name": "tilt10_center",
+      "x": 10,
+      "y": 0,
+      "speed": 10,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 2,
+      "run": "2319988",
+      "samples": 1260,
+      "contact_samples": 307,
+      "active_contact_samples": 91,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 8.512395501136776,
+      "first_contact_time_s": 7.95,
+      "first_contact_pose_hole_m_wxyz": [
+        -4.410743713378906e-06,
+        1.5556812286376953e-05,
+        -0.003989744067192075,
+        -0.9961888790130615,
+        -0.08722209930419922,
+        -1.1796917533501983e-05,
+        -8.26120376586914e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        1.2516975402832031e-05,
+        -1.5348196029663086e-06,
+        0.02498849940299988,
+        -0.9961952567100525,
+        -0.08714944124221802,
+        4.764476034324616e-05,
+        -5.125999450683594e-06
+      ],
+      "peak_normal_n": 8.350308686096797,
+      "peak_tangent_n": 6.459222841260953,
+      "peak_resultant_n": 7.956146311121947,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -6.941751480102539,
+          3.383334159851074,
+          3.176915407180786
+        ],
+        "hole_tangential_force_world_n": [
+          3.9863874912261963,
+          -1.8966286182403564,
+          2.9857096672058105
+        ],
+        "resultant_contact_force_world_n": [
+          -2.9553639888763428,
+          1.4867055416107178,
+          6.162625074386597
+        ]
+      },
+      "peak_normal_residual_n": 13.943277510975847,
+      "point_normal_inconsistent_contact_samples": 260,
+      "median_measured_descent_speed_mm_s": 9.81152057647705,
+      "max_active_contact_angular_speed_rad_s": 0.07987591934567838,
+      "max_diagnostic_torque_nm": 0.04589000061740425,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.17365436622512317,
+      "force_reconstruction_rms_n": 8.602788766432752e-06,
+      "force_reconstruction_max_residual_n": 0.00026363246085376067
+    },
+    {
+      "index": 27,
+      "name": "tilt20_center",
+      "x": 20,
+      "y": 0,
+      "speed": 2,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 0,
+      "run": "2319992",
+      "samples": 4020,
+      "contact_samples": 1213,
+      "active_contact_samples": 343,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 4.125702261924741,
+      "first_contact_time_s": 23.400000000000002,
+      "first_contact_pose_hole_m_wxyz": [
+        1.3649463653564453e-05,
+        9.938329458236694e-05,
+        -0.0016325144767761202,
+        -0.9847526550292969,
+        -0.1739593744277954,
+        0.00012904906179755926,
+        -0.00041365623474121094
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        1.3113021850585938e-06,
+        -4.544854164123535e-07,
+        0.024994906902313235,
+        -0.9848085641860962,
+        -0.17364346981048584,
+        7.735048711765558e-06,
+        -3.6954879760742188e-06
+      ],
+      "peak_normal_n": 6.074467756889423,
+      "peak_tangent_n": 4.47865574454002,
+      "peak_resultant_n": 7.819134366102774,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -4.287957668304443,
+          2.564112901687622,
+          3.455127000808716
+        ],
+        "hole_tangential_force_world_n": [
+          1.732163906097412,
+          -2.1729161739349365,
+          2.185861349105835
+        ],
+        "resultant_contact_force_world_n": [
+          -2.5557937622070312,
+          0.39119672775268555,
+          5.640988349914551
+        ]
+      },
+      "peak_normal_residual_n": 8.956526879857456,
+      "point_normal_inconsistent_contact_samples": 1088,
+      "median_measured_descent_speed_mm_s": 1.983046531677246,
+      "max_active_contact_angular_speed_rad_s": 0.029626836907229212,
+      "max_diagnostic_torque_nm": 0.026715533560639642,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.07401384203482764,
+      "force_reconstruction_rms_n": 3.863058863860306e-06,
+      "force_reconstruction_max_residual_n": 3.0368602108121385e-05
+    },
+    {
+      "index": 28,
+      "name": "tilt20_center",
+      "x": 20,
+      "y": 0,
+      "speed": 2,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 1,
+      "run": "2320002",
+      "samples": 4020,
+      "contact_samples": 1213,
+      "active_contact_samples": 343,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 4.125702261924741,
+      "first_contact_time_s": 23.400000000000002,
+      "first_contact_pose_hole_m_wxyz": [
+        1.3649463653564453e-05,
+        9.938329458236694e-05,
+        -0.0016325144767761202,
+        -0.9847526550292969,
+        -0.1739593744277954,
+        0.00012904906179755926,
+        -0.00041365623474121094
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        1.3113021850585938e-06,
+        -4.544854164123535e-07,
+        0.024994906902313235,
+        -0.9848085641860962,
+        -0.17364346981048584,
+        7.735048711765558e-06,
+        -3.6954879760742188e-06
+      ],
+      "peak_normal_n": 6.074467756889423,
+      "peak_tangent_n": 4.47865574454002,
+      "peak_resultant_n": 7.819134366102774,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -4.287957668304443,
+          2.564112901687622,
+          3.455127000808716
+        ],
+        "hole_tangential_force_world_n": [
+          1.732163906097412,
+          -2.1729161739349365,
+          2.185861349105835
+        ],
+        "resultant_contact_force_world_n": [
+          -2.5557937622070312,
+          0.39119672775268555,
+          5.640988349914551
+        ]
+      },
+      "peak_normal_residual_n": 8.956526879857456,
+      "point_normal_inconsistent_contact_samples": 1088,
+      "median_measured_descent_speed_mm_s": 1.983046531677246,
+      "max_active_contact_angular_speed_rad_s": 0.029626836907229212,
+      "max_diagnostic_torque_nm": 0.026715533560639642,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.07401384203482764,
+      "force_reconstruction_rms_n": 3.863058863860306e-06,
+      "force_reconstruction_max_residual_n": 3.0368602108121385e-05
+    },
+    {
+      "index": 29,
+      "name": "tilt20_center",
+      "x": 20,
+      "y": 0,
+      "speed": 2,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 2,
+      "run": "2320028",
+      "samples": 4020,
+      "contact_samples": 1213,
+      "active_contact_samples": 343,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 4.125702261924741,
+      "first_contact_time_s": 23.400000000000002,
+      "first_contact_pose_hole_m_wxyz": [
+        1.3649463653564453e-05,
+        9.938329458236694e-05,
+        -0.0016325144767761202,
+        -0.9847526550292969,
+        -0.1739593744277954,
+        0.00012904906179755926,
+        -0.00041365623474121094
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        1.3113021850585938e-06,
+        -4.544854164123535e-07,
+        0.024994906902313235,
+        -0.9848085641860962,
+        -0.17364346981048584,
+        7.735048711765558e-06,
+        -3.6954879760742188e-06
+      ],
+      "peak_normal_n": 6.074467756889423,
+      "peak_tangent_n": 4.47865574454002,
+      "peak_resultant_n": 7.819134366102774,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -4.287957668304443,
+          2.564112901687622,
+          3.455127000808716
+        ],
+        "hole_tangential_force_world_n": [
+          1.732163906097412,
+          -2.1729161739349365,
+          2.185861349105835
+        ],
+        "resultant_contact_force_world_n": [
+          -2.5557937622070312,
+          0.39119672775268555,
+          5.640988349914551
+        ]
+      },
+      "peak_normal_residual_n": 8.956526879857456,
+      "point_normal_inconsistent_contact_samples": 1088,
+      "median_measured_descent_speed_mm_s": 1.983046531677246,
+      "max_active_contact_angular_speed_rad_s": 0.029626836907229212,
+      "max_diagnostic_torque_nm": 0.026715533560639642,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.07401384203482764,
+      "force_reconstruction_rms_n": 3.863058863860306e-06,
+      "force_reconstruction_max_residual_n": 3.0368602108121385e-05
+    },
+    {
+      "index": 30,
+      "name": "tilt20_center",
+      "x": 20,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 0,
+      "run": "2320038",
+      "samples": 2400,
+      "contact_samples": 562,
+      "active_contact_samples": 142,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 4.118952035903928,
+      "first_contact_time_s": 15.325000000000001,
+      "first_contact_pose_hole_m_wxyz": [
+        1.7285346984863281e-06,
+        4.693865776062012e-06,
+        -0.001373517394065854,
+        -0.9848037958145142,
+        -0.17367064952850342,
+        1.11682566057425e-05,
+        -3.534555435180664e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        4.649162292480469e-06,
+        -1.0058283805847168e-06,
+        0.0249915988445282,
+        -0.9848087430000305,
+        -0.1736423373222351,
+        2.1077161363791674e-05,
+        -5.9604644775390625e-06
+      ],
+      "peak_normal_n": 6.01374579997762,
+      "peak_tangent_n": 5.560169897199343,
+      "peak_resultant_n": 7.315881687565643,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -4.538134574890137,
+          0.09507913887500763,
+          3.944798231124878
+        ],
+        "hole_tangential_force_world_n": [
+          4.45565128326416,
+          0.08317622542381287,
+          -3.3250176906585693
+        ],
+        "resultant_contact_force_world_n": [
+          -0.08248329162597656,
+          0.1782553642988205,
+          0.6197805404663086
+        ]
+      },
+      "peak_normal_residual_n": 9.007823190875303,
+      "point_normal_inconsistent_contact_samples": 510,
+      "median_measured_descent_speed_mm_s": 4.913806915283203,
+      "max_active_contact_angular_speed_rad_s": 0.0357874851685122,
+      "max_diagnostic_torque_nm": 0.025851255418718265,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.056164234424508665,
+      "force_reconstruction_rms_n": 2.73915803451263e-06,
+      "force_reconstruction_max_residual_n": 4.1008056120226384e-05
+    },
+    {
+      "index": 31,
+      "name": "tilt20_center",
+      "x": 20,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 1,
+      "run": "2320042",
+      "samples": 2400,
+      "contact_samples": 562,
+      "active_contact_samples": 142,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 4.118952035903928,
+      "first_contact_time_s": 15.325000000000001,
+      "first_contact_pose_hole_m_wxyz": [
+        1.7285346984863281e-06,
+        4.693865776062012e-06,
+        -0.001373517394065854,
+        -0.9848037958145142,
+        -0.17367064952850342,
+        1.11682566057425e-05,
+        -3.534555435180664e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        4.649162292480469e-06,
+        -1.0058283805847168e-06,
+        0.0249915988445282,
+        -0.9848087430000305,
+        -0.1736423373222351,
+        2.1077161363791674e-05,
+        -5.9604644775390625e-06
+      ],
+      "peak_normal_n": 6.01374579997762,
+      "peak_tangent_n": 5.560169897199343,
+      "peak_resultant_n": 7.315881687565643,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -4.538134574890137,
+          0.09507913887500763,
+          3.944798231124878
+        ],
+        "hole_tangential_force_world_n": [
+          4.45565128326416,
+          0.08317622542381287,
+          -3.3250176906585693
+        ],
+        "resultant_contact_force_world_n": [
+          -0.08248329162597656,
+          0.1782553642988205,
+          0.6197805404663086
+        ]
+      },
+      "peak_normal_residual_n": 9.007823190875303,
+      "point_normal_inconsistent_contact_samples": 510,
+      "median_measured_descent_speed_mm_s": 4.913806915283203,
+      "max_active_contact_angular_speed_rad_s": 0.0357874851685122,
+      "max_diagnostic_torque_nm": 0.025851255418718265,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.056164234424508665,
+      "force_reconstruction_rms_n": 2.73915803451263e-06,
+      "force_reconstruction_max_residual_n": 4.1008056120226384e-05
+    },
+    {
+      "index": 32,
+      "name": "tilt20_center",
+      "x": 20,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 2,
+      "run": "2320043",
+      "samples": 2400,
+      "contact_samples": 562,
+      "active_contact_samples": 142,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 4.118952035903928,
+      "first_contact_time_s": 15.325000000000001,
+      "first_contact_pose_hole_m_wxyz": [
+        1.7285346984863281e-06,
+        4.693865776062012e-06,
+        -0.001373517394065854,
+        -0.9848037958145142,
+        -0.17367064952850342,
+        1.11682566057425e-05,
+        -3.534555435180664e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        4.649162292480469e-06,
+        -1.0058283805847168e-06,
+        0.0249915988445282,
+        -0.9848087430000305,
+        -0.1736423373222351,
+        2.1077161363791674e-05,
+        -5.9604644775390625e-06
+      ],
+      "peak_normal_n": 6.01374579997762,
+      "peak_tangent_n": 5.560169897199343,
+      "peak_resultant_n": 7.315881687565643,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -4.538134574890137,
+          0.09507913887500763,
+          3.944798231124878
+        ],
+        "hole_tangential_force_world_n": [
+          4.45565128326416,
+          0.08317622542381287,
+          -3.3250176906585693
+        ],
+        "resultant_contact_force_world_n": [
+          -0.08248329162597656,
+          0.1782553642988205,
+          0.6197805404663086
+        ]
+      },
+      "peak_normal_residual_n": 9.007823190875303,
+      "point_normal_inconsistent_contact_samples": 510,
+      "median_measured_descent_speed_mm_s": 4.913806915283203,
+      "max_active_contact_angular_speed_rad_s": 0.0357874851685122,
+      "max_diagnostic_torque_nm": 0.025851255418718265,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.056164234424508665,
+      "force_reconstruction_rms_n": 2.73915803451263e-06,
+      "force_reconstruction_max_residual_n": 4.1008056120226384e-05
+    },
+    {
+      "index": 33,
+      "name": "tilt20_center",
+      "x": 20,
+      "y": 0,
+      "speed": 10,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 0,
+      "run": "2320052",
+      "samples": 1860,
+      "contact_samples": 338,
+      "active_contact_samples": 74,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 4.1251658201217625,
+      "first_contact_time_s": 12.691666666666666,
+      "first_contact_pose_hole_m_wxyz": [
+        -1.4901161193847656e-06,
+        1.8738210201263428e-05,
+        -0.001409429192543027,
+        -0.9847918152809143,
+        -0.17373818159103394,
+        1.436245656805113e-05,
+        -0.00011307001113891602
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        1.0073184967041016e-05,
+        -1.944601535797119e-06,
+        0.0249865175485611,
+        -0.9848090410232544,
+        -0.17364037036895752,
+        4.392354458104819e-05,
+        -9.5367431640625e-06
+      ],
+      "peak_normal_n": 5.475480725829001,
+      "peak_tangent_n": 4.581158683741415,
+      "peak_resultant_n": 8.044320209013588,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -4.299854278564453,
+          1.4771623611450195,
+          3.051251173019409
+        ],
+        "hole_tangential_force_world_n": [
+          1.3261547088623047,
+          -1.603651523590088,
+          4.081253528594971
+        ],
+        "resultant_contact_force_world_n": [
+          -2.9736995697021484,
+          -0.12648916244506836,
+          7.13250470161438
+        ]
+      },
+      "peak_normal_residual_n": 9.389215919536763,
+      "point_normal_inconsistent_contact_samples": 313,
+      "median_measured_descent_speed_mm_s": 9.814202785491943,
+      "max_active_contact_angular_speed_rad_s": 0.04288674908495174,
+      "max_diagnostic_torque_nm": 0.018367888573633834,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.05766106484058032,
+      "force_reconstruction_rms_n": 2.8834816558294643e-06,
+      "force_reconstruction_max_residual_n": 5.013616298389534e-05
+    },
+    {
+      "index": 34,
+      "name": "tilt20_center",
+      "x": 20,
+      "y": 0,
+      "speed": 10,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 1,
+      "run": "2320071",
+      "samples": 1860,
+      "contact_samples": 338,
+      "active_contact_samples": 74,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 4.1251658201217625,
+      "first_contact_time_s": 12.691666666666666,
+      "first_contact_pose_hole_m_wxyz": [
+        -1.4901161193847656e-06,
+        1.8738210201263428e-05,
+        -0.001409429192543027,
+        -0.9847918152809143,
+        -0.17373818159103394,
+        1.436245656805113e-05,
+        -0.00011307001113891602
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        1.0073184967041016e-05,
+        -1.944601535797119e-06,
+        0.0249865175485611,
+        -0.9848090410232544,
+        -0.17364037036895752,
+        4.392354458104819e-05,
+        -9.5367431640625e-06
+      ],
+      "peak_normal_n": 5.475480725829001,
+      "peak_tangent_n": 4.581158683741415,
+      "peak_resultant_n": 8.044320209013588,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -4.299854278564453,
+          1.4771623611450195,
+          3.051251173019409
+        ],
+        "hole_tangential_force_world_n": [
+          1.3261547088623047,
+          -1.603651523590088,
+          4.081253528594971
+        ],
+        "resultant_contact_force_world_n": [
+          -2.9736995697021484,
+          -0.12648916244506836,
+          7.13250470161438
+        ]
+      },
+      "peak_normal_residual_n": 9.389215919536763,
+      "point_normal_inconsistent_contact_samples": 313,
+      "median_measured_descent_speed_mm_s": 9.814202785491943,
+      "max_active_contact_angular_speed_rad_s": 0.04288674908495174,
+      "max_diagnostic_torque_nm": 0.018367888573633834,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.05766106484058032,
+      "force_reconstruction_rms_n": 2.8834816558294643e-06,
+      "force_reconstruction_max_residual_n": 5.013616298389534e-05
+    },
+    {
+      "index": 35,
+      "name": "tilt20_center",
+      "x": 20,
+      "y": 0,
+      "speed": 10,
+      "offset": 0,
+      "turn": 0,
+      "repeat": 2,
+      "run": "2320074",
+      "samples": 1860,
+      "contact_samples": 338,
+      "active_contact_samples": 74,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 4.1251658201217625,
+      "first_contact_time_s": 12.691666666666666,
+      "first_contact_pose_hole_m_wxyz": [
+        -1.4901161193847656e-06,
+        1.8738210201263428e-05,
+        -0.001409429192543027,
+        -0.9847918152809143,
+        -0.17373818159103394,
+        1.436245656805113e-05,
+        -0.00011307001113891602
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        1.0073184967041016e-05,
+        -1.944601535797119e-06,
+        0.0249865175485611,
+        -0.9848090410232544,
+        -0.17364037036895752,
+        4.392354458104819e-05,
+        -9.5367431640625e-06
+      ],
+      "peak_normal_n": 5.475480725829001,
+      "peak_tangent_n": 4.581158683741415,
+      "peak_resultant_n": 8.044320209013588,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -4.299854278564453,
+          1.4771623611450195,
+          3.051251173019409
+        ],
+        "hole_tangential_force_world_n": [
+          1.3261547088623047,
+          -1.603651523590088,
+          4.081253528594971
+        ],
+        "resultant_contact_force_world_n": [
+          -2.9736995697021484,
+          -0.12648916244506836,
+          7.13250470161438
+        ]
+      },
+      "peak_normal_residual_n": 9.389215919536763,
+      "point_normal_inconsistent_contact_samples": 313,
+      "median_measured_descent_speed_mm_s": 9.814202785491943,
+      "max_active_contact_angular_speed_rad_s": 0.04288674908495174,
+      "max_diagnostic_torque_nm": 0.018367888573633834,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.05766106484058032,
+      "force_reconstruction_rms_n": 2.8834816558294643e-06,
+      "force_reconstruction_max_residual_n": 5.013616298389534e-05
+    },
+    {
+      "index": 36,
+      "name": "tilt10_contact_turn",
+      "x": 10,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": -2,
+      "repeat": 0,
+      "run": "2320075",
+      "samples": 1800,
+      "contact_samples": 500,
+      "active_contact_samples": 248,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 13.101491212844845,
+      "first_contact_time_s": 10.841666666666667,
+      "first_contact_pose_hole_m_wxyz": [
+        -1.3113021850585938e-06,
+        6.951391696929932e-06,
+        -0.003957363843917844,
+        -0.9961921572685242,
+        -0.0871838927268982,
+        7.339112926274538e-07,
+        -3.9637088775634766e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        6.794929504394531e-06,
+        -8.568167686462402e-07,
+        0.024993714809417727,
+        -0.9961950778961182,
+        -0.0871504545211792,
+        2.495491389709059e-05,
+        -3.4570693969726562e-06
+      ],
+      "peak_normal_n": 6.638428407435194,
+      "peak_tangent_n": 7.170709041208961,
+      "peak_resultant_n": 8.747435836941685,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -5.613918781280518,
+          1.5631566047668457,
+          3.179495096206665
+        ],
+        "hole_tangential_force_world_n": [
+          3.574042320251465,
+          1.8370981216430664,
+          0.15099143981933594
+        ],
+        "resultant_contact_force_world_n": [
+          -2.0398764610290527,
+          3.400254726409912,
+          3.330486536026001
+        ]
+      },
+      "peak_normal_residual_n": 14.802297924766316,
+      "point_normal_inconsistent_contact_samples": 71,
+      "median_measured_descent_speed_mm_s": 4.9307942390441895,
+      "max_active_contact_angular_speed_rad_s": 0.20866446251387408,
+      "max_diagnostic_torque_nm": 0.2524819788042309,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.38947478610551484,
+      "force_reconstruction_rms_n": 3.199620860834832e-06,
+      "force_reconstruction_max_residual_n": 5.700015556872035e-05
+    },
+    {
+      "index": 37,
+      "name": "tilt10_contact_turn",
+      "x": 10,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": -2,
+      "repeat": 1,
+      "run": "2320081",
+      "samples": 1800,
+      "contact_samples": 500,
+      "active_contact_samples": 248,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 13.101491212844845,
+      "first_contact_time_s": 10.841666666666667,
+      "first_contact_pose_hole_m_wxyz": [
+        -1.3113021850585938e-06,
+        6.951391696929932e-06,
+        -0.003957363843917844,
+        -0.9961921572685242,
+        -0.0871838927268982,
+        7.339112926274538e-07,
+        -3.9637088775634766e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        6.794929504394531e-06,
+        -8.568167686462402e-07,
+        0.024993714809417727,
+        -0.9961950778961182,
+        -0.0871504545211792,
+        2.495491389709059e-05,
+        -3.4570693969726562e-06
+      ],
+      "peak_normal_n": 6.638428407435194,
+      "peak_tangent_n": 7.170709041208961,
+      "peak_resultant_n": 8.747435836941685,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -5.613918781280518,
+          1.5631566047668457,
+          3.179495096206665
+        ],
+        "hole_tangential_force_world_n": [
+          3.574042320251465,
+          1.8370981216430664,
+          0.15099143981933594
+        ],
+        "resultant_contact_force_world_n": [
+          -2.0398764610290527,
+          3.400254726409912,
+          3.330486536026001
+        ]
+      },
+      "peak_normal_residual_n": 14.802297924766316,
+      "point_normal_inconsistent_contact_samples": 71,
+      "median_measured_descent_speed_mm_s": 4.9307942390441895,
+      "max_active_contact_angular_speed_rad_s": 0.20866446251387408,
+      "max_diagnostic_torque_nm": 0.2524819788042309,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.38947478610551484,
+      "force_reconstruction_rms_n": 3.199620860834832e-06,
+      "force_reconstruction_max_residual_n": 5.700015556872035e-05
+    },
+    {
+      "index": 38,
+      "name": "tilt10_contact_turn",
+      "x": 10,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": -2,
+      "repeat": 2,
+      "run": "2320166",
+      "samples": 1800,
+      "contact_samples": 500,
+      "active_contact_samples": 248,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 13.101491212844845,
+      "first_contact_time_s": 10.841666666666667,
+      "first_contact_pose_hole_m_wxyz": [
+        -1.3113021850585938e-06,
+        6.951391696929932e-06,
+        -0.003957363843917844,
+        -0.9961921572685242,
+        -0.0871838927268982,
+        7.339112926274538e-07,
+        -3.9637088775634766e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        6.794929504394531e-06,
+        -8.568167686462402e-07,
+        0.024993714809417727,
+        -0.9961950778961182,
+        -0.0871504545211792,
+        2.495491389709059e-05,
+        -3.4570693969726562e-06
+      ],
+      "peak_normal_n": 6.638428407435194,
+      "peak_tangent_n": 7.170709041208961,
+      "peak_resultant_n": 8.747435836941685,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -5.613918781280518,
+          1.5631566047668457,
+          3.179495096206665
+        ],
+        "hole_tangential_force_world_n": [
+          3.574042320251465,
+          1.8370981216430664,
+          0.15099143981933594
+        ],
+        "resultant_contact_force_world_n": [
+          -2.0398764610290527,
+          3.400254726409912,
+          3.330486536026001
+        ]
+      },
+      "peak_normal_residual_n": 14.802297924766316,
+      "point_normal_inconsistent_contact_samples": 71,
+      "median_measured_descent_speed_mm_s": 4.9307942390441895,
+      "max_active_contact_angular_speed_rad_s": 0.20866446251387408,
+      "max_diagnostic_torque_nm": 0.2524819788042309,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.38947478610551484,
+      "force_reconstruction_rms_n": 3.199620860834832e-06,
+      "force_reconstruction_max_residual_n": 5.700015556872035e-05
+    },
+    {
+      "index": 39,
+      "name": "tilt10_contact_turn",
+      "x": 10,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": 2,
+      "repeat": 0,
+      "run": "2320169",
+      "samples": 1800,
+      "contact_samples": 500,
+      "active_contact_samples": 128,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 7.353561997413633,
+      "first_contact_time_s": 10.841666666666667,
+      "first_contact_pose_hole_m_wxyz": [
+        -1.3113021850585938e-06,
+        6.951391696929932e-06,
+        -0.003957363843917844,
+        -0.9961921572685242,
+        -0.0871838927268982,
+        7.339112926274538e-07,
+        -3.9637088775634766e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        6.794929504394531e-06,
+        -8.568167686462402e-07,
+        0.024993714809417727,
+        -0.9961950778961182,
+        -0.0871504545211792,
+        2.495491389709059e-05,
+        -3.4570693969726562e-06
+      ],
+      "peak_normal_n": 7.3987291721737245,
+      "peak_tangent_n": 5.336284033288413,
+      "peak_resultant_n": 4.857854891492682,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -0.9329848289489746,
+          4.268447399139404,
+          5.970853328704834
+        ],
+        "hole_tangential_force_world_n": [
+          0.37492477893829346,
+          -1.2267837524414062,
+          -4.974520206451416
+        ],
+        "resultant_contact_force_world_n": [
+          -0.5580600500106812,
+          3.041663646697998,
+          0.996333122253418
+        ]
+      },
+      "peak_normal_residual_n": 14.372142687587584,
+      "point_normal_inconsistent_contact_samples": 425,
+      "median_measured_descent_speed_mm_s": 4.917383193969727,
+      "max_active_contact_angular_speed_rad_s": 0.0479453267444633,
+      "max_diagnostic_torque_nm": 0.18683262751042493,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.2530133097535206,
+      "force_reconstruction_rms_n": 9.258831894259085e-06,
+      "force_reconstruction_max_residual_n": 0.00012001397683906565
+    },
+    {
+      "index": 40,
+      "name": "tilt10_contact_turn",
+      "x": 10,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": 2,
+      "repeat": 1,
+      "run": "2320174",
+      "samples": 1800,
+      "contact_samples": 500,
+      "active_contact_samples": 128,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 7.353561997413633,
+      "first_contact_time_s": 10.841666666666667,
+      "first_contact_pose_hole_m_wxyz": [
+        -1.3113021850585938e-06,
+        6.951391696929932e-06,
+        -0.003957363843917844,
+        -0.9961921572685242,
+        -0.0871838927268982,
+        7.339112926274538e-07,
+        -3.9637088775634766e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        6.794929504394531e-06,
+        -8.568167686462402e-07,
+        0.024993714809417727,
+        -0.9961950778961182,
+        -0.0871504545211792,
+        2.495491389709059e-05,
+        -3.4570693969726562e-06
+      ],
+      "peak_normal_n": 7.3987291721737245,
+      "peak_tangent_n": 5.336284033288413,
+      "peak_resultant_n": 4.857854891492682,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -0.9329848289489746,
+          4.268447399139404,
+          5.970853328704834
+        ],
+        "hole_tangential_force_world_n": [
+          0.37492477893829346,
+          -1.2267837524414062,
+          -4.974520206451416
+        ],
+        "resultant_contact_force_world_n": [
+          -0.5580600500106812,
+          3.041663646697998,
+          0.996333122253418
+        ]
+      },
+      "peak_normal_residual_n": 14.372142687587584,
+      "point_normal_inconsistent_contact_samples": 425,
+      "median_measured_descent_speed_mm_s": 4.917383193969727,
+      "max_active_contact_angular_speed_rad_s": 0.0479453267444633,
+      "max_diagnostic_torque_nm": 0.18683262751042493,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.2530133097535206,
+      "force_reconstruction_rms_n": 9.258831894259085e-06,
+      "force_reconstruction_max_residual_n": 0.00012001397683906565
+    },
+    {
+      "index": 41,
+      "name": "tilt10_contact_turn",
+      "x": 10,
+      "y": 0,
+      "speed": 5,
+      "offset": 0,
+      "turn": 2,
+      "repeat": 2,
+      "run": "2319706",
+      "samples": 1800,
+      "contact_samples": 500,
+      "active_contact_samples": 128,
+      "task_success": false,
+      "guard_triggered": true,
+      "max_depth_mm": 7.353561997413633,
+      "first_contact_time_s": 10.841666666666667,
+      "first_contact_pose_hole_m_wxyz": [
+        -1.3113021850585938e-06,
+        6.951391696929932e-06,
+        -0.003957363843917844,
+        -0.9961921572685242,
+        -0.0871838927268982,
+        7.339112926274538e-07,
+        -3.9637088775634766e-05
+      ],
+      "initial_descent_pose_hole_m_wxyz": [
+        6.794929504394531e-06,
+        -8.568167686462402e-07,
+        0.024993714809417727,
+        -0.9961950778961182,
+        -0.0871504545211792,
+        2.495491389709059e-05,
+        -3.4570693969726562e-06
+      ],
+      "peak_normal_n": 7.3987291721737245,
+      "peak_tangent_n": 5.336284033288413,
+      "peak_resultant_n": 4.857854891492682,
+      "at_normal_peak_vectors": {
+        "hole_normal_force_world_n": [
+          -0.9329848289489746,
+          4.268447399139404,
+          5.970853328704834
+        ],
+        "hole_tangential_force_world_n": [
+          0.37492477893829346,
+          -1.2267837524414062,
+          -4.974520206451416
+        ],
+        "resultant_contact_force_world_n": [
+          -0.5580600500106812,
+          3.041663646697998,
+          0.996333122253418
+        ]
+      },
+      "peak_normal_residual_n": 14.372142687587584,
+      "point_normal_inconsistent_contact_samples": 425,
+      "median_measured_descent_speed_mm_s": 4.917383193969727,
+      "max_active_contact_angular_speed_rad_s": 0.0479453267444633,
+      "max_diagnostic_torque_nm": 0.18683262751042493,
+      "contact_torque_validated": false,
+      "reconstructed_peak_tip_torque_nm": 0.2530133097535206,
+      "force_reconstruction_rms_n": 9.258831894259085e-06,
+      "force_reconstruction_max_residual_n": 0.00012001397683906565
+    }
+  ],
+  "groups": [
+    {
+      "condition": "aligned_center",
+      "requested_speed_mm_s": 2,
+      "requested_turn_deg_s": 0,
+      "repeats": 3,
+      "task_successes": 3,
+      "guard_events": 0,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "peak_tangent_n": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "peak_resultant_n": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "max_depth_mm": {
+          "mean": 20.005541920661923,
+          "sample_sd": 0.0,
+          "min": 20.005541920661923,
+          "max": 20.005541920661923
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 2.0134449005126953,
+          "sample_sd": 0.0,
+          "min": 2.0134449005126953,
+          "max": 2.0134449005126953
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 0,
+          "sample_sd": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 2.7919720803048526e-08,
+          "sample_sd": 0.0,
+          "min": 2.7919720803048526e-08,
+          "max": 2.7919720803048526e-08
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 4.719882881768852e-07,
+          "sample_sd": 0.0,
+          "min": 4.719882881768852e-07,
+          "max": 4.719882881768852e-07
+        }
+      }
+    },
+    {
+      "condition": "aligned_center",
+      "requested_speed_mm_s": 5,
+      "requested_turn_deg_s": 0,
+      "repeats": 3,
+      "task_successes": 3,
+      "guard_events": 0,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "peak_tangent_n": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "peak_resultant_n": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "max_depth_mm": {
+          "mean": 20.014184594154354,
+          "sample_sd": 0.0,
+          "min": 20.014184594154354,
+          "max": 20.014184594154354
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 4.973709583282471,
+          "sample_sd": 0.0,
+          "min": 4.973709583282471,
+          "max": 4.973709583282471
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 0,
+          "sample_sd": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 8.01855168810625e-08,
+          "sample_sd": 0.0,
+          "min": 8.01855168810625e-08,
+          "max": 8.01855168810625e-08
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 1.4020956579519703e-06,
+          "sample_sd": 0.0,
+          "min": 1.4020956579519703e-06,
+          "max": 1.4020956579519703e-06
+        }
+      }
+    },
+    {
+      "condition": "aligned_center",
+      "requested_speed_mm_s": 10,
+      "requested_turn_deg_s": 0,
+      "repeats": 3,
+      "task_successes": 3,
+      "guard_events": 0,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "peak_tangent_n": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "peak_resultant_n": {
+          "mean": 0.0,
+          "sample_sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "max_depth_mm": {
+          "mean": 20.02795326709747,
+          "sample_sd": 0.0,
+          "min": 20.02795326709747,
+          "max": 20.02795326709747
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 9.884834289550781,
+          "sample_sd": 0.0,
+          "min": 9.884834289550781,
+          "max": 9.884834289550781
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 0,
+          "sample_sd": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 2.5694425436014544e-07,
+          "sample_sd": 0.0,
+          "min": 2.5694425436014544e-07,
+          "max": 2.5694425436014544e-07
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 5.101484363572338e-06,
+          "sample_sd": 0.0,
+          "min": 5.101484363572338e-06,
+          "max": 5.101484363572338e-06
+        }
+      }
+    },
+    {
+      "condition": "aligned_offset",
+      "requested_speed_mm_s": 2,
+      "requested_turn_deg_s": 0,
+      "repeats": 3,
+      "task_successes": 0,
+      "guard_events": 3,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 112.81864237797163,
+          "sample_sd": 0.0,
+          "min": 112.81864237797163,
+          "max": 112.81864237797163
+        },
+        "peak_tangent_n": {
+          "mean": 72.46903829467693,
+          "sample_sd": 0.0,
+          "min": 72.46903829467693,
+          "max": 72.46903829467693
+        },
+        "peak_resultant_n": {
+          "mean": 40.6485610570098,
+          "sample_sd": 0.0,
+          "min": 40.6485610570098,
+          "max": 40.6485610570098
+        },
+        "max_depth_mm": {
+          "mean": -0.0009955167770414608,
+          "sample_sd": 0.0,
+          "min": -0.0009955167770414608,
+          "max": -0.0009955167770414608
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 2.009868621826172,
+          "sample_sd": 0.0,
+          "min": 2.009868621826172,
+          "max": 2.009868621826172
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 1.7313338142943906,
+          "sample_sd": 0.0,
+          "min": 1.7313338142943906,
+          "max": 1.7313338142943906
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 0.29395137469262134,
+          "sample_sd": 0.0,
+          "min": 0.29395137469262134,
+          "max": 0.29395137469262134
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 0.0007409414262510763,
+          "sample_sd": 0.0,
+          "min": 0.0007409414262510763,
+          "max": 0.0007409414262510763
+        }
+      }
+    },
+    {
+      "condition": "aligned_offset",
+      "requested_speed_mm_s": 5,
+      "requested_turn_deg_s": 0,
+      "repeats": 3,
+      "task_successes": 0,
+      "guard_events": 3,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 54.72685446950339,
+          "sample_sd": 0.0,
+          "min": 54.72685446950339,
+          "max": 54.72685446950339
+        },
+        "peak_tangent_n": {
+          "mean": 28.68631994725642,
+          "sample_sd": 0.0,
+          "min": 28.68631994725642,
+          "max": 28.68631994725642
+        },
+        "peak_resultant_n": {
+          "mean": 26.44219370921614,
+          "sample_sd": 0.0,
+          "min": 26.44219370921614,
+          "max": 26.44219370921614
+        },
+        "max_depth_mm": {
+          "mean": -0.0009657144546537655,
+          "sample_sd": 0.0,
+          "min": -0.0009657144546537655,
+          "max": -0.0009657144546537655
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 4.9629807472229,
+          "sample_sd": 0.0,
+          "min": 4.9629807472229,
+          "max": 4.9629807472229
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 0.9336200797410031,
+          "sample_sd": 0.0,
+          "min": 0.9336200797410031,
+          "max": 0.9336200797410031
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 0.11979480968873558,
+          "sample_sd": 0.0,
+          "min": 0.11979480968873558,
+          "max": 0.11979480968873558
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 0.00046712343604508275,
+          "sample_sd": 0.0,
+          "min": 0.00046712343604508275,
+          "max": 0.00046712343604508275
+        }
+      }
+    },
+    {
+      "condition": "aligned_offset",
+      "requested_speed_mm_s": 10,
+      "requested_turn_deg_s": 0,
+      "repeats": 3,
+      "task_successes": 0,
+      "guard_events": 3,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 123.87075911827758,
+          "sample_sd": 0.0,
+          "min": 123.87075911827758,
+          "max": 123.87075911827758
+        },
+        "peak_tangent_n": {
+          "mean": 79.75175494538651,
+          "sample_sd": 0.0,
+          "min": 79.75175494538651,
+          "max": 79.75175494538651
+        },
+        "peak_resultant_n": {
+          "mean": 44.503038023328,
+          "sample_sd": 0.0,
+          "min": 44.503038023328,
+          "max": 44.503038023328
+        },
+        "max_depth_mm": {
+          "mean": -0.00615131855011275,
+          "sample_sd": 0.0,
+          "min": -0.00615131855011275,
+          "max": -0.00615131855011275
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 9.858012199401855,
+          "sample_sd": 0.0,
+          "min": 9.858012199401855,
+          "max": 9.858012199401855
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 1.8620197370014577,
+          "sample_sd": 0.0,
+          "min": 1.8620197370014577,
+          "max": 1.8620197370014577
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 0.3130231743111621,
+          "sample_sd": 0.0,
+          "min": 0.3130231743111621,
+          "max": 0.3130231743111621
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 0.000566143111604411,
+          "sample_sd": 0.0,
+          "min": 0.000566143111604411,
+          "max": 0.000566143111604411
+        }
+      }
+    },
+    {
+      "condition": "tilt10_center",
+      "requested_speed_mm_s": 2,
+      "requested_turn_deg_s": 0,
+      "repeats": 3,
+      "task_successes": 0,
+      "guard_events": 3,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 5.586820878010614,
+          "sample_sd": 0.0,
+          "min": 5.586820878010614,
+          "max": 5.586820878010614
+        },
+        "peak_tangent_n": {
+          "mean": 3.8772716319410723,
+          "sample_sd": 0.0,
+          "min": 3.8772716319410723,
+          "max": 3.8772716319410723
+        },
+        "peak_resultant_n": {
+          "mean": 5.952436629206845,
+          "sample_sd": 0.0,
+          "min": 5.952436629206845,
+          "max": 5.952436629206845
+        },
+        "max_depth_mm": {
+          "mean": 8.502337217330929,
+          "sample_sd": 0.0,
+          "min": 8.502337217330929,
+          "max": 8.502337217330929
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 1.9848346710205078,
+          "sample_sd": 0.0,
+          "min": 1.9848346710205078,
+          "max": 1.9848346710205078
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 0.03480438607132162,
+          "sample_sd": 0.0,
+          "min": 0.03480438607132162,
+          "max": 0.03480438607132162
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 0.10764514908014541,
+          "sample_sd": 0.0,
+          "min": 0.10764514908014541,
+          "max": 0.10764514908014541
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 1.7642421782728923e-05,
+          "sample_sd": 0.0,
+          "min": 1.7642421782728923e-05,
+          "max": 1.7642421782728923e-05
+        }
+      }
+    },
+    {
+      "condition": "tilt10_center",
+      "requested_speed_mm_s": 5,
+      "requested_turn_deg_s": 0,
+      "repeats": 3,
+      "task_successes": 0,
+      "guard_events": 3,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 7.1148668818433345,
+          "sample_sd": 0.0,
+          "min": 7.1148668818433345,
+          "max": 7.1148668818433345
+        },
+        "peak_tangent_n": {
+          "mean": 5.46966611618805,
+          "sample_sd": 0.0,
+          "min": 5.46966611618805,
+          "max": 5.46966611618805
+        },
+        "peak_resultant_n": {
+          "mean": 6.366662658486393,
+          "sample_sd": 0.0,
+          "min": 6.366662658486393,
+          "max": 6.366662658486393
+        },
+        "max_depth_mm": {
+          "mean": 8.478286743164059,
+          "sample_sd": 0.0,
+          "min": 8.478286743164059,
+          "max": 8.478286743164059
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 4.906654357910156,
+          "sample_sd": 0.0,
+          "min": 4.906654357910156,
+          "max": 4.906654357910156
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 0.05341886199576106,
+          "sample_sd": 0.0,
+          "min": 0.05341886199576106,
+          "max": 0.05341886199576106
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 0.13064319577257286,
+          "sample_sd": 0.0,
+          "min": 0.13064319577257286,
+          "max": 0.13064319577257286
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 0.00012416508726340004,
+          "sample_sd": 0.0,
+          "min": 0.00012416508726340004,
+          "max": 0.00012416508726340004
+        }
+      }
+    },
+    {
+      "condition": "tilt10_center",
+      "requested_speed_mm_s": 10,
+      "requested_turn_deg_s": 0,
+      "repeats": 3,
+      "task_successes": 0,
+      "guard_events": 3,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 8.350308686096797,
+          "sample_sd": 0.0,
+          "min": 8.350308686096797,
+          "max": 8.350308686096797
+        },
+        "peak_tangent_n": {
+          "mean": 6.459222841260953,
+          "sample_sd": 0.0,
+          "min": 6.459222841260953,
+          "max": 6.459222841260953
+        },
+        "peak_resultant_n": {
+          "mean": 7.956146311121947,
+          "sample_sd": 0.0,
+          "min": 7.956146311121947,
+          "max": 7.956146311121947
+        },
+        "max_depth_mm": {
+          "mean": 8.512395501136776,
+          "sample_sd": 0.0,
+          "min": 8.512395501136776,
+          "max": 8.512395501136776
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 9.81152057647705,
+          "sample_sd": 0.0,
+          "min": 9.81152057647705,
+          "max": 9.81152057647705
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 0.07987591934567838,
+          "sample_sd": 0.0,
+          "min": 0.07987591934567838,
+          "max": 0.07987591934567838
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 0.17365436622512317,
+          "sample_sd": 0.0,
+          "min": 0.17365436622512317,
+          "max": 0.17365436622512317
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 0.00026363246085376067,
+          "sample_sd": 0.0,
+          "min": 0.00026363246085376067,
+          "max": 0.00026363246085376067
+        }
+      }
+    },
+    {
+      "condition": "tilt20_center",
+      "requested_speed_mm_s": 2,
+      "requested_turn_deg_s": 0,
+      "repeats": 3,
+      "task_successes": 0,
+      "guard_events": 3,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 6.074467756889423,
+          "sample_sd": 0.0,
+          "min": 6.074467756889423,
+          "max": 6.074467756889423
+        },
+        "peak_tangent_n": {
+          "mean": 4.47865574454002,
+          "sample_sd": 0.0,
+          "min": 4.47865574454002,
+          "max": 4.47865574454002
+        },
+        "peak_resultant_n": {
+          "mean": 7.819134366102774,
+          "sample_sd": 0.0,
+          "min": 7.819134366102774,
+          "max": 7.819134366102774
+        },
+        "max_depth_mm": {
+          "mean": 4.125702261924741,
+          "sample_sd": 0.0,
+          "min": 4.125702261924741,
+          "max": 4.125702261924741
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 1.983046531677246,
+          "sample_sd": 0.0,
+          "min": 1.983046531677246,
+          "max": 1.983046531677246
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 0.029626836907229212,
+          "sample_sd": 0.0,
+          "min": 0.029626836907229212,
+          "max": 0.029626836907229212
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 0.07401384203482764,
+          "sample_sd": 0.0,
+          "min": 0.07401384203482764,
+          "max": 0.07401384203482764
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 3.0368602108121385e-05,
+          "sample_sd": 0.0,
+          "min": 3.0368602108121385e-05,
+          "max": 3.0368602108121385e-05
+        }
+      }
+    },
+    {
+      "condition": "tilt20_center",
+      "requested_speed_mm_s": 5,
+      "requested_turn_deg_s": 0,
+      "repeats": 3,
+      "task_successes": 0,
+      "guard_events": 3,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 6.01374579997762,
+          "sample_sd": 0.0,
+          "min": 6.01374579997762,
+          "max": 6.01374579997762
+        },
+        "peak_tangent_n": {
+          "mean": 5.560169897199343,
+          "sample_sd": 0.0,
+          "min": 5.560169897199343,
+          "max": 5.560169897199343
+        },
+        "peak_resultant_n": {
+          "mean": 7.315881687565643,
+          "sample_sd": 0.0,
+          "min": 7.315881687565643,
+          "max": 7.315881687565643
+        },
+        "max_depth_mm": {
+          "mean": 4.118952035903928,
+          "sample_sd": 0.0,
+          "min": 4.118952035903928,
+          "max": 4.118952035903928
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 4.913806915283203,
+          "sample_sd": 0.0,
+          "min": 4.913806915283203,
+          "max": 4.913806915283203
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 0.0357874851685122,
+          "sample_sd": 0.0,
+          "min": 0.0357874851685122,
+          "max": 0.0357874851685122
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 0.056164234424508665,
+          "sample_sd": 0.0,
+          "min": 0.056164234424508665,
+          "max": 0.056164234424508665
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 4.1008056120226384e-05,
+          "sample_sd": 0.0,
+          "min": 4.1008056120226384e-05,
+          "max": 4.1008056120226384e-05
+        }
+      }
+    },
+    {
+      "condition": "tilt20_center",
+      "requested_speed_mm_s": 10,
+      "requested_turn_deg_s": 0,
+      "repeats": 3,
+      "task_successes": 0,
+      "guard_events": 3,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 5.475480725829001,
+          "sample_sd": 0.0,
+          "min": 5.475480725829001,
+          "max": 5.475480725829001
+        },
+        "peak_tangent_n": {
+          "mean": 4.581158683741415,
+          "sample_sd": 0.0,
+          "min": 4.581158683741415,
+          "max": 4.581158683741415
+        },
+        "peak_resultant_n": {
+          "mean": 8.044320209013588,
+          "sample_sd": 0.0,
+          "min": 8.044320209013588,
+          "max": 8.044320209013588
+        },
+        "max_depth_mm": {
+          "mean": 4.1251658201217625,
+          "sample_sd": 0.0,
+          "min": 4.1251658201217625,
+          "max": 4.1251658201217625
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 9.814202785491943,
+          "sample_sd": 0.0,
+          "min": 9.814202785491943,
+          "max": 9.814202785491943
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 0.04288674908495174,
+          "sample_sd": 0.0,
+          "min": 0.04288674908495174,
+          "max": 0.04288674908495174
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 0.05766106484058032,
+          "sample_sd": 0.0,
+          "min": 0.05766106484058032,
+          "max": 0.05766106484058032
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 5.013616298389534e-05,
+          "sample_sd": 0.0,
+          "min": 5.013616298389534e-05,
+          "max": 5.013616298389534e-05
+        }
+      }
+    },
+    {
+      "condition": "tilt10_contact_turn",
+      "requested_speed_mm_s": 5,
+      "requested_turn_deg_s": -2,
+      "repeats": 3,
+      "task_successes": 0,
+      "guard_events": 3,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 6.638428407435194,
+          "sample_sd": 0.0,
+          "min": 6.638428407435194,
+          "max": 6.638428407435194
+        },
+        "peak_tangent_n": {
+          "mean": 7.170709041208961,
+          "sample_sd": 0.0,
+          "min": 7.170709041208961,
+          "max": 7.170709041208961
+        },
+        "peak_resultant_n": {
+          "mean": 8.747435836941685,
+          "sample_sd": 0.0,
+          "min": 8.747435836941685,
+          "max": 8.747435836941685
+        },
+        "max_depth_mm": {
+          "mean": 13.101491212844845,
+          "sample_sd": 0.0,
+          "min": 13.101491212844845,
+          "max": 13.101491212844845
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 4.9307942390441895,
+          "sample_sd": 0.0,
+          "min": 4.9307942390441895,
+          "max": 4.9307942390441895
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 0.20866446251387408,
+          "sample_sd": 0.0,
+          "min": 0.20866446251387408,
+          "max": 0.20866446251387408
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 0.38947478610551484,
+          "sample_sd": 0.0,
+          "min": 0.38947478610551484,
+          "max": 0.38947478610551484
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 5.700015556872035e-05,
+          "sample_sd": 0.0,
+          "min": 5.700015556872035e-05,
+          "max": 5.700015556872035e-05
+        }
+      }
+    },
+    {
+      "condition": "tilt10_contact_turn",
+      "requested_speed_mm_s": 5,
+      "requested_turn_deg_s": 2,
+      "repeats": 3,
+      "task_successes": 0,
+      "guard_events": 3,
+      "metrics": {
+        "peak_normal_n": {
+          "mean": 7.3987291721737245,
+          "sample_sd": 0.0,
+          "min": 7.3987291721737245,
+          "max": 7.3987291721737245
+        },
+        "peak_tangent_n": {
+          "mean": 5.336284033288413,
+          "sample_sd": 0.0,
+          "min": 5.336284033288413,
+          "max": 5.336284033288413
+        },
+        "peak_resultant_n": {
+          "mean": 4.857854891492682,
+          "sample_sd": 0.0,
+          "min": 4.857854891492682,
+          "max": 4.857854891492682
+        },
+        "max_depth_mm": {
+          "mean": 7.353561997413633,
+          "sample_sd": 0.0,
+          "min": 7.353561997413633,
+          "max": 7.353561997413633
+        },
+        "median_measured_descent_speed_mm_s": {
+          "mean": 4.917383193969727,
+          "sample_sd": 0.0,
+          "min": 4.917383193969727,
+          "max": 4.917383193969727
+        },
+        "max_active_contact_angular_speed_rad_s": {
+          "mean": 0.0479453267444633,
+          "sample_sd": 0.0,
+          "min": 0.0479453267444633,
+          "max": 0.0479453267444633
+        },
+        "reconstructed_peak_tip_torque_nm": {
+          "mean": 0.2530133097535206,
+          "sample_sd": 0.0,
+          "min": 0.2530133097535206,
+          "max": 0.2530133097535206
+        },
+        "force_reconstruction_max_residual_n": {
+          "mean": 0.00012001397683906565,
+          "sample_sd": 0.0,
+          "min": 0.00012001397683906565,
+          "max": 0.00012001397683906565
+        }
+      }
+    }
+  ]
+}

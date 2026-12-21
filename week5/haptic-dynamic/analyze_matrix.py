@@ -6,7 +6,6 @@ import json
 from pathlib import Path
 import math
 from collections import defaultdict
-import numpy as np
 import statistics as st
 
 def key(h):
@@ -14,6 +13,18 @@ def key(h):
 
 def norm(v):return math.sqrt(sum(x*x for x in v))
 def read(p):return json.loads(p.read_text())
+def projected_force(normal, friction):
+    fn=norm(normal)
+    if fn<.05:return [None]*14
+    na=[v/fn for v in normal]
+    seed=[1.,0.,0.] if abs(na[0])<.95 else [0.,1.,0.]
+    dot=lambda a,b:sum(x*y for x,y in zip(a,b))
+    tx=[a-b*dot(seed,na) for a,b in zip(seed,na)]
+    length=norm(tx);tx=[v/length for v in tx]
+    ty=[na[1]*tx[2]-na[2]*tx[1],na[2]*tx[0]-na[0]*tx[2],na[0]*tx[1]-na[1]*tx[0]]
+    ftx,fty,parallel=dot(friction,tx),dot(friction,ty),dot(friction,na)
+    return [fn,ftx,fty,parallel,math.hypot(ftx,fty)/fn,*na,*tx,*ty]
+
 
 def main():
     parser=argparse.ArgumentParser()
@@ -74,14 +85,7 @@ def main():
                         *s['hole_normal_force_world_n'],*s['hole_tangential_force_world_n'],*s['resultant_contact_force_world_n'],
                         s['normal_magnitude_n'],s['tangential_magnitude_n'],s['resultant_magnitude_n'],s['net_force_ratio_diagnostic'],
                         *s['point_contact_torque_peg_nm_diagnostic'],s['point_normal_aggregate_residual_n'],s['point_normal_consistent'],s['hole_normal_contact_count']]
-                n=np.asarray(s['hole_normal_force_world_n'],dtype=float);f=np.asarray(s['hole_tangential_force_world_n'],dtype=float)
-                fn=float(np.linalg.norm(n));proj=[None]*14
-                if fn>=.05:
-                    na=n/fn;seed=np.array([1.,0.,0.]) if abs(na[0])<.95 else np.array([0.,1.,0.])
-                    tx=seed-na*np.dot(seed,na);tx/=np.linalg.norm(tx);ty=np.cross(na,tx)
-                    ftx=float(np.dot(f,tx));fty=float(np.dot(f,ty));parallel=float(np.dot(f,na))
-                    # Projected apparent ratio; normal directions differ across contacts.
-                    proj=[fn,ftx,fty,parallel,math.hypot(ftx,fty)/fn,*na.tolist(),*tx.tolist(),*ty.tolist()]
+                proj=projected_force(s['hole_normal_force_world_n'],s['hole_tangential_force_world_n'])
                 values += [*s['external_force_world_n'],*s['external_torque_tip_tcp_nm'],s['external_force_resultant_residual_n'],*proj]
                 assert len(keys)==len(values)
                 writer.writerow(dict(zip(keys,values)))

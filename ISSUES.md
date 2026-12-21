@@ -15,8 +15,8 @@ Bu dosya paylaşılan Git deposunda sürümlenir. Yeni iş başlatmadan kapsam v
 | W4-04 | Teknik olarak tamam | 34 açı koşulu, 11.546 ham görüntü yeniden denetimi `2160637`, kalıcı yedek `2160646` |
 | W4-05 | Teknik olarak tamam | GitHub yayını ve temiz klondan 5. hafta devri. 23 kaynak eşleşti, 66 CPU testi geçti, VALAR native batch işi `2161587` tamamlandı |
 | SOFT-01 | Fizik doğrulaması açık | Girişim, ağ ters dönmesi, tekrarlanabilirlik, kuvvet erişimi ve malzeme kalibrasyonu. Planın izin verdiği biçimde rijit ana hat devam edebilir |
-| TRAIN-01 | İlk teknik uygulama tamam | V2 323 bölüm, dönüşüm 2317182, eğitim 2317281, öğrenilmiş kapalı çevrim 2319520 (başarısız insertion). İyileştirme ve doğrulama 2319595/2319596 |
-| HAPTIC-01 | İlk matris ve referanslar tamam | 42 koşul, 86.400 fizik örneği, dinamik referans/temas pilotları. Moment matrisinin genişletilmiş sürümü 2319706/2319707 |
+| TRAIN-01 | İlk teknik uygulama tamam; görev başarısı açık | V2 323 bölüm, dönüşüm 2317182, 200/2.000/5.000 adım eğitimleri 2317281/2319595/2319951, öğrenilmiş kapalı çevrim 2319520/2319596/2319952. Üçü de insertion ölçütüne ulaşmadı. |
+| HAPTIC-01 | Dinamik matris ve referanslar tamam | 14 konfigürasyon × 3 tekrar, 86.400 fizik örneği, 16.779 temas örneği. Dinamik moment matrisi 2319706/2319707, grafikler 2319867. Bağımsız temas momenti doğrulaması açık. |
 
 ## TEAM-01 inceleme notu
 

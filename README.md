@@ -20,7 +20,7 @@ The December 7 historical baseline below remains available. The [December 21 upd
 | Larger-angle comparison | 32 tilted conditions and two upright references, prealignment versus held tilt with a force guard |
 | Rigid-soft feasibility | 16 factorial conditions and five follow-ups completed, deformation measured, contact and numerical limits documented |
 
-The UR5 demonstrations use a scripted controller with simulator ground truth. The pretrained VLA reference uses images and language to control Panda in LIBERO. On 21 December the first UR5 fine-tuning and learned closed-loop attempt were completed; the initial policy did not insert successfully. Details and recordings are in the [week 5–6 update](week5/README.md).
+The UR5 demonstrations use a scripted controller with simulator ground truth. The pretrained VLA reference uses images and language to control Panda in LIBERO. On 21 December the 200-, 2,000- and 5,000-step UR5 fine-tuning runs and three learned closed-loop evaluations completed. None achieved insertion success. The 42-run dynamic haptic matrix also completed. Details and recordings are in the [week 5–6 update](week5/README.md).
 
 The soft-contact feasibility gate remains open. Some aggressive contact conditions invert finite elements, repeated trajectories differ, and geometric penetration exceeds the selected review tolerance. Gentler contact preserves positive sampled element volumes in the tested follow-ups, with about 0.219 mm penetration against a 0.200 mm review tolerance. Force readout and material calibration remain open. [Measured soft-contact results](week4/SOFT_FEASIBILITY.md)
 
@@ -60,7 +60,7 @@ Each larger-angle condition was attempted once. The comparison at +20 degrees ab
 
 The historical pilot remains available with its original source hashes. Each new experiment records a separate source snapshot. Raw images, runtime containers and model weights are stored in the working data archive. [Setup and storage](HPC_SETUP.md)
 
-Personal meeting notes, speaking scripts and preparation PDFs stay outside this repository. The technical handoff includes exact VALAR data/runtime paths and a clean-checkout adapter check. Fine-tuning entry integration and a learned-policy execution branch remain weeks 5-6 work.
+Personal meeting notes, speaking scripts and preparation PDFs stay outside this repository. The technical handoff includes exact VALAR data/runtime paths and a clean-checkout adapter check. The week 5–6 package includes the implemented fine-tuning entry, learned-policy execution and current haptic evidence.
 
 ## CPU checks
 

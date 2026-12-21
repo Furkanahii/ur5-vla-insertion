@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "sampled_phase_counts": [
+    51,
+    38,
+    11
+  ],
+  "target_weights": [
+    0.45,
+    0.45,
+    0.1
+  ],
+  "dataset": "frozen V2 train only",
+  "actions_shape": [
+    2,
+    8,
+    7
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "scenario": "aligned",
+  "frame_count": 150,
+  "observation_count": 151,
+  "task_success": false,
+  "expected_task_success": null,
+  "model_used": true,
+  "policy_query_count": 75,
+  "policy_action_clamp_steps": 0,
+  "policy_chunk_steps": 2,
+  "longest_success_streak": 0,
+  "final_success_streak": 0,
+  "max_insertion_depth_m": -0.00018173170089721968,
+  "final_metrics": {
+    "depth_m": -0.0004850597381591826,
+    "tip_lateral_error_m": 0.004937617623513218,
+    "entry_lateral_error_m": 0.004937617623513218,
+    "axis_tilt_deg": 6.951902531366813,
+    "occupied_radius_m": 0.008967243001141698,
+    "within_bore": false,
+    "instant_success": false
+  },
+  "commanded_final_depth_m": 0.02,
+  "contact_control_steps": 93,
+  "peak_contact_normal_force_n_raw": 7.485940456390381,
+  "contact_wrench_validated": false,
+  "gravity_compensation_peak_nm": 27.221614837646484,
+  "gravity_compensation_clipped_steps": 0,
+  "validation_passed": true
+}

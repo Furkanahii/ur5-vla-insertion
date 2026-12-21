@@ -17,6 +17,10 @@ def ur5_dataset(data_root_dir, dataset_name, batch_transform, *, resize_resoluti
         raise ValueError('Use the UR5 V2 dataset and the verified fixed camera transform.')
     if tuple(resize_resolution)[-2:] != (224,224):
         raise ValueError(f'Unexpected image size: {resize_resolution}')
+    if train and os.environ.get("UR5_PHASE_BALANCED")=="1":
+        from balanced_loader import BalancedUR5RLDSDataset
+        print("UR5_PHASE_BALANCED_TRAINING",flush=True)
+        return BalancedUR5RLDSDataset(data_root_dir,batch_transform)
     return UR5RLDSDataset(data_root_dir,batch_transform,train=train,
                           shuffle_buffer_size=max(1,min(256,shuffle_buffer_size)))
 
