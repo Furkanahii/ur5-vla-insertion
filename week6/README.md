@@ -1,4 +1,4 @@
-# 6. hafta: temas sonrası haptik veri ve VLA çözünürlük analizi
+# 6. hafta: temas sonrası haptik veri ve VLA değerlendirmesi
 
 Hazırlık: 23 Aralık toplantısı. Hocanın 5. hafta e-postasındaki isteklere göre düzenlendi:
 
@@ -132,17 +132,32 @@ Grafiklerde çizgi = nominal tekrar, gölge = tekrarların aralığı. Başarı 
 
 Hocanın "vektörleri ve bileşkeyi canlı görebiliyor muyuz" sorusunun cevabı: evet. Ayrıca `week5/viewer/index.html` VALAR'dan canlı akışla normal, teğetsel, bileşke ve moment oklarını çiziyor; bölge ayrıştırması oraya henüz eklenmedi.
 
-## 4. VLA: model deliği yeterince göremiyor olabilir
+## 4. VLA: modeller henüz deliğin yerini kullanmıyor
 
-OpenVLA-OFT'nin kapalı çevrim denemelerinde pim deliğin ~5 mm yanında kalıyor. Olası temel neden çözünürlük (`evidence/model_girisi_cozunurluk.png`):
+Aynı 25 doğrulama senaryosunda iki model denendi: tam kareyle eğitilen (2319951) ve delik çevresinden 160×160 sabit pencereyle eğitilen (2321101). Veri, adım sayısı ve eğitim ayarları aynı.
 
-| | Delikte 1 mm | 0,75 mm boşluk | Delik çapı |
-|---|---|---|---|
-| Kamera, 640×480 | 1,58 px | 1,2 px | 15 px |
-| Model girişi, 224×224'e küçültülmüş | 0,60 px | **0,45 px** | 5,7 px |
-| 160×160 sabit kırpma → 224 | 2,2 px | 1,6 px | 21 px |
+| 25 senaryo | Tam kare | Kırpmalı |
+|---|---|---|
+| Başarılı yerleştirme | 0 | 0 |
+| Deliğe 1 mm'den fazla giren | 3 | 0 |
+| Yüzeye inmeden yukarıda kalan (> 2 mm) | 0 | 9 |
+| Deliğe yanal uzaklık, medyan: başlangıç → adım 30 → son [mm] | 7,25 → 7,23 → 6,56 | 7,26 → 7,01 → 7,44 |
+| Eğim, medyan: başlangıç → adım 30 → son | 3,5° → 3,6° → 5,1° | 3,5° → 2,1° → 3,8° |
+| Gereken harekete göre yapılan hareket (X / Y eğimi; ideal 1) | 0,04 / 0,00 | −0,17 / 0,08 |
+| Doğrulama L1 hatası | 0,156 | 0,122 |
 
-İzin verilen hizalama hatası model girişinde yarım pikselden küçük. Bu yüzden `v2-crop/` ile delik çevresinden sabit kırpmalı yeni bir eğitim başlatıldı (aynı veri, aynı 5.000 adım, faz dengeli). Kırpma penceresi 323 senaryonun tamamında pimi ve deliği içeriyor. Eski ve yeni model 25 doğrulama senaryosunda karşılaştırılacak; kırpmalı eğitim bitti, değerlendirmeler VALAR'da sürüyor (sonuç bu README'ye eklenecek).
+**Bulgu:** İki model de delik nerede olursa olsun benzer bir yolu izliyor (`evidence/politika/politika_karsilastirma.png`). Uzman hizalamayı ilk 30 adımda bitiriyor; modeller bu sürede yanal olarak neredeyse hiç yaklaşmıyor. Tam kare modelin deliğe girdiği 3 senaryo, deliğin başlangıç noktasına en yakın olduğu 3 senaryo (1,6–3,2 mm); yani bunlar hizalama başarısı sayılmamalı.
+
+**En güçlü neden adayı: eğitim çok kısa.** Batch 1 ile 5.000 adım, 28.600 eğitim örneğinin yalnızca %17'si demek. Destekleyen iki ölçüm:
+
+- Deliği hiç görmeyen, her adımda eğitim verisinin medyan hareketini söyleyen basit bir tahmincinin doğrulama hatası 0,064. İki model de bundan kötü (0,156 ve 0,122).
+- Kırpmalı modelin eğitim hatası son adımlarda hâlâ düşüyordu (ilk 500 adımda ort. 0,42, son 500 adımda 0,18).
+
+Not: modellerin hatası 120 s sınırı nedeniyle 3.575 doğrulama örneğinin ~960'ında, basit tahmincininki tamamında ölçüldü.
+
+**Çözünürlük hipotezi henüz sınanmış sayılmaz.** Tam kare girişte 1 mm yalnızca 0,60 piksel, kırpmada 2,2 piksel (`evidence/model_girisi_cozunurluk.png`). Kırpma eğitim ve doğrulama hatasını düşürdü ama robotu deliğe götürmedi. İki model de yeterince eğitilmeden kırpmanın faydalı ya da faydasız olduğu söylenemez.
+
+**Sonraki adım:** kırpmalı girişle daha büyük etkin batch ve birkaç tam tur eğitim. Uzun bir koşudan önce, birkaç eğitim senaryosunu ezberleyip ezberleyemediğine bakmak eğitim hattındaki olası bir hatayı ucuza ayıklar. Karar ölçütü: yukarıdaki eğimin 1'e yaklaşması ve hatanın 0,064'ün altına inmesi.
 
 ## 5. Shanghai ekibine sorular
 
@@ -163,6 +178,9 @@ OpenVLA-OFT'nin kapalı çevrim denemelerinde pim deliğin ~5 mm yanında kalıy
 | `haptic-matrix/` | 6. hafta deney matrisi (Isaac Lab, VALAR Slurm dizisi) |
 | `v2-crop/` | kırpmalı eğitim ve sıralı değerlendirme |
 | `evaluate_validation.slurm` | eski modelin doğrulama değerlendirmesi |
+| `compare_policies.py` | iki modelin 25 senaryoda karşılaştırması |
+| `hole_blind_baseline.py` | deliği görmeyen basit tahmincinin hatası |
+| `evidence/politika/` | senaryo bazında yörüngeler, karşılaştırma figürü ve sayıları |
 | `evidence/grafikler/` | zaman ve özet grafikleri, `haptic_stats.json` |
 | `evidence/veri/` | 120 Hz analiz tabloları ve koşu özetleri (5. ve 6. hafta) |
 | `evidence/*.mp4`, `*.png` | vektör videoları, çözünürlük şekli |
@@ -177,5 +195,5 @@ OpenVLA-OFT'nin kapalı çevrim denemelerinde pim deliğin ~5 mm yanında kalıy
 - **Per-contact-patch decomposition:** PhysX reports zero normal force at rim contacts while still reporting friction. We cluster contact points by side of the hole and assign the missing normal from the aggregate contact-force matrix. Result: sliding μ = 0.300 (5–95 %: 0.299–0.306, n = 5,880) (sim dynamic μ = 0.3); sticking μ stays at or below the static limit 0.4 except for 0.15 % of samples above 0.42.
 - **Torque check:** patch-based tip torque vs. Newton–Euler tip torque, median difference 0.52 mN·m (p95 2.1 mN·m; typical |τ| 26 mN·m).
 - **Findings:** insertion depth falls monotonically with tilt and is symmetric in X/Y, but the load remaining after the 5 N guard latches the pose is not. Measured jam depths match the two-point contact geometry within 0.04 mm at 10–20°. Tip torque separates the tilt axis (τx vs. τy). Offsets up to 0.5 mm enter without contact; at 0.75 mm (= clearance) the peg rubs the wall and one of six runs was blocked at the rim. Rotating toward vertical after contact at 10° recovers depth (8.5 → 13 mm). This is the corrective behaviour a haptic policy should learn.
-- **VLA:** at 224×224 the 0.75 mm clearance is < 0.5 px; a fixed-crop retrain is under evaluation.
+- **VLA:** 0/25 validation insertions for both the full-frame and the fixed-crop policy. Neither policy's lateral motion follows the hole position (slope ≈ 0 instead of 1), and both have higher validation L1 (0.156 / 0.122) than a hole-blind per-step median (0.064). Training covered only 17 % of one epoch (batch 1, 5,000 steps), so longer training comes before any conclusion about the crop.
 - **Open questions:** see section 5 (wrench input format and frame, history window, sensor mounting, corrective-rotation output).

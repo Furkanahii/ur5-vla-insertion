@@ -1,0 +1,28 @@
+{
+  "unit": "mean absolute error of normalized 7-D actions over 8-action chunks, 25 validation episodes",
+  "hole_blind_constant": 0.1453,
+  "hole_blind_per_step_median": 0.0635,
+  "full_frame_2319951": {
+    "val_l1": 0.1555,
+    "val_batches": 957,
+    "train_loss_mean_first_500_steps": 0.5125,
+    "train_loss_mean_last_500_steps": 0.2972
+  },
+  "crop_2321101": {
+    "val_l1": 0.1222,
+    "val_batches": 977,
+    "train_loss_mean_first_500_steps": 0.424,
+    "train_loss_mean_last_500_steps": 0.1787
+  },
+  "training_budget": {
+    "batch_size": 1,
+    "grad_accumulation": 1,
+    "steps": 5000,
+    "samples_seen": 5000,
+    "train_chunks": 28600,
+    "fraction_of_one_epoch": 0.175,
+    "learning_rate": 0.0001,
+    "lora_rank": 16
+  },
+  "notes": "Model validation stopped at the 120 s limit, so it covers 957/977 of 3575 chunks in loader order; the hole-blind scores use all 3575."
+}

@@ -1,0 +1,40 @@
+{
+  "baseline": {
+    "cases": 25,
+    "task_success": 0,
+    "entered_hole_over_1mm": 3,
+    "stayed_above_2mm": 0,
+    "closer_at_end": 11,
+    "lateral_median_mm": {
+      "start": 7.25,
+      "step30": 7.23,
+      "final": 6.56
+    },
+    "tilt_median_deg": {
+      "start": 3.54,
+      "step30": 3.55,
+      "final": 5.09
+    },
+    "slope_x": 0.037,
+    "slope_y": -0.001
+  },
+  "crop": {
+    "cases": 25,
+    "task_success": 0,
+    "entered_hole_over_1mm": 0,
+    "stayed_above_2mm": 9,
+    "closer_at_end": 9,
+    "lateral_median_mm": {
+      "start": 7.26,
+      "step30": 7.01,
+      "final": 7.44
+    },
+    "tilt_median_deg": {
+      "start": 3.54,
+      "step30": 2.11,
+      "final": 3.75
+    },
+    "slope_x": -0.169,
+    "slope_y": 0.084
+  }
+}
