@@ -19,7 +19,14 @@ train=$(readlink -f "${1:?training run directory}")
 first=${2:?first validation index}
 last=${3:?last validation index}
 train_id=$(basename "$train")
-checkpoint=$(ls -d "$train"/checkpoints/ur5-v2-*-"$train_id" | head -1)
+# Latest-only runs save into ur5-v2-<mode>-<job>; runs keeping every checkpoint add --<step>_chkpt. Default: the last step.
+# UR5_CHECKPOINT_STEP picks one step. UR5_EVAL_SPLIT=train is only for the memorization check.
+step=${UR5_CHECKPOINT_STEP:-}
+checkpoint=$(ls -d "$train"/checkpoints/ur5-v2-*-"$train_id"--"${step:-*}"_chkpt 2>/dev/null | sort -V | tail -1 || true)
+[[ -n "$checkpoint" || -n "$step" ]] || checkpoint=$(ls -d "$train"/checkpoints/ur5-v2-*-"$train_id" | head -1)
+test -d "$checkpoint/lora_adapter"
+split=${UR5_EVAL_SPLIT:-validation}
+case "$split" in train|validation) ;; *) echo "Test splits stay held out" >&2; exit 2;; esac
 dataset="$project/builds/2317182"
 crop=""
 [[ -s "$train/input_contract.json" ]] && crop=$("$python" -c "import json,sys;print(json.load(open(sys.argv[1]))['crop_box'])" "$train/input_contract.json")
@@ -38,16 +45,21 @@ set +u; module load singularity/4.3.2; set -u
 export HF_HOME="$root/.runtime/huggingface" HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONUNBUFFERED=1
 export TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 TF_NUM_INTRAOP_THREADS=2 TF_NUM_INTEROP_THREADS=2
 for index in $(seq "$first" "$last"); do
-  case_id=$("$python" - "$dataset/dataset_manifest.json" "$index" <<'PYCODE'
+  case_id=$("$python" - "$dataset/dataset_manifest.json" "$index" "$split" "${UR5_EVAL_CASES:-}" <<'PYCODE'
 import sys,json
 m=json.load(open(sys.argv[1]))
-print([c['id'] for c in m['cases'] if c['split']=='validation'][int(sys.argv[2])])
+ids=[c['id'] for c in m['cases'] if c['split']==sys.argv[3]]
+if sys.argv[4]:
+  want=sys.argv[4].split(':');assert set(want)<=set(ids);ids=want
+print(ids[int(sys.argv[2])])
 PYCODE
 )
   run="$out/$index"; mkdir -p "$run"/{source,exchange,data,logs}
-  echo "case=$case_id split=validation index=$index train=$train_id crop=$crop" > "$run/case.txt"
+  echo "case=$case_id split=$split index=$index train=$train_id crop=$crop" > "$run/case.txt"
   cp "$project/rigid-insertion/"*.py "$project/policy_server.py" "$project/data-adapter/crop.py" "$run/source/"
   cp "$dataset/dataset_manifest.json" "$run/source/manifest_v2.json"
+  # run_policy.py refuses training scenarios; lift that only in this job's copy for the memorization check.
+  if [[ "$split" == train ]]; then sed -i "s/not in ('validation','test_seen','test_unseen')/not in ('train','validation')/" "$run/source/run_policy.py"; grep -q "not in ('train','validation')" "$run/source/run_policy.py"; fi
   (cd "$run/source" && sha256sum *.py *.json) > "$run/source.sha256"
   PYTHONPATH="$run/source:$root/.runtime/openvla-oft" "$python" "$run/source/policy_server.py" --base "$train/model" --checkpoint "$checkpoint" \
      --dataset "$dataset" --run "$run" --exchange "$run/exchange" > "$run/policy-server.log" 2>&1 &

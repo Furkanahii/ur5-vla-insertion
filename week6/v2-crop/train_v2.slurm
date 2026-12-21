@@ -31,7 +31,9 @@ PYCODE
 checkpoint="$HF_HOME/hub/models--moojink--openvla-7b-oft-finetuned-libero-10/snapshots/95220f9a3421a7ff12d4218e73d09ade830fa9a3"
 run="$project/training/$SLURM_JOB_ID"
 mkdir -p "$run/model" "$run/checkpoints"
-printf '{"crop_box": "%s", "phase_balanced": "%s"}\n' "${UR5_CROP_BOX:-}" "${UR5_PHASE_BALANCED:-0}" > "$run/input_contract.json"
+batch=${UR5_BATCH:-1}; save=${UR5_SAVE_FREQ:-$steps}; decay=${UR5_DECAY_STEP:-100000}; latest=${UR5_SAVE_LATEST_ONLY:-true}
+printf '{"crop_box": "%s", "phase_balanced": "%s", "batch_size": %s, "steps": %s, "lr_decay_step": %s, "overfit_episodes": %s}\n' \
+ "${UR5_CROP_BOX:-}" "${UR5_PHASE_BALANCED:-0}" "$batch" "$steps" "$decay" "${UR5_OVERFIT_EPISODES:-0}" > "$run/input_contract.json"
 "$python" - "$checkpoint" "$run/model" <<'PYCODE'
 import shutil,sys,json
 from pathlib import Path
@@ -53,7 +55,7 @@ cd "$OFT_SOURCE"
  --run_root_dir "$run/checkpoints" --run_id_override "ur5-v2-$mode-$SLURM_JOB_ID" \
  --use_l1_regression true --use_diffusion false --use_proprio true --num_images_in_input 1 \
  --use_lora true --lora_rank 16 --merge_lora_during_training false --image_aug false \
- --batch_size 1 --grad_accumulation_steps 1 --learning_rate 0.0001 --shuffle_buffer_size 128 \
- --max_steps "$steps" --save_freq "$steps" --save_latest_checkpoint_only true \
- --use_val_set true --val_freq "$steps" --val_time_limit 120 --wandb_log_freq 1
+ --batch_size "$batch" --grad_accumulation_steps 1 --learning_rate 0.0001 --num_steps_before_decay "$decay" --shuffle_buffer_size 128 \
+ --max_steps "$steps" --save_freq "$save" --save_latest_checkpoint_only "$latest" \
+ --use_val_set true --val_freq "$save" --val_time_limit "${UR5_VAL_SECONDS:-120}" --wandb_log_freq 1
 printf 'UR5_V2_TRAINING_RETURNED %s\n' "$run"

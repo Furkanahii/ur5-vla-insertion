@@ -3,6 +3,7 @@
 Uses upstream RLDS normalization, trajectory chunking and frame transforms,
 with our supplied training-only statistics. No vendor files are modified.
 """
+import os
 from pathlib import Path
 
 import tensorflow as tf
@@ -25,6 +26,11 @@ def remove_terminal_observation(traj):
     tf.debugging.assert_equal(tf.reduce_any(traj['is_terminal'][:-1]),False)
     return {'observation':tf.nest.map_structure(lambda x:x[:-1],traj['observation']),
             'action':traj['action'][:-1],'language_instruction':traj['language_instruction'][:-1]}
+
+
+def overfit_episodes():
+    """Memorization check: UR5_OVERFIT_EPISODES=N keeps only the first N training episodes (0 = off)."""
+    return int(os.environ.get('UR5_OVERFIT_EPISODES') or 0)
 
 
 def make_ur5_dataset(root,split,decode_images=True,flatten=True):
@@ -55,6 +61,9 @@ def make_ur5_dataset(root,split,decode_images=True,flatten=True):
     dataset,metadata=make_dataset_from_rlds(**kwargs)
     dataset=apply_trajectory_transforms(dataset,train=split=='train',window_size=1,
                                       future_action_window_size=7,skip_unlabeled=True,num_parallel_calls=1)
+    if split=='train' and overfit_episodes():
+        dataset=dataset.take(overfit_episodes())
+        print('UR5_OVERFIT_EPISODES',overfit_episodes(),flush=True)
     if not flatten:
         if decode_images: raise ValueError('Image decoding follows flatten(); set decode_images=False for trajectory checks.')
         return dataset,metadata
@@ -75,11 +84,12 @@ class UR5RLDSDataset(IterableDataset):
     def __init__(self,root,batch_transform,train=True,seed=17,shuffle_buffer_size=256):
         self.root=Path(root)
         self.batch_transform=batch_transform
-        self.split='train' if train else 'validation'
+        # In a memorization check the validation loader reads the memorized episodes themselves.
+        self.split='train' if train or overfit_episodes() else 'validation'
         self.dataset,stats=make_ur5_dataset(root,self.split)
         self.dataset_statistics={'ur5_insertion_v2':stats}
         split_tfds='train' if train else 'val'
-        self.dataset_length=read_json(self.root/'build_summary.json')['split_episode_counts'][split_tfds]*143
+        self.dataset_length=(overfit_episodes() or read_json(self.root/'build_summary.json')['split_episode_counts'][split_tfds])*143
         if train:
             self.dataset=self.dataset.shuffle(shuffle_buffer_size,seed=seed,reshuffle_each_iteration=True).repeat()
 
