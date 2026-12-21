@@ -1,0 +1,10 @@
+{
+ "rerun_indices": [
+  31,
+  32,
+  35,
+  37,
+  38
+ ],
+ "reason": "seeded jitter rounded |tilt| a few 1e-6 deg above the 20 deg study limit; these rows were clamped to 19.999 deg and rerun. All other rows are the values that ran (rows 4, 5 and 41 were already <= 20 deg)."
+}

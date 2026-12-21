@@ -1,0 +1,38 @@
+{
+  "runs": 84,
+  "contact_samples": 41500,
+  "status_counts": {
+    "complete": 15794,
+    "one_patch_inferred": 12648,
+    "residual_assigned_by_tangency": 6784,
+    "unassigned_residual": 556,
+    "ambiguous_multiple_missing": 59
+  },
+  "mu_sliding": {
+    "n": 5880,
+    "median": 0.3003744145763729,
+    "p05": 0.29878629048877015,
+    "p95": 0.3055539180627917
+  },
+  "mu_sticking": {
+    "n": 34441,
+    "median": 0.193540246260416,
+    "p95": 0.3273037094883123,
+    "above_0_42_fraction": 0.0014517580790337097
+  },
+  "patch_vs_ne_torque": {
+    "n": 23335,
+    "median_diff_nm": 0.0005230874005648,
+    "p95_diff_nm": 0.0020840550854616,
+    "median_tau_nm": 0.0259781628832027
+  },
+  "figures": [
+    "zaman_egim_aci.png",
+    "zaman_egim_eksen.png",
+    "zaman_hiz.png",
+    "zaman_kayma.png",
+    "zaman_donme.png",
+    "ozet_parametreler.png",
+    "mu_ve_moment_dogrulama.png"
+  ]
+}

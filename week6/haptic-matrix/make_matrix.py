@@ -3,7 +3,7 @@ offsets below and near the 0.75 mm radial clearance, and post-contact turning at
 Repeat 0 is nominal. Repeats 1 and 2 add seeded jitter (lateral +-0.05 mm per axis, tilt +-0.25 deg per axis,
 never beyond the 20 deg study limit) so repeats measure sensitivity instead of replaying a deterministic run.
 The applied values are written explicitly; nothing is randomised inside the simulator."""
-import json, random
+import json, math, random
 from math import hypot
 rng = random.Random(20261222)
 base = []
@@ -27,8 +27,8 @@ for b in base:
                 if b[k] or b['x'] or b['y']:
                     r[k] = round(b[k] + rng.uniform(-.25, .25), 4)
             mag = hypot(r['x'], r['y'])
-            if mag > 20:  # stay inside the validated study limit
-                r['x'], r['y'] = round(r['x'] * 20 / mag, 4), round(r['y'] * 20 / mag, 4)
+            if mag > 20:  # stay inside the validated study limit (truncate so rounding cannot exceed it)
+                r['x'], r['y'] = (math.trunc(v * 19.999 / mag * 1e4) / 1e4 for v in (r['x'], r['y']))
         r['index'] = len(rows); rows.append(r)
 json.dump(rows, open('matrix.json', 'w'), indent=1)
 print(len(rows), 'runs')

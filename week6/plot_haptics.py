@@ -35,6 +35,8 @@ def nominal(df):
 
 
 ts = nominal(ts); sm = nominal(sm)
+sm = sm[~np.isclose(sm.spd, 4.5)]  # early single pilot runs at 4.5 mm/s are not part of the speed series
+sm['final_Fn'] = sm.final_Fn_kenar_n + sm.final_Fn_duvar_n
 for k in ('kenar', 'duvar'):
     ts[f'{k}_Fn'] = ts[f'{k}_Fn'].fillna(0.0)
 ts['Fn_total'] = ts.kenar_Fn + ts.duvar_Fn
@@ -61,11 +63,12 @@ def timeseries_figure(name, title, groups, tmax=None):
     cols = [('Fn_total', 'Toplam normal kuvvet Fn [N]'), ('Ft_axial_total', 'Eksenel sürtünme Ft,eksen [N]'),
             ('mu_dom', 'μ = √(Ft₁²+Ft₂²)/Fn (baskın bölge)'), ('tau_nm', 'Pim ucu moment |τ| [N·m]'), ('depth_mm', 'Giriş derinliği [mm]')]
     fig, axes = plt.subplots(len(cols), 1, figsize=(10, 12), sharex=True, layout='constrained')
-    cmap = plt.get_cmap('viridis')
+    cmap = plt.get_cmap('tab10')
+    peaks = {col: [] for col, _ in cols}
     for gi, (label, runs) in enumerate(groups):
         if not runs:
             continue
-        c = cmap(gi / max(1, len(groups) - 1))
+        c = cmap(gi % 10)
         for ax, (col, _) in zip(axes, cols):
             curves = []
             for run in runs:
@@ -73,7 +76,7 @@ def timeseries_figure(name, title, groups, tmax=None):
                 if tmax:
                     r = r[r.t_contact_s <= tmax]
                 if len(r):
-                    curves.append(r[['t_contact_s', col]].to_numpy())
+                    curves.append(r[['t_contact_s', col]].to_numpy()); peaks[col].append(r[col].to_numpy())
             if not curves:
                 if col == cols[0][0]:
                     ax.plot([], [], color=c, label=label + ' (temas olmadı)')
@@ -89,9 +92,16 @@ def timeseries_figure(name, title, groups, tmax=None):
                 ax.fill_between(grid, ys.min(0), ys.max(0), color=c, alpha=.18, lw=0)
     for ax, (col, lab) in zip(axes, cols):
         ax.set_ylabel(lab, fontsize=9); ax.grid(alpha=.2)
+        vals = np.concatenate(peaks[col]) if peaks[col] else np.array([0.])
+        vals = vals[np.isfinite(vals)]
+        if col not in ('mu_dom', 'depth_mm') and len(vals):
+            hi, lo, top = np.percentile(vals, 99.5), np.percentile(vals, 0.5), vals.max()
+            pad = .1 * max(hi - lo, 1e-6); ax.set_ylim(min(0, lo - pad), hi + pad)
+            if top > hi + pad:
+                ax.text(.995, .96, f'kırpılan anlık tepe: {top:.3g}', transform=ax.transAxes, ha='right', va='top', fontsize=7, color='#555')
         if col == 'mu_dom':
             ax.set_ylim(0, .5); ax.axhline(.3, color='k', lw=.8, ls='--'); ax.axhline(.4, color='k', lw=.6, ls=':')
-    axes[0].legend(fontsize=8, ncol=3); axes[-1].set_xlabel('İlk temastan itibaren süre [s]')
+    axes[0].legend(fontsize=8, ncol=3, loc='upper left'); axes[-1].set_xlabel('İlk temastan itibaren süre [s]')
     fig.suptitle(title + '\nÇizgi: nominal tekrar · gölge: tüm tekrarların aralığı · μ kesikli 0,3 (dinamik), noktalı 0,4 (statik)', fontsize=10)
     fig.savefig(out / name, dpi=150); plt.close(fig)
     return name
@@ -102,10 +112,13 @@ centre = dict(offx=0.0, offy=0.0, trn=0.0)
 g = [('Dik (0°)', condition_runs(axis='-', spd=5.0, **centre))]
 for t in (5, 10, 15, 20):
     g.append((f'+{t}° X', condition_runs(axis='X', tilt=t, spd=5.0, **centre)))
+made.append(timeseries_figure('zaman_egim_aci.png', 'Eğim açısının etkisi (X ekseni, 5 mm/s, merkez, dönme yok)', g, tmax=6))
+g = []
 for t in (10, 20):
+    g.append((f'+{t}° X', condition_runs(axis='X', tilt=t, spd=5.0, **centre)))
     g.append((f'+{t}° Y', condition_runs(axis='Y', tilt=t, spd=5.0, **centre)))
 g.append(('10° X+Y çapraz', condition_runs(axis='XY', spd=5.0, **centre)))
-made.append(timeseries_figure('zaman_egim.png', 'Eğim açısı ve ekseninin etkisi (5 mm/s, merkez, dönme yok)', g, tmax=6))
+made.append(timeseries_figure('zaman_egim_eksen.png', 'Eğim ekseninin etkisi (X, Y, çapraz; 5 mm/s, merkez)', g, tmax=6))
 g = []
 for ax_ in ('X', 'Y'):
     for s in (2.0, 5.0, 10.0):
@@ -124,8 +137,9 @@ for t in (10, 20):
 made.append(timeseries_figure('zaman_donme.png', 'Temas sonrası açısal hızın etkisi (5 mm/s; −: eğimi azaltan, +: artıran)', g, tmax=8))
 
 # Scalar summaries versus each parameter
-fig, axes = plt.subplots(2, 4, figsize=(16, 7.5), layout='constrained')
-metrics = [('peak_tau_nm', 'Tepe |τ| [N·m]'), ('max_depth_mm', 'En büyük derinlik [mm]')]
+fig, axes = plt.subplots(4, 4, figsize=(16, 14), layout='constrained')
+metrics = [('final_Fn', 'Kararlı toplam Fn [N]\n(son 1 s ort.)'), ('final_tau_nm', 'Kararlı |τ| [N·m]\n(son 1 s ort.)'),
+           ('peak_tau_nm', 'Tepe |τ| [N·m]\n(anlık çarpmalar dahil)'), ('max_depth_mm', 'En büyük derinlik [mm]\n(başarı ≥ 18 mm)')]
 def errplot(ax, x, df, col, label, **kw):
     gdf = df.groupby(x)[col].agg(['mean', 'min', 'max']).reset_index()
     if len(gdf):
