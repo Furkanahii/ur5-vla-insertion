@@ -36,6 +36,7 @@ def nominal(df):
 
 ts = nominal(ts); sm = nominal(sm)
 sm = sm[~np.isclose(sm.spd, 4.5)]  # early single pilot runs at 4.5 mm/s are not part of the speed series
+ts = ts[ts.run.isin(sm.run)]
 sm['final_Fn'] = sm.final_Fn_kenar_n + sm.final_Fn_duvar_n
 for k in ('kenar', 'duvar'):
     ts[f'{k}_Fn'] = ts[f'{k}_Fn'].fillna(0.0)
@@ -169,6 +170,78 @@ for ax in axes.flat:
 fig.suptitle('Koşul özetleri · nokta: tekrar ortalaması, çubuk: min–maks', fontsize=11)
 fig.savefig(out / 'ozet_parametreler.png', dpi=150); plt.close(fig); made.append('ozet_parametreler.png')
 
+# All requested components separately: Fn and both tangential components per contact region, and the three peg-frame torques
+def component_figure(name, title, groups, tmax=3.0):
+    panels = [[('kenar_Fn', 'Fn [N]'), ('duvar_Fn', 'Fn [N]'), ('tau_x_nm', 'τx [N·m]')],
+              [('kenar_Ft_axial', 'Ft1, eksenel [N]'), ('duvar_Ft_axial', 'Ft1, eksenel [N]'), ('tau_y_nm', 'τy [N·m]')],
+              [('kenar_Ft_circ', 'Ft2, çevresel [N]'), ('duvar_Ft_circ', 'Ft2, çevresel [N]'), ('tau_z_nm', 'τz (pim ekseni) [N·m]')]]
+    fig, axes = plt.subplots(3, 3, figsize=(15, 9), sharex=True, layout='constrained')
+    lim = {}
+    for gi, (label, runs) in enumerate(groups):
+        if not runs:
+            continue
+        r = ts[(ts.run == runs[0]) & (ts.t_contact_s <= tmax)].sort_values('time_s')
+        held = r.phase == 'guard_hold'; t_hold = r.t_contact_s[held].min() if held.any() else np.inf
+        for i in range(3):
+            for j in range(3):
+                col = panels[i][j][0]; y = r[col].fillna(0.0); c = plt.get_cmap('tab10')(gi % 10)
+                move = r.t_contact_s <= t_hold
+                axes[i, j].plot(r.t_contact_s[move], y[move], color=c, lw=1.3, label=label if len(r) else label + ' (temas olmadı)')
+                axes[i, j].plot(r.t_contact_s[~move], y[~move], color=c, lw=1.0, alpha=.35)
+                if np.isfinite(t_hold):
+                    k = int(np.argmin(np.abs(r.t_contact_s.to_numpy() - t_hold))); axes[i, j].plot(r.t_contact_s.iloc[k], y.iloc[k], 'o', color=c, ms=4)
+                lim.setdefault((i, j), []).append(y.to_numpy())
+    # A shared scale within the forces row and within the torques keeps small components visibly small.
+    for i in range(3):
+        for cols_ in ([0, 1],):
+            v = np.concatenate([x for j in cols_ for x in lim[(i, j)]]); lo, hi = np.percentile(v, [.3, 99.7]); pad = .1 * max(hi - lo, .1)
+            for j in cols_:
+                axes[i, j].set_ylim(lo - pad, hi + pad)
+    v = np.concatenate([x for i in range(3) for x in lim[(i, 2)]]); m = max(np.percentile(np.abs(v), 99.7), 1e-3) * 1.1
+    for i in range(3):
+        axes[i, 2].set_ylim(-m, m)
+        for j in range(3):
+            axes[i, j].set_ylabel(panels[i][j][1]); axes[i, j].grid(alpha=.2); axes[i, j].axhline(0, color='k', lw=.5)
+    for j, t in enumerate(('Delik ağzı kenarındaki temas', 'Karşı duvardaki temas', 'Pim ucuna göre tork (pim çerçevesi)')):
+        axes[0, j].set_title(t); axes[2, j].set_xlabel('İlk temastan itibaren süre [s]')
+    axes[0, 0].legend(fontsize=8, loc='upper right')
+    fig.suptitle(title + '\nNominal tekrar · nokta: 5 N korumasının pozu kilitlediği an, soluk kısım: robot pozu tutarken · eksenler 99,7. yüzdelikte kırpıldı', fontsize=10)
+    fig.savefig(out / name, dpi=150); plt.close(fig)
+    return name
+
+
+X = lambda t, s=5.0, w=0.0: condition_runs(axis='X', tilt=t, spd=s, offx=0.0, offy=0.0, trn=w)
+Y = lambda t, s=5.0: condition_runs(axis='Y', tilt=t, spd=s, **centre)
+made.append(component_figure('bilesen_egim_aci.png', 'Kuvvet ve tork bileşenleri: eğim açısı (X ekseni, 5 mm/s)', [(f'+{t}° X', X(t)) for t in (5, 10, 15, 20)]))
+made.append(component_figure('bilesen_egim_eksen.png', 'Kuvvet ve tork bileşenleri: eğim ekseni (5 mm/s)',
+                             [('+10° X', X(10)), ('+10° Y', Y(10)), ('10° X+Y', condition_runs(axis='XY', spd=5.0, **centre)), ('+20° X', X(20)), ('+20° Y', Y(20))]))
+made.append(component_figure('bilesen_hiz.png', 'Kuvvet ve tork bileşenleri: iniş hızı (+20° X)', [(f'{s:g} mm/s', X(20, s)) for s in (2.0, 5.0, 10.0)]))
+made.append(component_figure('bilesen_donme.png', 'Kuvvet ve tork bileşenleri: temas sonrası dönme (+10° X, 5 mm/s)', [(f'{w:+g} °/s', X(10, 5.0, w)) for w in (-2.0, 0.0, 2.0)]))
+off = lambda x, y: condition_runs(axis='-', spd=5.0, offx=x, offy=y, trn=0.0)
+made.append(component_figure('bilesen_kayma.png', 'Kuvvet ve tork bileşenleri: yanal kayma (dik pim, 5 mm/s)', [('X 0,75 mm', off(.75, 0.0)), ('Y 0,75 mm', off(0.0, .75)), ('X 1 mm', off(1.0, 0.0))]))
+
+# Load against insertion depth, only while the robot is still moving down, with the geometric two-point jam depth
+def jam_depth_mm(deg, peg=4.0, hole=4.75):
+    c, s_ = np.cos(np.radians(deg)), np.sin(np.radians(deg))
+    return (2 * hole * c - peg * (1 + c * c)) / s_
+
+
+fig, axes = plt.subplots(1, 3, figsize=(15, 4.6), layout='constrained'); jam = {}
+for gi, (t, w) in enumerate(((5, 0.0), (10, -2.0), (10, 0.0), (15, 0.0), (20, 0.0))):
+    runs = X(t, 5.0, w); r = ts[(ts.run == runs[0]) & ts.t_contact_s.notna() & (ts.phase != 'guard_hold')].sort_values('time_s'); c = plt.get_cmap('tab10')(gi)
+    lab = f'+{t}° X' + (f', {w:+g} °/s' if w else '')
+    for ax, y in zip(axes, (r.Fn_total, np.hypot(r.kenar_Ft_axial.fillna(0), r.kenar_Ft_circ.fillna(0)) + np.hypot(r.duvar_Ft_axial.fillna(0), r.duvar_Ft_circ.fillna(0)), r.tau_nm)):
+        ax.plot(r.depth_mm, y, color=c, lw=1.2, label=lab)
+        if not w:
+            ax.axvline(jam_depth_mm(t), color=c, ls=':', lw=1)
+    if not w:
+        got = sm[sm.run.isin(runs)].max_depth_mm; jam[f'{t} deg'] = dict(geometric_mm=float(jam_depth_mm(t)), measured_mean_mm=float(got.mean()), measured_min_mm=float(got.min()), measured_max_mm=float(got.max()))
+for ax, lab, top in zip(axes, ('Fn, bölgelerin toplamı [N]', '|Ft|, bölgelerin toplamı [N]', 'Pim ucu |τ| [N·m]'), (30, 9, .15)):
+    ax.set(xlabel='Giriş derinliği [mm]', ylabel=lab, ylim=(0, top)); ax.grid(alpha=.2)
+axes[0].legend(fontsize=8)
+fig.suptitle('Pim deliğe girerken yük (robot hareket ederken, 5 mm/s) · noktalı çizgi: geometriden hesaplanan iki noktalı sıkışma derinliği', fontsize=10)
+fig.savefig(out / 'kuvvet_derinlik.png', dpi=150); plt.close(fig); made.append('kuvvet_derinlik.png')
+
 # Friction and moment validation
 fig, axes = plt.subplots(1, 2, figsize=(12, 4.5), layout='constrained')
 for k in ('kenar', 'duvar'):
@@ -193,6 +266,8 @@ stats = dict(runs=int(sm.run.nunique()), contact_samples=int(len(ts)), status_co
              mu_sliding=dict(n=int(len(vsl)), median=float(vsl.median()), p05=float(vsl.quantile(.05)), p95=float(vsl.quantile(.95))),
              mu_sticking=dict(n=int(len(vs)), median=float(vs.median()), p95=float(vs.quantile(.95)), above_0_42_fraction=float((vs > .42).mean())),
              patch_vs_ne_torque=dict(n=int(mt.sum()), median_diff_nm=float(ts.loc[mt, 'patch_tau_diff_nm'].median()), p95_diff_nm=float(ts.loc[mt, 'patch_tau_diff_nm'].quantile(.95)),
-                                     median_tau_nm=float(ts.loc[mt, 'tau_nm'].median())), figures=made)
+                                     median_tau_nm=float(ts.loc[mt, 'tau_nm'].median())), figures=made,
+             mu_sliding_points_reported_by_physx_only={k: ts.loc[(ts.status == 'complete') & (ts[f'{k}_Fn'] > .5) & (ts[f'{k}_sliding'] == True), f'{k}_mu'].describe(percentiles=[.05, .5, .95])[['count', '5%', '50%', '95%']].to_dict() for k in ('kenar', 'duvar')},
+             jam_depth_geometry_vs_measured=jam)
 (out / 'haptic_stats.json').write_text(json.dumps(stats, indent=2) + '\n')
 print(json.dumps(stats, indent=1))

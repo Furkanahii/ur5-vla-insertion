@@ -16,12 +16,15 @@ Komut sözlüğü bu aşamada kapsam dışı bırakıldı.
 | Başlangıç **yönelimi** | `zaman_egim_aci.png`, `zaman_egim_eksen.png` | ✅ X: 5°, 10°, 15°, 20°; Y: 10°, 20°; çapraz 10° |
 | **Doğrusal hız** | `zaman_hiz.png` | ✅ 2 / 5 / 10 mm/s |
 | **Açısal hız** | `zaman_donme.png` | ✅ temastan sonra ±2 °/s dönme (10° ve 20° eğimde) |
-| (1) Fn ve iki teğetsel bileşen | `evidence/veri/*-haptic-timeseries.csv.gz` | ✅ her temas bölgesi için ayrı |
+| (1) Fn ve iki teğetsel bileşen | `bilesen_*.png`, `kuvvet_derinlik.png` | ✅ her temas bölgesi için ayrı |
 | (2) μ = √(Ft₁² + Ft₂²) / Fn | `evidence/grafikler/mu_ve_moment_dogrulama.png` | ✅ kayarken 0,300 ölçülüyor (simülasyon dinamik μ = 0,3) |
-| (3) Pim ucuna göre 3 eksenli tork | aynı dosya | ✅ iki bağımsız yöntem birbirini tutuyor |
+| (3) Pim ucuna göre 3 eksenli tork | `bilesen_*.png` (sağ sütun) | ✅ τx, τy, τz ayrı; iki hesap yolu birbirini tutuyor |
+| Pim girerken derinliğe karşı kuvvet | `kuvvet_derinlik.png` | ✅ |
 | Kuvvet vektörlerini ve bileşkeyi görmek | `evidence/temas_vektorleri_*.mp4` | ✅ |
 
-Veri: 5. hafta 43 koşu + 6. hafta 42 koşu. 5. haftadaki tek 4,5 mm/s pilot koşusu hız serisine uymadığı için analizden çıkarıldı; analiz 84 koşu. Her koşul 3 tekrar; 6. haftada 2. ve 3. tekrarlara ±0,05 mm konum ve ±0,25° açı sapması eklendi, böylece tekrarlar birbirinin kopyası değil.
+Veri: 5. hafta 43 koşu + 6. hafta 42 koşu. 5. haftadaki tek 4,5 mm/s pilot koşusu hız serisine uymadığı için analizden çıkarıldı; analiz 84 koşu. Her koşul 3 tekrar. Simülasyon deterministik olduğu için 5. haftanın 3 tekrarı birebir aynı sonucu veriyor (saçılım bilgisi taşımaz). 6. haftada 2. ve 3. tekrarlara ±0,05 mm konum ve ±0,25° açı sapması eklendi; saçılım yalnızca bu koşullarda anlamlı.
+
+**Kuvvet koruması:** ölçülen kuvvet 5 N'u geçince robot bir sonraki 20 Hz adımında o anki pozu kilitliyor. 84 koşunun 61'inde devreye girdi; temastan sonra ortanca ~1,2 s. Bu andan sonraki eğriler giriş hareketini değil, tutulan pozdaki yükü gösterir (`bilesen_*.png` içinde soluk çizgi).
 
 ## 1. μ neden önce ölçülemiyordu, şimdi nasıl ölçülüyor
 
@@ -43,12 +46,13 @@ Sorun: pim delik **ağzının kenarına** dayandığında PhysX o noktalar için
 
 | Ölçüt | Sonuç | Beklenen |
 |---|---|---|
-| μ, kayma anında | medyan **0,300** (5.–95. yüzdelik 0,299–0,306; n = 5880) | 0,3 (dinamik) |
-| μ, yapışma anında | medyan 0,19, 95. yüzdelik 0,33; 0,42'yi aşan %0,15 (n = 34441) | ≤ 0,4 (statik) |
+| μ, kayma anında | medyan **0,300** (5.–95. yüzdelik 0,299–0,306; n = 5800) | 0,3 (dinamik) |
+| μ, yapışma anında | medyan 0,19, 95. yüzdelik 0,33; 0,42'yi aşan %0,15 (n = 33417) | ≤ 0,4 (statik) |
+| μ, kayma; yalnızca PhysX'in tüm normalleri kendisinin bildirdiği örnekler | kenar 0,300 (n = 3027), duvar 0,300 (n = 268) | 0,3; atama adımından bağımsız kontrol |
 | Bölgelerden hesaplanan tork − Newton–Euler tork | medyan fark 0,52 mN·m, 95. yüzdelik 2,1 mN·m (tipik \|τ\| 26 mN·m) | ≈ 0 |
-| Bölgelere ayrılamayan temas örneği | %1,7 (615 / 35841); μ istatistiğine alınmadı | |
+| Bölgelere ayrılamayan temas örneği | %1,7 (614 / 35236); μ istatistiğine alınmadı | |
 
-Tork için iki bağımsız yol var: (a) her bölgenin kuvveti × pim ucuna olan kolu, (b) robotun eklem/gövde dinamiğinden Newton–Euler ile geri çözülen dış yük. Birbirlerini tutmaları hem tork kanalını hem bölge ayrıştırmasını doğruluyor.
+Tork için iki bağımsız yol var: (a) her bölgenin kuvveti × pim ucuna olan kolu, (b) pimi bileğe bağlayan eklemin tepki kuvvetinden Newton–Euler ile geri çözülen dış yük. İkisi de aynı simülasyondan geliyor; yani bu bir iç tutarlılık kontrolü, gerçek sensör doğrulaması değil.
 
 ## 2. Bulgular
 
@@ -89,16 +93,27 @@ Grafiklerde çizgi = nominal tekrar, gölge = tekrarların aralığı. Başarı 
 
 **Yönelim (eğim):**
 - Derinlik eğimle düzenli azalıyor: 0° → 20 mm, 5° → ~16 mm, 10° → 8,5 mm, 15° → 5,6 mm, 20° → 4,1 mm.
-- X ve Y eksenleri **derinlik açısından simetrik** (10°: 8,48 / 8,54 mm; 20°: 4,12 / 4,09 mm). Ama sıkışma sonrası kalan kuvvet farklı: 5 mm/s'de X'te belirgin şekilde daha yüksek (10°: 5,6 / 3,0 N; 20°: 9,6 / 0,5 N). Bu, eğim yönüne göre robotun kol konfigürasyonunun ve sertliğinin değiştiğini gösteriyor; yani haptik imza yalnızca eğim açısına değil, eğimin robota göre yönüne de bağlı.
+- Bu derinlikler **geometriden de çıkıyor**. Pimin ağız kenarına ve karşı duvara aynı anda değdiği derinlik (2R·cosθ − r(1+cos²θ))/sinθ; R = 4,75, r = 4 mm:
+
+  | Eğim | Hesap [mm] | Ölçüm [mm] |
+  |---|---|---|
+  | 10° | 8,50 | 8,48 |
+  | 15° | 5,58 | 5,58 |
+  | 20° | 4,08 | 4,12 |
+  | 5° | 17,14 | 14,7–16,3 (sınıra varmadan çarpma darbeleri 5 N korumasını tetikledi) |
+
+  X ekseninde eğimde yük bu derinliğe kadar ~1 N civarında kalıyor, sınırda dik biçimde yükseliyor (`kuvvet_derinlik.png`).
+- **Tork eğimin eksenini söylüyor:** X ekseninde eğimde yük τx'te, Y ekseninde eğimde τy'de, çaprazda ikisinde birden; τz hep küçük (`bilesen_egim_eksen.png`).
+- X ve Y eksenleri **derinlik açısından simetrik** (10°: 8,48 / 8,54 mm; 20°: 4,12 / 4,09 mm). Ama sıkışma sonrası kalan kuvvet farklı: 5 mm/s'de X'te belirgin şekilde daha yüksek (10°: 5,6 / 3,0 N; 20°: 9,6 / 0,5 N). Kol sertliğinin yöne göre değişmesi olası bir neden, ama kalan kuvvet korumanın pozu hangi anda kilitlediğine de bağlı; nedeni henüz ayrıştırmadık.
 - Sıkışma ~1–1,4 s içinde oluşuyor: Fn sıçrıyor, μ kayma değeri 0,30'dan yapışma değerlerine (0,05–0,27) düşüyor, |τ| ~0,02–0,03 N·m'de sabitleniyor.
 - 5°'de pim takılmadan ilerliyor ama duvara tekrar tekrar çarpıyor; anlık tork tepeleri (~1 N·m) bu çarpmalar.
 
 **Konum (yanal kayma, radyal boşluk 0,75 mm):**
 - ≤ 0,5 mm: hiç temas yok, tam giriş.
-- 0,75 mm (= boşluk): duvara hafif sürtünerek giriyor; sürtünme tamamen kayma (μ = 0,300), kuvvetler küçük (< 2 N anlık). 20 mm'ye ulaşıyor ama 0,1 mm emniyet payı nedeniyle başarı sayılmıyor. X yönünde 0,769 mm'lik bir tekrar ağız kenarına takıldı: eşik tam bu civarda.
-- 1 mm: ağız kenarında bloke, derinlik 0.
+- 0,75 mm (= boşluk): duvara hafif sürtünerek giriyor; sürtünme tamamen kayma (μ = 0,300), kuvvetler küçük (giren koşularda anlık en fazla 3,9 N). 20 mm'ye ulaşıyor ama 0,1 mm emniyet payı nedeniyle başarı sayılmıyor. X yönünde 0,769 mm'lik bir tekrar ağız kenarına takıldı: eşik tam bu civarda.
+- 1 mm: ağız kenarında bloke, derinlik 0. İlk çarpmada çok kısa süren 110–281 N'luk darbeler var. Bunlar büyük olasılıkla tam rijit temas modelinin ürünü; gerçek robotta beklenecek kuvvet olarak okunmamalı. 5 N koruması bir sonraki kontrol adımında devreye girdiği için bu darbeyi önlemiyor.
 
-**Doğrusal hız:** 20° eğimde derinlik hızdan neredeyse bağımsız (~4,1 mm). Kalan kuvvet hıza bağlı değişiyor ama tekrarlar arasında da dağınık; 5 N kuvvet korumasının pozu hangi anda kilitlediğine bağlı.
+**Doğrusal hız:** 20° eğimde derinlik hızdan neredeyse bağımsız (~4,1 mm); geometrik sınırla tutarlı. Kalan kuvvet hıza bağlı değişiyor ama tekrarlar arasında da dağınık; 5 N kuvvet korumasının pozu hangi anda kilitlediğine bağlı.
 
 **Açısal hız (temastan sonra dönme, en fazla 5°):**
 - 10° X eğimde pimi dikeye doğru döndürmek (−2 °/s) derinliği 8,5 → 13,1 mm'ye çıkarıyor, kalan kuvveti 5,6 → 0,8 N'a düşürüyor. Ters yöne döndürmek (+2 °/s) kötüleştiriyor (7,4 mm, 9,3 N).
@@ -159,8 +174,8 @@ OpenVLA-OFT'nin kapalı çevrim denemelerinde pim deliğin ~5 mm yanında kalıy
 ## English summary (for the Shanghai team)
 
 - **Data:** 84 Isaac Lab insertion runs (UR5, 4 mm peg, 0.75 mm radial clearance), 3 repeats per condition, logged at 120 Hz from first contact. Varied: tilt 0–20° about X, Y and diagonal; lateral offset 0–1 mm in X and Y; descent speed 2–10 mm/s; post-contact rotation ±2 °/s.
-- **Per-contact-patch decomposition:** PhysX reports zero normal force at rim contacts while still reporting friction. We cluster contact points by side of the hole and assign the missing normal from the aggregate contact-force matrix. Result: sliding μ = 0.300 (5–95 %: 0.299–0.306, n = 5,880) (sim dynamic μ = 0.3); sticking μ stays below the static limit 0.4.
+- **Per-contact-patch decomposition:** PhysX reports zero normal force at rim contacts while still reporting friction. We cluster contact points by side of the hole and assign the missing normal from the aggregate contact-force matrix. Result: sliding μ = 0.300 (5–95 %: 0.299–0.306, n = 5,880) (sim dynamic μ = 0.3); sticking μ stays at or below the static limit 0.4 except for 0.15 % of samples above 0.42.
 - **Torque check:** patch-based tip torque vs. Newton–Euler tip torque, median difference 0.52 mN·m (p95 2.1 mN·m; typical |τ| 26 mN·m).
-- **Findings:** insertion depth falls monotonically with tilt and is symmetric in X/Y, but the residual jam load is not. Offsets up to the clearance enter cleanly. Rotating toward vertical after contact at 10° recovers depth (8.5 → 13 mm). This is the corrective behaviour a haptic policy should learn.
+- **Findings:** insertion depth falls monotonically with tilt and is symmetric in X/Y, but the load remaining after the 5 N guard latches the pose is not. Measured jam depths match the two-point contact geometry within 0.04 mm at 10–20°. Tip torque separates the tilt axis (τx vs. τy). Offsets up to 0.5 mm enter without contact; at 0.75 mm (= clearance) the peg rubs the wall and one of six runs was blocked at the rim. Rotating toward vertical after contact at 10° recovers depth (8.5 → 13 mm). This is the corrective behaviour a haptic policy should learn.
 - **VLA:** at 224×224 the 0.75 mm clearance is < 0.5 px; a fixed-crop retrain is under evaluation.
 - **Open questions:** see section 5 (wrench input format and frame, history window, sensor mounting, corrective-rotation output).

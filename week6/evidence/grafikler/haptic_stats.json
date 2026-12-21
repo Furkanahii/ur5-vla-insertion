@@ -1,30 +1,30 @@
 {
   "runs": 84,
-  "contact_samples": 41500,
+  "contact_samples": 40895,
   "status_counts": {
-    "complete": 15794,
-    "one_patch_inferred": 12648,
-    "residual_assigned_by_tangency": 6784,
-    "unassigned_residual": 556,
+    "complete": 15740,
+    "one_patch_inferred": 12185,
+    "residual_assigned_by_tangency": 6697,
+    "unassigned_residual": 555,
     "ambiguous_multiple_missing": 59
   },
   "mu_sliding": {
-    "n": 5880,
-    "median": 0.3003744145763729,
-    "p05": 0.29878629048877015,
-    "p95": 0.3055539180627917
+    "n": 5800,
+    "median": 0.3003831072519827,
+    "p05": 0.2992397213063469,
+    "p95": 0.30554458826405384
   },
   "mu_sticking": {
-    "n": 34441,
-    "median": 0.193540246260416,
-    "p95": 0.3273037094883123,
-    "above_0_42_fraction": 0.0014517580790337097
+    "n": 33417,
+    "median": 0.1931375929637956,
+    "p95": 0.32798277409251164,
+    "above_0_42_fraction": 0.0014962444264895113
   },
   "patch_vs_ne_torque": {
-    "n": 23335,
-    "median_diff_nm": 0.0005230874005648,
-    "p95_diff_nm": 0.0020840550854616,
-    "median_tau_nm": 0.0259781628832027
+    "n": 22754,
+    "median_diff_nm": 0.0005209736241089,
+    "p95_diff_nm": 0.0020879683221724094,
+    "median_tau_nm": 0.02613199928601035
   },
   "figures": [
     "zaman_egim_aci.png",
@@ -33,6 +33,52 @@
     "zaman_kayma.png",
     "zaman_donme.png",
     "ozet_parametreler.png",
+    "bilesen_egim_aci.png",
+    "bilesen_egim_eksen.png",
+    "bilesen_hiz.png",
+    "bilesen_donme.png",
+    "bilesen_kayma.png",
+    "kuvvet_derinlik.png",
     "mu_ve_moment_dogrulama.png"
-  ]
+  ],
+  "mu_sliding_points_reported_by_physx_only": {
+    "kenar": {
+      "count": 3027.0,
+      "5%": 0.2999999871407678,
+      "50%": 0.3002832607845013,
+      "95%": 0.3043237648059159
+    },
+    "duvar": {
+      "count": 268.0,
+      "5%": 0.260289675807509,
+      "50%": 0.3001184677040771,
+      "95%": 0.3119491127145639
+    }
+  },
+  "jam_depth_geometry_vs_measured": {
+    "5 deg": {
+      "geometric_mm": 17.144413881864548,
+      "measured_mean_mm": 15.697338064511612,
+      "measured_min_mm": 14.66274547576904,
+      "measured_max_mm": 16.292679190635678
+    },
+    "10 deg": {
+      "geometric_mm": 8.5016061318869,
+      "measured_mean_mm": 8.47879338264465,
+      "measured_min_mm": 8.47879338264465,
+      "measured_max_mm": 8.47879338264465
+    },
+    "15 deg": {
+      "geometric_mm": 5.580132411064229,
+      "measured_mean_mm": 5.584203084309894,
+      "measured_min_mm": 5.546304464340207,
+      "measured_max_mm": 5.6218980550765965
+    },
+    "20 deg": {
+      "geometric_mm": 4.078680856816892,
+      "measured_mean_mm": 4.118952035903928,
+      "measured_min_mm": 4.118952035903928,
+      "measured_max_mm": 4.118952035903928
+    }
+  }
 }
