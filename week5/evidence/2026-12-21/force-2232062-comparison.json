@@ -1,0 +1,94 @@
+{
+  "previous": {
+    "peaks": {
+      "hole_normal_force_world_n": {
+        "n": 7.940992553795323,
+        "xyz_n": [
+          -2.742546796798706,
+          -7.45236873626709,
+          -0.00015972093387972564
+        ],
+        "time_s": 17.224999999999998,
+        "control_step": 344
+      },
+      "hole_tangential_force_world_n": {
+        "n": 6.192832278309751,
+        "xyz_n": [
+          4.5051350593566895,
+          0.28156813979148865,
+          -4.23976993560791
+        ],
+        "time_s": 17.258333333333333,
+        "control_step": 345
+      },
+      "normal_force_world_n_raw": {
+        "n": 6.262167767413507,
+        "xyz_n": [
+          -4.555678367614746,
+          0.34009188413619995,
+          4.283092021942139
+        ],
+        "time_s": 17.258333333333333,
+        "control_step": 345
+      }
+    },
+    "sample_count": 2520,
+    "normal_contact_steps": 618,
+    "friction_anchor_steps": 618,
+    "guard_first_step": 345,
+    "max_depth_mm": 4.121857762336728,
+    "task_success": false,
+    "first_normal_contact_s": 15.858333333333333
+  },
+  "current": {
+    "peaks": {
+      "hole_normal_force_world_n": {
+        "n": 6.262167767413507,
+        "xyz_n": [
+          -4.555678367614746,
+          0.34009188413619995,
+          4.283092021942139
+        ],
+        "time_s": 17.258333333333333,
+        "control_step": 345
+      },
+      "hole_tangential_force_world_n": {
+        "n": 6.192832278309751,
+        "xyz_n": [
+          4.5051350593566895,
+          0.28156813979148865,
+          -4.23976993560791
+        ],
+        "time_s": 17.258333333333333,
+        "control_step": 345
+      },
+      "normal_force_world_n_raw": {
+        "n": 6.262167767413507,
+        "xyz_n": [
+          -4.555678367614746,
+          0.34009188413619995,
+          4.283092021942139
+        ],
+        "time_s": 17.258333333333333,
+        "control_step": 345
+      },
+      "hole_detailed_normal_sum_world_n_diagnostic": {
+        "n": 7.940992553795323,
+        "xyz_n": [
+          -2.742546796798706,
+          -7.45236873626709,
+          -0.00015972093387972564
+        ],
+        "time_s": 17.224999999999998,
+        "control_step": 344
+      }
+    },
+    "sample_count": 2520,
+    "normal_contact_steps": 618,
+    "friction_anchor_steps": 618,
+    "guard_first_step": 345,
+    "max_depth_mm": 4.121857762336728,
+    "task_success": false,
+    "first_normal_contact_s": 15.858333333333333
+  }
+}

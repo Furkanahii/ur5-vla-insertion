@@ -1,0 +1,101 @@
+{
+  "protocol": "dynamic_known_load_reference",
+  "run_complete": true,
+  "frame_count": 400,
+  "phase_results": [
+    {
+      "phase": "gravity_only",
+      "force_rms_n": 3.099606837236433e-05,
+      "torque_rms_nm": 1.0118341735661411e-06,
+      "max_force_error_n": 5.754290900111064e-05,
+      "max_torque_error_nm": 1.6722440579212183e-06,
+      "contact_peak_n": 0.0,
+      "passed": true
+    },
+    {
+      "phase": "force_x",
+      "force_rms_n": 3.380516452731516e-05,
+      "torque_rms_nm": 0.0002213404265479959,
+      "max_force_error_n": 5.7369467638794786e-05,
+      "max_torque_error_nm": 0.0003334049693175773,
+      "contact_peak_n": 0.0,
+      "passed": true
+    },
+    {
+      "phase": "force_y",
+      "force_rms_n": 2.9701158664402074e-05,
+      "torque_rms_nm": 0.00021075695630346167,
+      "max_force_error_n": 5.060023288262185e-05,
+      "max_torque_error_nm": 0.00029158110768808817,
+      "contact_peak_n": 0.0,
+      "passed": true
+    },
+    {
+      "phase": "force_z",
+      "force_rms_n": 3.003885826074612e-05,
+      "torque_rms_nm": 0.00022402571943429232,
+      "max_force_error_n": 5.5119789759513495e-05,
+      "max_torque_error_nm": 0.0003029237369462211,
+      "contact_peak_n": 0.0,
+      "passed": true
+    },
+    {
+      "phase": "torque_x",
+      "force_rms_n": 3.246508424691649e-05,
+      "torque_rms_nm": 2.0824313739757456e-05,
+      "max_force_error_n": 6.174628051459369e-05,
+      "max_torque_error_nm": 2.1885619623392933e-05,
+      "contact_peak_n": 0.0,
+      "passed": true
+    },
+    {
+      "phase": "torque_y",
+      "force_rms_n": 3.152088742736825e-05,
+      "torque_rms_nm": 2.034596924091598e-05,
+      "max_force_error_n": 5.7421478194013505e-05,
+      "max_torque_error_nm": 2.214415248913225e-05,
+      "contact_peak_n": 0.0,
+      "passed": true
+    },
+    {
+      "phase": "torque_z",
+      "force_rms_n": 3.4384027020316595e-05,
+      "torque_rms_nm": 2.08878331535983e-05,
+      "max_force_error_n": 5.974478302251699e-05,
+      "max_torque_error_nm": 2.1032535091018008e-05,
+      "contact_peak_n": 0.0,
+      "passed": true
+    },
+    {
+      "phase": "lever_y",
+      "force_rms_n": 2.974182661035154e-05,
+      "torque_rms_nm": 0.000208858005707739,
+      "max_force_error_n": 5.594423988812257e-05,
+      "max_torque_error_nm": 0.00030653594522982196,
+      "contact_peak_n": 0.0,
+      "passed": true
+    },
+    {
+      "phase": "lever_z",
+      "force_rms_n": 3.0113924081722707e-05,
+      "torque_rms_nm": 0.0002277448020622437,
+      "max_force_error_n": 5.477847975509761e-05,
+      "max_torque_error_nm": 0.00031467654425606985,
+      "contact_peak_n": 0.0,
+      "passed": true
+    },
+    {
+      "phase": "gravity_return",
+      "force_rms_n": 3.183988907392989e-05,
+      "torque_rms_nm": 9.941430557413704e-07,
+      "max_force_error_n": 5.776663310496679e-05,
+      "max_torque_error_nm": 1.6472105716693595e-06,
+      "contact_peak_n": 0.0,
+      "passed": true
+    }
+  ],
+  "dynamic_known_load_passed": true,
+  "gravity_compensation_clipped_steps": 0,
+  "external_contact_wrench_validated": false,
+  "scope": "Moving peg, known applied force and torque; contact validation remains separate."
+}

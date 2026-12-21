@@ -1,0 +1,21 @@
+{
+  "dataset_name": "ur5_insertion_v2",
+  "version": "1.0.0",
+  "split_episode_counts": {
+    "train": 200,
+    "val": 25,
+    "test_seen": 50,
+    "test_unseen": 48
+  },
+  "manifest_sha256": "118049668b99c3240c74d4ac5b4bbce7eafb0d52e9f24382c4764918784bc619",
+  "normalization_fitted_episodes": 200,
+  "normalization_fitted_transitions": 30000,
+  "train_statistics_sha256": "62681bacd97311a17348ef7c076935340a4cc0409ba53412a8ddc95c24283ec9",
+  "terminal_observation_included": true,
+  "model_feature_keys": [
+    "observation/image",
+    "observation/proprio",
+    "language_instruction",
+    "action"
+  ]
+}

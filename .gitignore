@@ -40,3 +40,13 @@ vnc-password
 /soft-contact-week4/studies/
 /week4/builds/
 /week4/handoff-*.log
+
+# Week 5 raw runs and user-local model/runtime material
+/week5/builds/
+/week5/training/
+/week5/policy-runs/
+/week5/**/runs/
+/week5/**/analysis-20261221/
+/week5/**/record/
+/week5/viewer/record.js
+/week5/**/*.log

@@ -1,0 +1,94 @@
+{
+  "train": {
+    "episodes": 200,
+    "action_outside_bounds_per_dimension": [
+      600,
+      600,
+      599,
+      600,
+      600,
+      0,
+      0
+    ],
+    "transitions": 30000,
+    "proprio_outside_bounds_per_dimension": [
+      596,
+      595,
+      599,
+      600,
+      600,
+      0,
+      0,
+      0
+    ]
+  },
+  "validation": {
+    "episodes": 25,
+    "action_outside_bounds_per_dimension": [
+      55,
+      106,
+      75,
+      77,
+      79,
+      0,
+      0
+    ],
+    "transitions": 3750,
+    "proprio_outside_bounds_per_dimension": [
+      120,
+      0,
+      80,
+      77,
+      77,
+      0,
+      0,
+      0
+    ]
+  },
+  "test_seen": {
+    "episodes": 50,
+    "action_outside_bounds_per_dimension": [
+      185,
+      218,
+      137,
+      163,
+      137,
+      0,
+      0
+    ],
+    "transitions": 7500,
+    "proprio_outside_bounds_per_dimension": [
+      0,
+      122,
+      166,
+      151,
+      159,
+      0,
+      0,
+      0
+    ]
+  },
+  "test_unseen": {
+    "episodes": 48,
+    "action_outside_bounds_per_dimension": [
+      481,
+      661,
+      158,
+      621,
+      647,
+      0,
+      0
+    ],
+    "transitions": 7200,
+    "proprio_outside_bounds_per_dimension": [
+      1373,
+      2384,
+      456,
+      411,
+      423,
+      0,
+      0,
+      0
+    ]
+  }
+}

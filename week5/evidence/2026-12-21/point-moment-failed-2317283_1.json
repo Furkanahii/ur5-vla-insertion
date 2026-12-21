@@ -1,0 +1,203 @@
+{
+  "hz": 240,
+  "reference": "static applied moment at cube COM",
+  "results": [
+    {
+      "case": "rest",
+      "contact_torque_nm": [
+        -0.49049807909656973,
+        0.07144627399633036,
+        5.776620455702976e-07
+      ],
+      "expected_torque_nm": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "error_nm": 0.49567422332184796,
+      "limit_nm": 0.01,
+      "max_angular_velocity_rad_s": 0.0003058718759305178,
+      "normal": {
+        "mean_n": [
+          0.0,
+          0.0,
+          9.809986451092888
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 1.3548907112692632e-05,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "detailed_normal": {
+        "mean_n": [
+          0.0,
+          0.0,
+          4.90500948008369
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 4.904990519916311,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": false
+      },
+      "passed": false
+    },
+    {
+      "case": "roll",
+      "contact_torque_nm": [
+        -0.5504999791874605,
+        0.05929053432362921,
+        -1.6318652782007012e-08
+      ],
+      "expected_torque_nm": [
+        -0.12,
+        -0.0,
+        -0.0
+      ],
+      "error_nm": 0.4345636887048729,
+      "limit_nm": 0.012,
+      "max_angular_velocity_rad_s": 0.00014311011287276263,
+      "normal": {
+        "mean_n": [
+          0.0,
+          0.0,
+          9.810000223271986
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 2.2327198578864227e-07,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "detailed_normal": {
+        "mean_n": [
+          0.0,
+          0.0,
+          5.505000885795145
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 4.304999114204856,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": false
+      },
+      "passed": false
+    },
+    {
+      "case": "pitch",
+      "contact_torque_nm": [
+        -0.4904999982784776,
+        0.1677897546221228,
+        -8.414983742501564e-10
+      ],
+      "expected_torque_nm": [
+        -0.0,
+        0.12,
+        -0.0
+      ],
+      "error_nm": 0.4928225937982443,
+      "limit_nm": 0.012,
+      "max_angular_velocity_rad_s": 0.00017805890697255273,
+      "normal": {
+        "mean_n": [
+          0.0,
+          0.0,
+          9.809999844607185
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 1.553928150599404e-07,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "detailed_normal": {
+        "mean_n": [
+          0.0,
+          0.0,
+          4.905001233605778
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 4.904998766394223,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": false
+      },
+      "passed": false
+    },
+    {
+      "case": "yaw",
+      "contact_torque_nm": [
+        -0.49050205069429736,
+        0.07120614972732522,
+        -0.07999962831244749
+      ],
+      "expected_torque_nm": [
+        -0.0,
+        -0.0,
+        -0.08
+      ],
+      "error_nm": 0.4956435992670938,
+      "limit_nm": 0.01,
+      "max_angular_velocity_rad_s": 0.00013340968371349204,
+      "normal": {
+        "mean_n": [
+          0.0,
+          0.0,
+          9.810037514742683
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 3.7514742682986935e-05,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "detailed_normal": {
+        "mean_n": [
+          0.0,
+          0.0,
+          4.905017789672403
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 4.9049822103275975,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": false
+      },
+      "passed": false
+    }
+  ],
+  "passed": false
+}

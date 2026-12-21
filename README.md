@@ -4,11 +4,11 @@ A research project on adapting OpenVLA-OFT to peg-in-hole insertion using simula
 
 [![CPU checks](https://github.com/Furkanahii/ur5-vla-insertion/actions/workflows/cpu-checks.yml/badge.svg)](https://github.com/Furkanahii/ur5-vla-insertion/actions/workflows/cpu-checks.yml)
 
-[Current status in Turkish](docs/STATUS_TR.md) · [Week 5 technical handoff](week4/HANDOFF_WEEK5.md) · [Week 4 pipeline](week4/README.md) · [Soft-contact feasibility](week4/SOFT_FEASIBILITY.md) · [HPC setup](HPC_SETUP.md) · [Episode schema](ur5-pilot/EPISODE_SCHEMA.md)
+[Week 5–6 current research](week5/README.md) · [Current status in Turkish](docs/STATUS_TR.md) · [Week 5 technical handoff](week4/HANDOFF_WEEK5.md) · [Week 4 pipeline](week4/README.md) · [Soft-contact feasibility](week4/SOFT_FEASIBILITY.md) · [HPC setup](HPC_SETUP.md) · [Episode schema](ur5-pilot/EPISODE_SCHEMA.md)
 
 ## Verified results
 
-Reviewed on 7 December 2026.
+The December 7 historical baseline below remains available. The [December 21 update](week5/README.md) includes the 323-episode V2 dataset, trained UR5 checkpoint, first learned closed-loop attempt, and 42-run force/pose/speed study.
 
 | Component | Evidence and result |
 | --- | --- |
@@ -20,7 +20,7 @@ Reviewed on 7 December 2026.
 | Larger-angle comparison | 32 tilted conditions and two upright references, prealignment versus held tilt with a force guard |
 | Rigid-soft feasibility | 16 factorial conditions and five follow-ups completed, deformation measured, contact and numerical limits documented |
 
-The UR5 demonstrations use a scripted controller with simulator ground truth. The pretrained VLA reference uses images and language to control Panda in LIBERO. UR5 model fine-tuning and learned closed-loop evaluation are assigned to weeks 5-6.
+The UR5 demonstrations use a scripted controller with simulator ground truth. The pretrained VLA reference uses images and language to control Panda in LIBERO. On 21 December the first UR5 fine-tuning and learned closed-loop attempt were completed; the initial policy did not insert successfully. Details and recordings are in the [week 5–6 update](week5/README.md).
 
 The soft-contact feasibility gate remains open. Some aggressive contact conditions invert finite elements, repeated trajectories differ, and geometric penetration exceeds the selected review tolerance. Gentler contact preserves positive sampled element volumes in the tested follow-ups, with about 0.219 mm penetration against a 0.200 mm review tolerance. Force readout and material calibration remain open. [Measured soft-contact results](week4/SOFT_FEASIBILITY.md)
 
@@ -46,7 +46,8 @@ Each larger-angle condition was attempted once. The comparison at +20 degrees ab
 
 | Directory | Purpose |
 | --- | --- |
-| `week4/` | Current rigid source, replay checks, data-adapter build entry and dated evidence |
+| `week5/` | V2 dataset, fine-tuning and learned rollout, haptic instrumentation and measured results |
+| `week4/` | December 7 rigid source, replay checks, adapter build entry and dated evidence |
 | `soft-contact-week4/` | Explicit tetrahedral soft block, factorial study, independent geometry analysis |
 | `soft-contact-refined/` | Explicit peg collider and gentler-contact follow-ups |
 | `angle-study/` | Larger-angle protocols, runners and measured results |

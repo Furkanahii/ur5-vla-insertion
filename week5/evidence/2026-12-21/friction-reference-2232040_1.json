@@ -1,0 +1,474 @@
+{
+  "hz": 240,
+  "mu_static": 0.5,
+  "mu_dynamic": 0.25,
+  "window_s": [
+    0.12,
+    0.4
+  ],
+  "results": [
+    {
+      "case": "no_contact",
+      "n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "error_n": 0.0,
+        "limit_n": 0.05,
+        "direction_error_deg": null,
+        "passed": true
+      },
+      "t": {
+        "mean_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_n": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "error_n": 0.0,
+        "limit_n": 0.05,
+        "direction_error_deg": null,
+        "passed": true
+      },
+      "detailed_n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "error_n": 0.0,
+        "limit_n": 0.05,
+        "direction_error_deg": null,
+        "passed": true
+      },
+      "net_n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "error_n": 0.0,
+        "limit_n": 0.05,
+        "direction_error_deg": null,
+        "passed": true
+      },
+      "motion_ok": true,
+      "contacts_ok": true,
+      "inertia": null,
+      "samples": 68,
+      "passed": true
+    },
+    {
+      "case": "rest",
+      "n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          9.809958205503577
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 4.179449642371935e-05,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "t": {
+        "mean_n": [
+          -7.155821795630105e-05,
+          -7.958213031730232e-05,
+          0.0
+        ],
+        "expected_n": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "error_n": 0.0001070228668225701,
+        "limit_n": 0.05,
+        "direction_error_deg": null,
+        "passed": true
+      },
+      "detailed_n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          4.904964825686286
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 4.905035174313714,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": false
+      },
+      "net_n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          9.809958205503577
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 4.179449642371935e-05,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "motion_ok": true,
+      "contacts_ok": true,
+      "inertia": null,
+      "samples": 68,
+      "passed": true
+    },
+    {
+      "case": "stick_x",
+      "n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          9.81000018119812
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 1.8119811961980758e-07,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "t": {
+        "mean_n": [
+          -2.0000007415519043,
+          -5.237319890190573e-07,
+          0.0
+        ],
+        "expected_n": [
+          -2.0,
+          -0.0,
+          -0.0
+        ],
+        "error_n": 9.078515424516741e-07,
+        "limit_n": 0.1,
+        "direction_error_deg": 1.4983666681503355e-05,
+        "passed": true
+      },
+      "detailed_n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          4.905000918051776
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 4.904999081948224,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": false
+      },
+      "net_n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          9.81000018119812
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 1.8119811961980758e-07,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "motion_ok": true,
+      "contacts_ok": true,
+      "inertia": null,
+      "samples": 68,
+      "passed": true
+    },
+    {
+      "case": "stick_neg_y",
+      "n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          4.905000111635993
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          4.905
+        ],
+        "error_n": 1.1163599289432113e-07,
+        "limit_n": 0.24525000000000002,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "t": {
+        "mean_n": [
+          -1.666266197229133e-06,
+          0.9999982285148957,
+          0.0
+        ],
+        "expected_n": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "error_n": 2.4319955827863863e-06,
+        "limit_n": 0.05,
+        "direction_error_deg": 9.547006706648956e-05,
+        "passed": true
+      },
+      "detailed_n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          2.577499943621018
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          4.905
+        ],
+        "error_n": 2.327500056378982,
+        "limit_n": 0.24525000000000002,
+        "direction_error_deg": 0.0,
+        "passed": false
+      },
+      "net_n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          4.905000111635993
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          4.905
+        ],
+        "error_n": 1.1163599289432113e-07,
+        "limit_n": 0.24525000000000002,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "motion_ok": true,
+      "contacts_ok": true,
+      "inertia": null,
+      "samples": 68,
+      "passed": true
+    },
+    {
+      "case": "slide_x",
+      "n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          9.810000321444344
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 3.214443431431846e-07,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "t": {
+        "mean_n": [
+          -2.4525000908795525,
+          1.2181013209342114e-05,
+          0.0
+        ],
+        "expected_n": [
+          -2.4525,
+          -0.0,
+          -0.0
+        ],
+        "error_n": 1.2181352219651085e-05,
+        "limit_n": 0.12262500000000001,
+        "direction_error_deg": 0.00028457570477357367,
+        "passed": true
+      },
+      "detailed_n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          4.905003673890057
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 4.904996326109943,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": false
+      },
+      "net_n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          9.810000321444344
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          9.81
+        ],
+        "error_n": 3.214443431431846e-07,
+        "limit_n": 0.49050000000000005,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "motion_ok": true,
+      "contacts_ok": true,
+      "inertia": {
+        "mean_n": [
+          -2.4525000908795525,
+          1.2181013209342114e-05,
+          0.0
+        ],
+        "expected_n": [
+          -2.452469726107014,
+          1.2164595752994447e-05,
+          0.0
+        ],
+        "error_n": 3.036477697684277e-05,
+        "limit_n": 0.12262348630685915,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "samples": 68,
+      "passed": true
+    },
+    {
+      "case": "slide_neg_y",
+      "n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          4.90500020980835
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          4.905
+        ],
+        "error_n": 2.0980834936068504e-07,
+        "limit_n": 0.24525000000000002,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "t": {
+        "mean_n": [
+          1.6767366112028814e-06,
+          1.226250055958243,
+          0.0
+        ],
+        "expected_n": [
+          -0.0,
+          1.22625,
+          -0.0
+        ],
+        "error_n": 1.6776701071127603e-06,
+        "limit_n": 0.061312500000000006,
+        "direction_error_deg": 7.834739820890094e-05,
+        "passed": true
+      },
+      "detailed_n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          2.605781705940471
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          4.905
+        ],
+        "error_n": 2.2992182940595294,
+        "limit_n": 0.24525000000000002,
+        "direction_error_deg": 0.0,
+        "passed": false
+      },
+      "net_n": {
+        "mean_n": [
+          0.0,
+          0.0,
+          4.90500020980835
+        ],
+        "expected_n": [
+          0.0,
+          0.0,
+          4.905
+        ],
+        "error_n": 2.0980834936068504e-07,
+        "limit_n": 0.24525000000000002,
+        "direction_error_deg": 0.0,
+        "passed": true
+      },
+      "motion_ok": true,
+      "contacts_ok": true,
+      "inertia": {
+        "mean_n": [
+          1.6767366112028814e-06,
+          1.226250055958243,
+          0.0
+        ],
+        "expected_n": [
+          1.6831839007158014e-06,
+          1.2262608044183076,
+          0.0
+        ],
+        "error_n": 1.0748461998308777e-05,
+        "limit_n": 0.06131304022097315,
+        "direction_error_deg": 8.537736462515939e-07,
+        "passed": true
+      },
+      "samples": 68,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,4 +1,8 @@
-# Proje durumu - 7 Aralık 2026
+# Proje durumu
+
+21 Aralık 2026 güncellemesi: [5–6. hafta teknik sonuçları](../week5/README.md). V2 veri seti (323 bölüm), ilk 200 adım eğitim checkpoint’i, 75 sorgulu ilk model denemesi ve 42 koşullu haptik karşılaştırma tamamlandı. İlk öğrenilmiş politika insertion başarı ölçütüne ulaşmadı. Dinamik moment referansı ve temas pilotları tamamlandı. Genişletilmiş eğitim ve moment matrisi işleri devam ediyor.
+
+## 7 Aralık 2026 tarihsel teslimi
 
 Rijit görev ve veri hattı teknik kontrolleri tamamlandı. 4. haftanın ayrı yumuşak delik yapılabilirlik çalışması ve raporu üretildi. Yumuşak temasın fiziksel kalite kapısı açık.
 

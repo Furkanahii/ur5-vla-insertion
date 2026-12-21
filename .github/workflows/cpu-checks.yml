@@ -31,3 +31,9 @@ jobs:
         run: python -m unittest discover -s week4/data-adapter -p 'test_*.py' -v
       - name: Explicit soft mesh and penetration geometry
         run: python -m unittest discover -s soft-contact-week4 -p 'test_*.py' -v
+      - name: V2 manifest and bounded policy commands
+        run: python -m unittest discover -s week5/rigid-insertion -p 'test_*.py' -v
+      - name: V2 training-only normalization
+        run: python -m unittest discover -s week5/data-adapter -p 'test_*.py' -v
+      - name: Haptic vector and dynamic wrench arithmetic
+        run: python -m unittest discover -s week5/haptic-study/tests -p 'test_*.py' -v

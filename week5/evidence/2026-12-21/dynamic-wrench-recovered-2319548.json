@@ -1,0 +1,91 @@
+{
+  "source_run": "2319548",
+  "source_samples": 2400,
+  "hz": 120,
+  "results": [
+    {
+      "phase": "gravity_only",
+      "force_rms_n": 3.099606837236433e-05,
+      "torque_rms_nm": 1.0118341735661411e-06,
+      "contact_peak_n": 0.0,
+      "samples": 204,
+      "passed": true
+    },
+    {
+      "phase": "force_x",
+      "force_rms_n": 3.380516452731516e-05,
+      "torque_rms_nm": 0.0002213404265479959,
+      "contact_peak_n": 0.0,
+      "samples": 204,
+      "passed": true
+    },
+    {
+      "phase": "force_y",
+      "force_rms_n": 2.9701158664402074e-05,
+      "torque_rms_nm": 0.00021075695630346167,
+      "contact_peak_n": 0.0,
+      "samples": 204,
+      "passed": true
+    },
+    {
+      "phase": "force_z",
+      "force_rms_n": 3.003885826074612e-05,
+      "torque_rms_nm": 0.00022402571943429232,
+      "contact_peak_n": 0.0,
+      "samples": 204,
+      "passed": true
+    },
+    {
+      "phase": "torque_x",
+      "force_rms_n": 3.246508424691649e-05,
+      "torque_rms_nm": 2.0824313739757456e-05,
+      "contact_peak_n": 0.0,
+      "samples": 204,
+      "passed": true
+    },
+    {
+      "phase": "torque_y",
+      "force_rms_n": 3.152088742736825e-05,
+      "torque_rms_nm": 2.034596924091598e-05,
+      "contact_peak_n": 0.0,
+      "samples": 204,
+      "passed": true
+    },
+    {
+      "phase": "torque_z",
+      "force_rms_n": 3.4384027020316595e-05,
+      "torque_rms_nm": 2.08878331535983e-05,
+      "contact_peak_n": 0.0,
+      "samples": 204,
+      "passed": true
+    },
+    {
+      "phase": "lever_y",
+      "force_rms_n": 2.974182661035154e-05,
+      "torque_rms_nm": 0.000208858005707739,
+      "contact_peak_n": 0.0,
+      "samples": 204,
+      "passed": true
+    },
+    {
+      "phase": "lever_z",
+      "force_rms_n": 3.0113924081722707e-05,
+      "torque_rms_nm": 0.0002277448020622437,
+      "contact_peak_n": 0.0,
+      "samples": 204,
+      "passed": true
+    },
+    {
+      "phase": "gravity_return",
+      "force_rms_n": 3.183988907392989e-05,
+      "torque_rms_nm": 9.941430557413704e-07,
+      "contact_peak_n": 0.0,
+      "samples": 204,
+      "passed": true
+    }
+  ],
+  "dynamic_known_load_passed": true,
+  "run_status": "raw completed; original result serialization failed",
+  "gravity_compensation_clipped_steps": null,
+  "external_contact_wrench_validated": false
+}

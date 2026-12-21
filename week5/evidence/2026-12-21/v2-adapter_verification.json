@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "manifest_sha256": "118049668b99c3240c74d4ac5b4bbce7eafb0d52e9f24382c4764918784bc619",
+  "split_episode_counts": {
+    "train": 200,
+    "validation": 25,
+    "test_seen": 50,
+    "test_unseen": 48
+  },
+  "tfds_observations_verified_pixel_for_pixel": 48773,
+  "native_actions_verified": 48450,
+  "chunks_verified_against_native_actions": {
+    "train": 28600,
+    "validation": 3575
+  },
+  "chunk_tail_policy": "Discard final 7 start indices; no chunk crosses an episode; terminal placeholder excluded.",
+  "upstream_training_batch_shapes": {
+    "pixel_values": [
+      2,
+      6,
+      224,
+      224
+    ],
+    "proprio": [
+      2,
+      8
+    ],
+    "input_ids": [
+      2,
+      80
+    ],
+    "attention_mask": [
+      2,
+      80
+    ],
+    "labels": [
+      2,
+      80
+    ],
+    "actions": [
+      2,
+      8,
+      7
+    ]
+  },
+  "supervised_action_tokens_per_example": [
+    56,
+    56
+  ],
+  "statistics_unchanged_after_validation": true,
+  "profile": {
+    "task": "ur5_rigid_peg_insertion_v2",
+    "action_dim": 7,
+    "proprio_dim": 8,
+    "action_chunk_length": 8,
+    "normalization": "bounds_q99",
+    "num_images_in_input": 1,
+    "use_proprio": true,
+    "action_convention": "base-frame translation and left-multiplied rotation vector deltas; fixed tool command zero"
+  },
+  "model_weights_loaded": false,
+  "training_started": false
+}

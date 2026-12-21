@@ -1,0 +1,422 @@
+[
+  {
+    "index": 0,
+    "name": "aligned_center",
+    "x": 0,
+    "y": 0,
+    "speed": 2,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 0
+  },
+  {
+    "index": 1,
+    "name": "aligned_center",
+    "x": 0,
+    "y": 0,
+    "speed": 2,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 1
+  },
+  {
+    "index": 2,
+    "name": "aligned_center",
+    "x": 0,
+    "y": 0,
+    "speed": 2,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 2
+  },
+  {
+    "index": 3,
+    "name": "aligned_center",
+    "x": 0,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 0
+  },
+  {
+    "index": 4,
+    "name": "aligned_center",
+    "x": 0,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 1
+  },
+  {
+    "index": 5,
+    "name": "aligned_center",
+    "x": 0,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 2
+  },
+  {
+    "index": 6,
+    "name": "aligned_center",
+    "x": 0,
+    "y": 0,
+    "speed": 10,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 0
+  },
+  {
+    "index": 7,
+    "name": "aligned_center",
+    "x": 0,
+    "y": 0,
+    "speed": 10,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 1
+  },
+  {
+    "index": 8,
+    "name": "aligned_center",
+    "x": 0,
+    "y": 0,
+    "speed": 10,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 2
+  },
+  {
+    "index": 9,
+    "name": "aligned_offset",
+    "x": 0,
+    "y": 0,
+    "speed": 2,
+    "offset": 1,
+    "turn": 0,
+    "repeat": 0
+  },
+  {
+    "index": 10,
+    "name": "aligned_offset",
+    "x": 0,
+    "y": 0,
+    "speed": 2,
+    "offset": 1,
+    "turn": 0,
+    "repeat": 1
+  },
+  {
+    "index": 11,
+    "name": "aligned_offset",
+    "x": 0,
+    "y": 0,
+    "speed": 2,
+    "offset": 1,
+    "turn": 0,
+    "repeat": 2
+  },
+  {
+    "index": 12,
+    "name": "aligned_offset",
+    "x": 0,
+    "y": 0,
+    "speed": 5,
+    "offset": 1,
+    "turn": 0,
+    "repeat": 0
+  },
+  {
+    "index": 13,
+    "name": "aligned_offset",
+    "x": 0,
+    "y": 0,
+    "speed": 5,
+    "offset": 1,
+    "turn": 0,
+    "repeat": 1
+  },
+  {
+    "index": 14,
+    "name": "aligned_offset",
+    "x": 0,
+    "y": 0,
+    "speed": 5,
+    "offset": 1,
+    "turn": 0,
+    "repeat": 2
+  },
+  {
+    "index": 15,
+    "name": "aligned_offset",
+    "x": 0,
+    "y": 0,
+    "speed": 10,
+    "offset": 1,
+    "turn": 0,
+    "repeat": 0
+  },
+  {
+    "index": 16,
+    "name": "aligned_offset",
+    "x": 0,
+    "y": 0,
+    "speed": 10,
+    "offset": 1,
+    "turn": 0,
+    "repeat": 1
+  },
+  {
+    "index": 17,
+    "name": "aligned_offset",
+    "x": 0,
+    "y": 0,
+    "speed": 10,
+    "offset": 1,
+    "turn": 0,
+    "repeat": 2
+  },
+  {
+    "index": 18,
+    "name": "tilt10_center",
+    "x": 10,
+    "y": 0,
+    "speed": 2,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 0
+  },
+  {
+    "index": 19,
+    "name": "tilt10_center",
+    "x": 10,
+    "y": 0,
+    "speed": 2,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 1
+  },
+  {
+    "index": 20,
+    "name": "tilt10_center",
+    "x": 10,
+    "y": 0,
+    "speed": 2,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 2
+  },
+  {
+    "index": 21,
+    "name": "tilt10_center",
+    "x": 10,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 0
+  },
+  {
+    "index": 22,
+    "name": "tilt10_center",
+    "x": 10,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 1
+  },
+  {
+    "index": 23,
+    "name": "tilt10_center",
+    "x": 10,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 2
+  },
+  {
+    "index": 24,
+    "name": "tilt10_center",
+    "x": 10,
+    "y": 0,
+    "speed": 10,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 0
+  },
+  {
+    "index": 25,
+    "name": "tilt10_center",
+    "x": 10,
+    "y": 0,
+    "speed": 10,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 1
+  },
+  {
+    "index": 26,
+    "name": "tilt10_center",
+    "x": 10,
+    "y": 0,
+    "speed": 10,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 2
+  },
+  {
+    "index": 27,
+    "name": "tilt20_center",
+    "x": 20,
+    "y": 0,
+    "speed": 2,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 0
+  },
+  {
+    "index": 28,
+    "name": "tilt20_center",
+    "x": 20,
+    "y": 0,
+    "speed": 2,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 1
+  },
+  {
+    "index": 29,
+    "name": "tilt20_center",
+    "x": 20,
+    "y": 0,
+    "speed": 2,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 2
+  },
+  {
+    "index": 30,
+    "name": "tilt20_center",
+    "x": 20,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 0
+  },
+  {
+    "index": 31,
+    "name": "tilt20_center",
+    "x": 20,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 1
+  },
+  {
+    "index": 32,
+    "name": "tilt20_center",
+    "x": 20,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 2
+  },
+  {
+    "index": 33,
+    "name": "tilt20_center",
+    "x": 20,
+    "y": 0,
+    "speed": 10,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 0
+  },
+  {
+    "index": 34,
+    "name": "tilt20_center",
+    "x": 20,
+    "y": 0,
+    "speed": 10,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 1
+  },
+  {
+    "index": 35,
+    "name": "tilt20_center",
+    "x": 20,
+    "y": 0,
+    "speed": 10,
+    "offset": 0,
+    "turn": 0,
+    "repeat": 2
+  },
+  {
+    "index": 36,
+    "name": "tilt10_contact_turn",
+    "x": 10,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": -2,
+    "repeat": 0
+  },
+  {
+    "index": 37,
+    "name": "tilt10_contact_turn",
+    "x": 10,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": -2,
+    "repeat": 1
+  },
+  {
+    "index": 38,
+    "name": "tilt10_contact_turn",
+    "x": 10,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": -2,
+    "repeat": 2
+  },
+  {
+    "index": 39,
+    "name": "tilt10_contact_turn",
+    "x": 10,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": 2,
+    "repeat": 0
+  },
+  {
+    "index": 40,
+    "name": "tilt10_contact_turn",
+    "x": 10,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": 2,
+    "repeat": 1
+  },
+  {
+    "index": 41,
+    "name": "tilt10_contact_turn",
+    "x": 10,
+    "y": 0,
+    "speed": 5,
+    "offset": 0,
+    "turn": 2,
+    "repeat": 2
+  }
+]

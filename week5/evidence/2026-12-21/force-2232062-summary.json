@@ -1,0 +1,9 @@
+{
+  "samples": 2520,
+  "normal_contact_steps": 618,
+  "friction_anchor_steps": 618,
+  "normal_peak_n": 6.262167767413507,
+  "tangential_peak_n": 6.192832278309751,
+  "guard_triggered": true,
+  "task_success": false
+}

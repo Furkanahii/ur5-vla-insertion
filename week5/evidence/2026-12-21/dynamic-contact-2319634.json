@@ -1,0 +1,15 @@
+{
+  "samples": 2520,
+  "normal_contact_steps": 618,
+  "friction_anchor_steps": 618,
+  "normal_peak_n": 6.262167767413507,
+  "tangential_peak_n": 6.192832278309751,
+  "guard_triggered": true,
+  "task_success": false,
+  "external_force_resultant_rms_n": 2.87069401823811e-06,
+  "external_force_resultant_max_residual_n": 6.933030349523552e-05,
+  "contact_external_force_rms_residual_n": 5.7726664915673625e-06,
+  "peak_reconstructed_tip_torque_nm": 0.08892981502293179,
+  "reconstruction_calibrated_on_known_load": true,
+  "independent_contact_torque_ground_truth": false
+}

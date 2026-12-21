@@ -1,0 +1,1413 @@
+[
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 0,
+    "VLA Train/Loss": 0.2734375,
+    "VLA Train/Curr Action L1 Loss": 0.271484375,
+    "VLA Train/Next Actions L1 Loss": 0.2734375
+  },
+  {
+    "_step": 1,
+    "VLA Train/Loss": 4.84375,
+    "VLA Train/Curr Action L1 Loss": 4.84375,
+    "VLA Train/Next Actions L1 Loss": 4.84375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 2,
+    "VLA Train/Loss": 2.84375,
+    "VLA Train/Curr Action L1 Loss": 2.859375,
+    "VLA Train/Next Actions L1 Loss": 2.828125
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 1.2109375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 3,
+    "VLA Train/Loss": 1.2109375,
+    "VLA Train/Curr Action L1 Loss": 1.2109375
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 4,
+    "VLA Train/Loss": 0.51171875,
+    "VLA Train/Curr Action L1 Loss": 0.51171875,
+    "VLA Train/Next Actions L1 Loss": 0.5078125
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 5,
+    "VLA Train/Loss": 0.78125,
+    "VLA Train/Curr Action L1 Loss": 0.78125,
+    "VLA Train/Next Actions L1 Loss": 0.77734375
+  },
+  {
+    "_step": 6,
+    "VLA Train/Loss": 1.15625,
+    "VLA Train/Curr Action L1 Loss": 1.15625,
+    "VLA Train/Next Actions L1 Loss": 1.15625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 7,
+    "VLA Train/Loss": 1.0546875,
+    "VLA Train/Curr Action L1 Loss": 1.0390625,
+    "VLA Train/Next Actions L1 Loss": 1.0546875
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 8,
+    "VLA Train/Loss": 0.94921875,
+    "VLA Train/Curr Action L1 Loss": 0.953125,
+    "VLA Train/Next Actions L1 Loss": 0.94921875
+  },
+  {
+    "VLA Train/Loss": 0.79296875,
+    "VLA Train/Curr Action L1 Loss": 0.79296875,
+    "VLA Train/Next Actions L1 Loss": 0.79296875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 9
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 10,
+    "VLA Train/Loss": 0.54296875,
+    "VLA Train/Curr Action L1 Loss": 0.54296875,
+    "VLA Train/Next Actions L1 Loss": 0.54296875
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 11,
+    "VLA Train/Loss": 0.392578125,
+    "VLA Train/Curr Action L1 Loss": 0.390625,
+    "VLA Train/Next Actions L1 Loss": 0.392578125
+  },
+  {
+    "VLA Train/Loss": 0.212890625,
+    "VLA Train/Curr Action L1 Loss": 0.2119140625,
+    "VLA Train/Next Actions L1 Loss": 0.212890625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 12
+  },
+  {
+    "VLA Train/Loss": 0.341796875,
+    "VLA Train/Curr Action L1 Loss": 0.33984375,
+    "VLA Train/Next Actions L1 Loss": 0.341796875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 13
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.4765625,
+    "VLA Train/Next Actions L1 Loss": 0.60546875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 14,
+    "VLA Train/Loss": 0.58984375
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.5,
+    "VLA Train/Next Actions L1 Loss": 0.50390625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 15,
+    "VLA Train/Loss": 0.50390625
+  },
+  {
+    "VLA Train/Loss": 0.79296875,
+    "VLA Train/Curr Action L1 Loss": 0.85546875,
+    "VLA Train/Next Actions L1 Loss": 0.78515625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 16
+  },
+  {
+    "_step": 17,
+    "VLA Train/Loss": 0.498046875,
+    "VLA Train/Curr Action L1 Loss": 0.498046875,
+    "VLA Train/Next Actions L1 Loss": 0.498046875,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.4140625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 18,
+    "VLA Train/Loss": 0.4140625,
+    "VLA Train/Curr Action L1 Loss": 0.4140625
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.66796875,
+    "VLA Train/Next Actions L1 Loss": 0.66796875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 19,
+    "VLA Train/Loss": 0.66796875
+  },
+  {
+    "VLA Train/Loss": 0.21484375,
+    "VLA Train/Curr Action L1 Loss": 0.2138671875,
+    "VLA Train/Next Actions L1 Loss": 0.21484375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 20
+  },
+  {
+    "_step": 21,
+    "VLA Train/Loss": 0.2041015625,
+    "VLA Train/Curr Action L1 Loss": 0.2041015625,
+    "VLA Train/Next Actions L1 Loss": 0.2041015625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 22,
+    "VLA Train/Loss": 0.265625,
+    "VLA Train/Curr Action L1 Loss": 0.265625,
+    "VLA Train/Next Actions L1 Loss": 0.265625
+  },
+  {
+    "_step": 23,
+    "VLA Train/Loss": 0.24609375,
+    "VLA Train/Curr Action L1 Loss": 0.2451171875,
+    "VLA Train/Next Actions L1 Loss": 0.24609375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 24,
+    "VLA Train/Loss": 0.21875,
+    "VLA Train/Curr Action L1 Loss": 0.21875,
+    "VLA Train/Next Actions L1 Loss": 0.21875
+  },
+  {
+    "VLA Train/Loss": 0.57421875,
+    "VLA Train/Curr Action L1 Loss": 0.57421875,
+    "VLA Train/Next Actions L1 Loss": 0.57421875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 25
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.546875,
+    "VLA Train/Next Actions L1 Loss": 0.54296875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 26,
+    "VLA Train/Loss": 0.54296875
+  },
+  {
+    "_step": 27,
+    "VLA Train/Loss": 0.185546875,
+    "VLA Train/Curr Action L1 Loss": 0.185546875,
+    "VLA Train/Next Actions L1 Loss": 0.185546875,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 28,
+    "VLA Train/Loss": 0.27734375,
+    "VLA Train/Curr Action L1 Loss": 0.27734375,
+    "VLA Train/Next Actions L1 Loss": 0.27734375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.423828125,
+    "VLA Train/Next Actions L1 Loss": 0.423828125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 29,
+    "VLA Train/Loss": 0.423828125
+  },
+  {
+    "VLA Train/Loss": 0.294921875,
+    "VLA Train/Curr Action L1 Loss": 0.294921875,
+    "VLA Train/Next Actions L1 Loss": 0.294921875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 30
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 31,
+    "VLA Train/Loss": 0.30078125,
+    "VLA Train/Curr Action L1 Loss": 0.30078125,
+    "VLA Train/Next Actions L1 Loss": 0.30078125
+  },
+  {
+    "VLA Train/Loss": 0.38671875,
+    "VLA Train/Curr Action L1 Loss": 0.384765625,
+    "VLA Train/Next Actions L1 Loss": 0.38671875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 32
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.380859375,
+    "VLA Train/Next Actions L1 Loss": 0.380859375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 33,
+    "VLA Train/Loss": 0.380859375
+  },
+  {
+    "VLA Train/Loss": 0.37109375,
+    "VLA Train/Curr Action L1 Loss": 0.37109375,
+    "VLA Train/Next Actions L1 Loss": 0.37109375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 34
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 35,
+    "VLA Train/Loss": 0.265625,
+    "VLA Train/Curr Action L1 Loss": 0.265625,
+    "VLA Train/Next Actions L1 Loss": 0.265625
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 36,
+    "VLA Train/Loss": 0.333984375,
+    "VLA Train/Curr Action L1 Loss": 0.33203125,
+    "VLA Train/Next Actions L1 Loss": 0.333984375
+  },
+  {
+    "_step": 37,
+    "VLA Train/Loss": 0.490234375,
+    "VLA Train/Curr Action L1 Loss": 0.458984375,
+    "VLA Train/Next Actions L1 Loss": 0.49609375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 38,
+    "VLA Train/Loss": 0.3359375,
+    "VLA Train/Curr Action L1 Loss": 0.3359375,
+    "VLA Train/Next Actions L1 Loss": 0.3359375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 39,
+    "VLA Train/Loss": 0.28515625,
+    "VLA Train/Curr Action L1 Loss": 0.23828125,
+    "VLA Train/Next Actions L1 Loss": 0.291015625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 40,
+    "VLA Train/Loss": 0.2333984375,
+    "VLA Train/Curr Action L1 Loss": 0.2294921875,
+    "VLA Train/Next Actions L1 Loss": 0.234375
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 41,
+    "VLA Train/Loss": 0.5078125,
+    "VLA Train/Curr Action L1 Loss": 0.5078125,
+    "VLA Train/Next Actions L1 Loss": 0.5078125
+  },
+  {
+    "_step": 42,
+    "VLA Train/Loss": 0.46875,
+    "VLA Train/Curr Action L1 Loss": 0.46875,
+    "VLA Train/Next Actions L1 Loss": 0.46875,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Loss": 0.453125,
+    "VLA Train/Curr Action L1 Loss": 0.453125,
+    "VLA Train/Next Actions L1 Loss": 0.453125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 43
+  },
+  {
+    "VLA Train/Loss": 0.400390625,
+    "VLA Train/Curr Action L1 Loss": 0.400390625,
+    "VLA Train/Next Actions L1 Loss": 0.400390625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 44
+  },
+  {
+    "VLA Train/Loss": 0.28125,
+    "VLA Train/Curr Action L1 Loss": 0.27734375,
+    "VLA Train/Next Actions L1 Loss": 0.28125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 45
+  },
+  {
+    "VLA Train/Loss": 0.40234375,
+    "VLA Train/Curr Action L1 Loss": 0.326171875,
+    "VLA Train/Next Actions L1 Loss": 0.412109375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 46
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.16015625,
+    "VLA Train/Next Actions L1 Loss": 0.1591796875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 47,
+    "VLA Train/Loss": 0.1591796875
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.34765625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 48,
+    "VLA Train/Loss": 0.34765625,
+    "VLA Train/Curr Action L1 Loss": 0.34765625
+  },
+  {
+    "_step": 49,
+    "VLA Train/Loss": 0.51953125,
+    "VLA Train/Curr Action L1 Loss": 0.51953125,
+    "VLA Train/Next Actions L1 Loss": 0.51953125,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Loss": 0.484375,
+    "VLA Train/Curr Action L1 Loss": 0.484375,
+    "VLA Train/Next Actions L1 Loss": 0.484375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 50
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.39453125,
+    "VLA Train/Next Actions L1 Loss": 0.39453125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 51,
+    "VLA Train/Loss": 0.39453125
+  },
+  {
+    "_step": 52,
+    "VLA Train/Loss": 0.369140625,
+    "VLA Train/Curr Action L1 Loss": 0.369140625,
+    "VLA Train/Next Actions L1 Loss": 0.369140625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 53,
+    "VLA Train/Loss": 0.400390625,
+    "VLA Train/Curr Action L1 Loss": 0.400390625,
+    "VLA Train/Next Actions L1 Loss": 0.400390625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 54,
+    "VLA Train/Loss": 0.333984375,
+    "VLA Train/Curr Action L1 Loss": 0.294921875,
+    "VLA Train/Next Actions L1 Loss": 0.33984375
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.283203125,
+    "VLA Train/Next Actions L1 Loss": 0.345703125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 55,
+    "VLA Train/Loss": 0.337890625
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 56,
+    "VLA Train/Loss": 0.328125,
+    "VLA Train/Curr Action L1 Loss": 0.396484375,
+    "VLA Train/Next Actions L1 Loss": 0.318359375
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.259765625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 57,
+    "VLA Train/Loss": 0.263671875,
+    "VLA Train/Curr Action L1 Loss": 0.28125
+  },
+  {
+    "VLA Train/Loss": 0.29296875,
+    "VLA Train/Curr Action L1 Loss": 0.291015625,
+    "VLA Train/Next Actions L1 Loss": 0.29296875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 58
+  },
+  {
+    "_step": 59,
+    "VLA Train/Loss": 0.23046875,
+    "VLA Train/Curr Action L1 Loss": 0.23046875,
+    "VLA Train/Next Actions L1 Loss": 0.23046875,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 60,
+    "VLA Train/Loss": 0.2021484375,
+    "VLA Train/Curr Action L1 Loss": 0.2021484375,
+    "VLA Train/Next Actions L1 Loss": 0.2021484375
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 61,
+    "VLA Train/Loss": 0.474609375,
+    "VLA Train/Curr Action L1 Loss": 0.66015625,
+    "VLA Train/Next Actions L1 Loss": 0.447265625
+  },
+  {
+    "_step": 62,
+    "VLA Train/Loss": 0.2392578125,
+    "VLA Train/Curr Action L1 Loss": 0.25,
+    "VLA Train/Next Actions L1 Loss": 0.23828125,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 63,
+    "VLA Train/Loss": 0.7109375,
+    "VLA Train/Curr Action L1 Loss": 0.7109375,
+    "VLA Train/Next Actions L1 Loss": 0.7109375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.2353515625,
+    "VLA Train/Next Actions L1 Loss": 0.2353515625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 64,
+    "VLA Train/Loss": 0.2353515625
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.330078125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 65,
+    "VLA Train/Loss": 0.318359375,
+    "VLA Train/Curr Action L1 Loss": 0.2373046875
+  },
+  {
+    "_step": 66,
+    "VLA Train/Loss": 0.43359375,
+    "VLA Train/Curr Action L1 Loss": 0.6875,
+    "VLA Train/Next Actions L1 Loss": 0.396484375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 67,
+    "VLA Train/Loss": 0.5078125,
+    "VLA Train/Curr Action L1 Loss": 0.5078125,
+    "VLA Train/Next Actions L1 Loss": 0.5078125
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 68,
+    "VLA Train/Loss": 0.2734375,
+    "VLA Train/Curr Action L1 Loss": 0.2734375,
+    "VLA Train/Next Actions L1 Loss": 0.2734375
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 69,
+    "VLA Train/Loss": 0.2373046875,
+    "VLA Train/Curr Action L1 Loss": 0.2373046875,
+    "VLA Train/Next Actions L1 Loss": 0.2373046875
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.205078125,
+    "VLA Train/Next Actions L1 Loss": 0.205078125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 70,
+    "VLA Train/Loss": 0.205078125
+  },
+  {
+    "_step": 71,
+    "VLA Train/Loss": 0.2138671875,
+    "VLA Train/Curr Action L1 Loss": 0.2158203125,
+    "VLA Train/Next Actions L1 Loss": 0.2138671875,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Loss": 0.1572265625,
+    "VLA Train/Curr Action L1 Loss": 0.15625,
+    "VLA Train/Next Actions L1 Loss": 0.1572265625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 72
+  },
+  {
+    "_step": 73,
+    "VLA Train/Loss": 0.341796875,
+    "VLA Train/Curr Action L1 Loss": 0.345703125,
+    "VLA Train/Next Actions L1 Loss": 0.341796875,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 74,
+    "VLA Train/Loss": 0.392578125,
+    "VLA Train/Curr Action L1 Loss": 0.392578125,
+    "VLA Train/Next Actions L1 Loss": 0.392578125
+  },
+  {
+    "_step": 75,
+    "VLA Train/Loss": 0.6484375,
+    "VLA Train/Curr Action L1 Loss": 0.6484375,
+    "VLA Train/Next Actions L1 Loss": 0.6484375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 76,
+    "VLA Train/Loss": 0.6171875,
+    "VLA Train/Curr Action L1 Loss": 0.6171875,
+    "VLA Train/Next Actions L1 Loss": 0.6171875
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 77,
+    "VLA Train/Loss": 0.240234375,
+    "VLA Train/Curr Action L1 Loss": 0.240234375,
+    "VLA Train/Next Actions L1 Loss": 0.240234375
+  },
+  {
+    "VLA Train/Loss": 0.251953125,
+    "VLA Train/Curr Action L1 Loss": 0.248046875,
+    "VLA Train/Next Actions L1 Loss": 0.251953125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 78
+  },
+  {
+    "_step": 79,
+    "VLA Train/Loss": 0.2041015625,
+    "VLA Train/Curr Action L1 Loss": 0.2041015625,
+    "VLA Train/Next Actions L1 Loss": 0.2041015625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.33984375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 80,
+    "VLA Train/Loss": 0.322265625,
+    "VLA Train/Curr Action L1 Loss": 0.2041015625
+  },
+  {
+    "_step": 81,
+    "VLA Train/Loss": 0.11572265625,
+    "VLA Train/Curr Action L1 Loss": 0.115234375,
+    "VLA Train/Next Actions L1 Loss": 0.11572265625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 82,
+    "VLA Train/Loss": 0.57421875,
+    "VLA Train/Curr Action L1 Loss": 0.734375,
+    "VLA Train/Next Actions L1 Loss": 0.55078125,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.251953125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 83,
+    "VLA Train/Loss": 0.251953125,
+    "VLA Train/Curr Action L1 Loss": 0.251953125
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.2421875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 84,
+    "VLA Train/Loss": 0.2421875,
+    "VLA Train/Curr Action L1 Loss": 0.2421875
+  },
+  {
+    "VLA Train/Loss": 0.1962890625,
+    "VLA Train/Curr Action L1 Loss": 0.1962890625,
+    "VLA Train/Next Actions L1 Loss": 0.1962890625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 85
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.1279296875,
+    "VLA Train/Next Actions L1 Loss": 0.1279296875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 86,
+    "VLA Train/Loss": 0.1279296875
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 87,
+    "VLA Train/Loss": 0.138671875,
+    "VLA Train/Curr Action L1 Loss": 0.138671875,
+    "VLA Train/Next Actions L1 Loss": 0.138671875
+  },
+  {
+    "VLA Train/Loss": 0.59375,
+    "VLA Train/Curr Action L1 Loss": 0.59375,
+    "VLA Train/Next Actions L1 Loss": 0.59375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 88
+  },
+  {
+    "_step": 89,
+    "VLA Train/Loss": 0.212890625,
+    "VLA Train/Curr Action L1 Loss": 0.212890625,
+    "VLA Train/Next Actions L1 Loss": 0.212890625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 90,
+    "VLA Train/Loss": 0.58203125,
+    "VLA Train/Curr Action L1 Loss": 0.58203125,
+    "VLA Train/Next Actions L1 Loss": 0.58203125,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Loss": 0.171875,
+    "VLA Train/Curr Action L1 Loss": 0.1728515625,
+    "VLA Train/Next Actions L1 Loss": 0.171875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 91
+  },
+  {
+    "_step": 92,
+    "VLA Train/Loss": 0.609375,
+    "VLA Train/Curr Action L1 Loss": 0.609375,
+    "VLA Train/Next Actions L1 Loss": 0.609375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 93,
+    "VLA Train/Loss": 0.2080078125,
+    "VLA Train/Curr Action L1 Loss": 0.20703125,
+    "VLA Train/Next Actions L1 Loss": 0.2080078125
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 94,
+    "VLA Train/Loss": 0.486328125,
+    "VLA Train/Curr Action L1 Loss": 0.48828125,
+    "VLA Train/Next Actions L1 Loss": 0.486328125
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 95,
+    "VLA Train/Loss": 0.2236328125,
+    "VLA Train/Curr Action L1 Loss": 0.22265625,
+    "VLA Train/Next Actions L1 Loss": 0.2236328125
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 96,
+    "VLA Train/Loss": 0.46484375,
+    "VLA Train/Curr Action L1 Loss": 0.46484375,
+    "VLA Train/Next Actions L1 Loss": 0.46484375
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.2890625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 97,
+    "VLA Train/Loss": 0.2890625,
+    "VLA Train/Curr Action L1 Loss": 0.2890625
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 98,
+    "VLA Train/Loss": 0.26953125,
+    "VLA Train/Curr Action L1 Loss": 0.26953125,
+    "VLA Train/Next Actions L1 Loss": 0.26953125
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.2373046875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 99,
+    "VLA Train/Loss": 0.2373046875,
+    "VLA Train/Curr Action L1 Loss": 0.236328125
+  },
+  {
+    "_step": 100,
+    "VLA Train/Loss": 0.25390625,
+    "VLA Train/Curr Action L1 Loss": 0.25390625,
+    "VLA Train/Next Actions L1 Loss": 0.25390625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Loss": 0.234375,
+    "VLA Train/Curr Action L1 Loss": 0.234375,
+    "VLA Train/Next Actions L1 Loss": 0.234375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 101
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 102,
+    "VLA Train/Loss": 0.2177734375,
+    "VLA Train/Curr Action L1 Loss": 0.2177734375,
+    "VLA Train/Next Actions L1 Loss": 0.2177734375
+  },
+  {
+    "VLA Train/Loss": 0.1572265625,
+    "VLA Train/Curr Action L1 Loss": 0.1865234375,
+    "VLA Train/Next Actions L1 Loss": 0.1533203125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 103
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.2138671875,
+    "VLA Train/Next Actions L1 Loss": 0.1728515625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 104,
+    "VLA Train/Loss": 0.177734375
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 105,
+    "VLA Train/Loss": 0.2109375,
+    "VLA Train/Curr Action L1 Loss": 0.2099609375,
+    "VLA Train/Next Actions L1 Loss": 0.2109375
+  },
+  {
+    "VLA Train/Loss": 0.2099609375,
+    "VLA Train/Curr Action L1 Loss": 0.2099609375,
+    "VLA Train/Next Actions L1 Loss": 0.2099609375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 106
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 107,
+    "VLA Train/Loss": 0.15625,
+    "VLA Train/Curr Action L1 Loss": 0.1552734375,
+    "VLA Train/Next Actions L1 Loss": 0.15625
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 108,
+    "VLA Train/Loss": 0.5859375,
+    "VLA Train/Curr Action L1 Loss": 0.578125,
+    "VLA Train/Next Actions L1 Loss": 0.5859375
+  },
+  {
+    "VLA Train/Loss": 0.25,
+    "VLA Train/Curr Action L1 Loss": 0.25,
+    "VLA Train/Next Actions L1 Loss": 0.25,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 109
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.2373046875,
+    "VLA Train/Next Actions L1 Loss": 0.236328125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 110,
+    "VLA Train/Loss": 0.236328125
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 111,
+    "VLA Train/Loss": 0.1884765625,
+    "VLA Train/Curr Action L1 Loss": 0.189453125,
+    "VLA Train/Next Actions L1 Loss": 0.1884765625
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 112,
+    "VLA Train/Loss": 0.18359375,
+    "VLA Train/Curr Action L1 Loss": 0.18359375,
+    "VLA Train/Next Actions L1 Loss": 0.18359375
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.34375,
+    "VLA Train/Next Actions L1 Loss": 0.44140625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 113,
+    "VLA Train/Loss": 0.4296875
+  },
+  {
+    "_step": 114,
+    "VLA Train/Loss": 0.2490234375,
+    "VLA Train/Curr Action L1 Loss": 0.2490234375,
+    "VLA Train/Next Actions L1 Loss": 0.2490234375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.2421875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 115,
+    "VLA Train/Loss": 0.2421875,
+    "VLA Train/Curr Action L1 Loss": 0.2421875
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.2080078125,
+    "VLA Train/Next Actions L1 Loss": 0.212890625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 116,
+    "VLA Train/Loss": 0.2119140625
+  },
+  {
+    "VLA Train/Loss": 0.1572265625,
+    "VLA Train/Curr Action L1 Loss": 0.1572265625,
+    "VLA Train/Next Actions L1 Loss": 0.1572265625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 117
+  },
+  {
+    "_step": 118,
+    "VLA Train/Loss": 0.0986328125,
+    "VLA Train/Curr Action L1 Loss": 0.09814453125,
+    "VLA Train/Next Actions L1 Loss": 0.0986328125,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 119,
+    "VLA Train/Loss": 0.162109375,
+    "VLA Train/Curr Action L1 Loss": 0.162109375,
+    "VLA Train/Next Actions L1 Loss": 0.162109375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 120,
+    "VLA Train/Loss": 0.78515625,
+    "VLA Train/Curr Action L1 Loss": 0.78515625,
+    "VLA Train/Next Actions L1 Loss": 0.78515625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 121,
+    "VLA Train/Loss": 0.228515625,
+    "VLA Train/Curr Action L1 Loss": 0.228515625,
+    "VLA Train/Next Actions L1 Loss": 0.228515625
+  },
+  {
+    "VLA Train/Loss": 0.73046875,
+    "VLA Train/Curr Action L1 Loss": 0.73046875,
+    "VLA Train/Next Actions L1 Loss": 0.73046875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 122
+  },
+  {
+    "VLA Train/Loss": 0.68359375,
+    "VLA Train/Curr Action L1 Loss": 0.6796875,
+    "VLA Train/Next Actions L1 Loss": 0.68359375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 123
+  },
+  {
+    "VLA Train/Loss": 0.2431640625,
+    "VLA Train/Curr Action L1 Loss": 0.2421875,
+    "VLA Train/Next Actions L1 Loss": 0.2431640625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 124
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 125,
+    "VLA Train/Loss": 0.423828125,
+    "VLA Train/Curr Action L1 Loss": 0.423828125,
+    "VLA Train/Next Actions L1 Loss": 0.423828125
+  },
+  {
+    "VLA Train/Loss": 0.29296875,
+    "VLA Train/Curr Action L1 Loss": 0.29296875,
+    "VLA Train/Next Actions L1 Loss": 0.29296875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 126
+  },
+  {
+    "_step": 127,
+    "VLA Train/Loss": 0.30859375,
+    "VLA Train/Curr Action L1 Loss": 0.306640625,
+    "VLA Train/Next Actions L1 Loss": 0.30859375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 128,
+    "VLA Train/Loss": 0.3828125,
+    "VLA Train/Curr Action L1 Loss": 0.3828125,
+    "VLA Train/Next Actions L1 Loss": 0.3828125,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Loss": 0.298828125,
+    "VLA Train/Curr Action L1 Loss": 0.298828125,
+    "VLA Train/Next Actions L1 Loss": 0.298828125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 129
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.306640625,
+    "VLA Train/Next Actions L1 Loss": 0.365234375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 130,
+    "VLA Train/Loss": 0.357421875
+  },
+  {
+    "VLA Train/Loss": 0.306640625,
+    "VLA Train/Curr Action L1 Loss": 0.306640625,
+    "VLA Train/Next Actions L1 Loss": 0.306640625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 131
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.384765625,
+    "VLA Train/Next Actions L1 Loss": 0.39453125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 132,
+    "VLA Train/Loss": 0.39453125
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 133,
+    "VLA Train/Loss": 0.287109375,
+    "VLA Train/Curr Action L1 Loss": 0.287109375,
+    "VLA Train/Next Actions L1 Loss": 0.287109375
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 134,
+    "VLA Train/Loss": 0.2451171875,
+    "VLA Train/Curr Action L1 Loss": 0.2451171875,
+    "VLA Train/Next Actions L1 Loss": 0.2451171875
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 135,
+    "VLA Train/Loss": 0.416015625,
+    "VLA Train/Curr Action L1 Loss": 0.4140625,
+    "VLA Train/Next Actions L1 Loss": 0.416015625
+  },
+  {
+    "_step": 136,
+    "VLA Train/Loss": 0.251953125,
+    "VLA Train/Curr Action L1 Loss": 0.251953125,
+    "VLA Train/Next Actions L1 Loss": 0.251953125,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 137,
+    "VLA Train/Loss": 0.2490234375,
+    "VLA Train/Curr Action L1 Loss": 0.2490234375,
+    "VLA Train/Next Actions L1 Loss": 0.2490234375
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.1865234375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 138,
+    "VLA Train/Loss": 0.1865234375,
+    "VLA Train/Curr Action L1 Loss": 0.1875
+  },
+  {
+    "VLA Train/Loss": 0.1748046875,
+    "VLA Train/Curr Action L1 Loss": 0.173828125,
+    "VLA Train/Next Actions L1 Loss": 0.1748046875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 139
+  },
+  {
+    "VLA Train/Loss": 0.1484375,
+    "VLA Train/Curr Action L1 Loss": 0.1484375,
+    "VLA Train/Next Actions L1 Loss": 0.1484375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 140
+  },
+  {
+    "_step": 141,
+    "VLA Train/Loss": 0.15234375,
+    "VLA Train/Curr Action L1 Loss": 0.15234375,
+    "VLA Train/Next Actions L1 Loss": 0.15234375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 142,
+    "VLA Train/Loss": 0.1826171875,
+    "VLA Train/Curr Action L1 Loss": 0.181640625,
+    "VLA Train/Next Actions L1 Loss": 0.1826171875,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 143,
+    "VLA Train/Loss": 0.671875,
+    "VLA Train/Curr Action L1 Loss": 0.66796875,
+    "VLA Train/Next Actions L1 Loss": 0.671875
+  },
+  {
+    "_step": 144,
+    "VLA Train/Loss": 0.5390625,
+    "VLA Train/Curr Action L1 Loss": 0.53515625,
+    "VLA Train/Next Actions L1 Loss": 0.5390625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 145,
+    "VLA Train/Loss": 0.2138671875,
+    "VLA Train/Curr Action L1 Loss": 0.21484375,
+    "VLA Train/Next Actions L1 Loss": 0.2138671875,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Loss": 0.251953125,
+    "VLA Train/Curr Action L1 Loss": 0.25,
+    "VLA Train/Next Actions L1 Loss": 0.251953125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 146
+  },
+  {
+    "VLA Train/Loss": 0.298828125,
+    "VLA Train/Curr Action L1 Loss": 0.255859375,
+    "VLA Train/Next Actions L1 Loss": 0.3046875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 147
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.2265625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 148,
+    "VLA Train/Loss": 0.2265625,
+    "VLA Train/Curr Action L1 Loss": 0.2275390625
+  },
+  {
+    "VLA Train/Loss": 0.1767578125,
+    "VLA Train/Curr Action L1 Loss": 0.177734375,
+    "VLA Train/Next Actions L1 Loss": 0.1767578125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 149
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 150,
+    "VLA Train/Loss": 0.375,
+    "VLA Train/Curr Action L1 Loss": 0.373046875
+  },
+  {
+    "_step": 151,
+    "VLA Train/Loss": 0.11474609375,
+    "VLA Train/Curr Action L1 Loss": 0.11474609375,
+    "VLA Train/Next Actions L1 Loss": 0.11474609375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.76171875,
+    "VLA Train/Next Actions L1 Loss": 0.765625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 152,
+    "VLA Train/Loss": 0.765625
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 153,
+    "VLA Train/Loss": 0.177734375,
+    "VLA Train/Curr Action L1 Loss": 0.177734375,
+    "VLA Train/Next Actions L1 Loss": 0.177734375
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.14453125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 154,
+    "VLA Train/Loss": 0.1435546875,
+    "VLA Train/Curr Action L1 Loss": 0.1435546875
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 155,
+    "VLA Train/Loss": 0.1337890625,
+    "VLA Train/Curr Action L1 Loss": 0.1337890625,
+    "VLA Train/Next Actions L1 Loss": 0.1337890625
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 156,
+    "VLA Train/Loss": 0.11474609375,
+    "VLA Train/Curr Action L1 Loss": 0.11572265625,
+    "VLA Train/Next Actions L1 Loss": 0.11474609375
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 157,
+    "VLA Train/Loss": 0.1455078125,
+    "VLA Train/Curr Action L1 Loss": 0.1455078125,
+    "VLA Train/Next Actions L1 Loss": 0.1455078125
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 158,
+    "VLA Train/Loss": 0.154296875,
+    "VLA Train/Curr Action L1 Loss": 0.1533203125,
+    "VLA Train/Next Actions L1 Loss": 0.154296875
+  },
+  {
+    "_step": 159,
+    "VLA Train/Loss": 0.138671875,
+    "VLA Train/Curr Action L1 Loss": 0.138671875,
+    "VLA Train/Next Actions L1 Loss": 0.138671875,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 160,
+    "VLA Train/Loss": 0.109375,
+    "VLA Train/Curr Action L1 Loss": 0.10986328125,
+    "VLA Train/Next Actions L1 Loss": 0.109375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 161,
+    "VLA Train/Loss": 0.123046875,
+    "VLA Train/Curr Action L1 Loss": 0.123046875,
+    "VLA Train/Next Actions L1 Loss": 0.123046875,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 162,
+    "VLA Train/Loss": 0.1123046875,
+    "VLA Train/Curr Action L1 Loss": 0.11181640625,
+    "VLA Train/Next Actions L1 Loss": 0.1123046875
+  },
+  {
+    "VLA Train/Loss": 0.10302734375,
+    "VLA Train/Curr Action L1 Loss": 0.10400390625,
+    "VLA Train/Next Actions L1 Loss": 0.10302734375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 163
+  },
+  {
+    "_step": 164,
+    "VLA Train/Loss": 0.41015625,
+    "VLA Train/Curr Action L1 Loss": 0.40234375,
+    "VLA Train/Next Actions L1 Loss": 0.412109375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 165,
+    "VLA Train/Loss": 0.1337890625,
+    "VLA Train/Curr Action L1 Loss": 0.1337890625,
+    "VLA Train/Next Actions L1 Loss": 0.1337890625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Loss": 0.2353515625,
+    "VLA Train/Curr Action L1 Loss": 0.6796875,
+    "VLA Train/Next Actions L1 Loss": 0.1708984375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 166
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 167,
+    "VLA Train/Loss": 0.06591796875,
+    "VLA Train/Curr Action L1 Loss": 0.06591796875,
+    "VLA Train/Next Actions L1 Loss": 0.06591796875
+  },
+  {
+    "_step": 168,
+    "VLA Train/Loss": 0.06982421875,
+    "VLA Train/Curr Action L1 Loss": 0.0693359375,
+    "VLA Train/Next Actions L1 Loss": 0.06982421875,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 169,
+    "VLA Train/Loss": 0.2578125,
+    "VLA Train/Curr Action L1 Loss": 0.080078125,
+    "VLA Train/Next Actions L1 Loss": 0.283203125,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.08984375,
+    "VLA Train/Next Actions L1 Loss": 0.08935546875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 170,
+    "VLA Train/Loss": 0.08935546875
+  },
+  {
+    "VLA Train/Loss": 0.08740234375,
+    "VLA Train/Curr Action L1 Loss": 0.08740234375,
+    "VLA Train/Next Actions L1 Loss": 0.08740234375,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 171
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.51953125,
+    "VLA Train/Next Actions L1 Loss": 0.671875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 172,
+    "VLA Train/Loss": 0.65234375
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 173,
+    "VLA Train/Loss": 0.10546875,
+    "VLA Train/Curr Action L1 Loss": 0.1044921875,
+    "VLA Train/Next Actions L1 Loss": 0.10595703125
+  },
+  {
+    "_step": 174,
+    "VLA Train/Loss": 0.421875,
+    "VLA Train/Curr Action L1 Loss": 0.65625,
+    "VLA Train/Next Actions L1 Loss": 0.388671875,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 175,
+    "VLA Train/Loss": 0.1533203125,
+    "VLA Train/Curr Action L1 Loss": 0.1533203125,
+    "VLA Train/Next Actions L1 Loss": 0.1533203125
+  },
+  {
+    "VLA Train/Loss": 0.142578125,
+    "VLA Train/Curr Action L1 Loss": 0.142578125,
+    "VLA Train/Next Actions L1 Loss": 0.142578125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 176
+  },
+  {
+    "_step": 177,
+    "VLA Train/Loss": 0.369140625,
+    "VLA Train/Curr Action L1 Loss": 0.369140625,
+    "VLA Train/Next Actions L1 Loss": 0.369140625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 178,
+    "VLA Train/Loss": 0.0859375,
+    "VLA Train/Curr Action L1 Loss": 0.0859375,
+    "VLA Train/Next Actions L1 Loss": 0.0859375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Loss": 0.07666015625,
+    "VLA Train/Curr Action L1 Loss": 0.076171875,
+    "VLA Train/Next Actions L1 Loss": 0.07666015625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 179
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 180,
+    "VLA Train/Loss": 0.09765625,
+    "VLA Train/Curr Action L1 Loss": 0.09814453125,
+    "VLA Train/Next Actions L1 Loss": 0.09765625
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 181,
+    "VLA Train/Loss": 0.34375,
+    "VLA Train/Curr Action L1 Loss": 0.34375,
+    "VLA Train/Next Actions L1 Loss": 0.34375
+  },
+  {
+    "VLA Train/Loss": 0.61328125,
+    "VLA Train/Curr Action L1 Loss": 0.61328125,
+    "VLA Train/Next Actions L1 Loss": 0.61328125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 182
+  },
+  {
+    "_step": 183,
+    "VLA Train/Loss": 0.1416015625,
+    "VLA Train/Curr Action L1 Loss": 0.1416015625,
+    "VLA Train/Next Actions L1 Loss": 0.1416015625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Loss": 0.44921875,
+    "VLA Train/Curr Action L1 Loss": 0.44921875,
+    "VLA Train/Next Actions L1 Loss": 0.44921875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 184
+  },
+  {
+    "_step": 185,
+    "VLA Train/Loss": 0.2158203125,
+    "VLA Train/Curr Action L1 Loss": 0.2099609375,
+    "VLA Train/Next Actions L1 Loss": 0.2158203125,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 186,
+    "VLA Train/Loss": 0.251953125,
+    "VLA Train/Curr Action L1 Loss": 0.25390625,
+    "VLA Train/Next Actions L1 Loss": 0.251953125,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 187,
+    "VLA Train/Loss": 0.4765625,
+    "VLA Train/Curr Action L1 Loss": 0.46484375,
+    "VLA Train/Next Actions L1 Loss": 0.478515625
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 188,
+    "VLA Train/Loss": 0.283203125,
+    "VLA Train/Curr Action L1 Loss": 0.283203125,
+    "VLA Train/Next Actions L1 Loss": 0.283203125
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 189,
+    "VLA Train/Loss": 0.369140625,
+    "VLA Train/Curr Action L1 Loss": 0.369140625,
+    "VLA Train/Next Actions L1 Loss": 0.369140625
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.34765625,
+    "VLA Train/Next Actions L1 Loss": 0.34765625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 190,
+    "VLA Train/Loss": 0.34765625
+  },
+  {
+    "_step": 191,
+    "VLA Train/Loss": 0.50390625,
+    "VLA Train/Curr Action L1 Loss": 0.50390625,
+    "VLA Train/Next Actions L1 Loss": 0.50390625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "_step": 192,
+    "VLA Train/Loss": 0.53515625,
+    "VLA Train/Curr Action L1 Loss": 0.53125,
+    "VLA Train/Next Actions L1 Loss": 0.53515625,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Loss": 0.470703125,
+    "VLA Train/Curr Action L1 Loss": 0.47265625,
+    "VLA Train/Next Actions L1 Loss": 0.470703125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 193
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 194,
+    "VLA Train/Loss": 0.47265625,
+    "VLA Train/Curr Action L1 Loss": 0.47265625,
+    "VLA Train/Next Actions L1 Loss": 0.47265625
+  },
+  {
+    "VLA Train/Loss": 0.296875,
+    "VLA Train/Curr Action L1 Loss": 0.298828125,
+    "VLA Train/Next Actions L1 Loss": 0.296875,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 195
+  },
+  {
+    "VLA Train/Next Actions L1 Loss": 0.3203125,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 196,
+    "VLA Train/Loss": 0.318359375,
+    "VLA Train/Curr Action L1 Loss": 0.314453125
+  },
+  {
+    "_step": 197,
+    "VLA Train/Loss": 0.3984375,
+    "VLA Train/Curr Action L1 Loss": 0.3984375,
+    "VLA Train/Next Actions L1 Loss": 0.3984375,
+    "VLA Train/Learning Rate": 0.0001
+  },
+  {
+    "VLA Train/Curr Action L1 Loss": 0.3359375,
+    "VLA Train/Next Actions L1 Loss": 0.41015625,
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 198,
+    "VLA Train/Loss": 0.40234375
+  },
+  {
+    "VLA Train/Learning Rate": 0.0001,
+    "_step": 199,
+    "VLA Train/Loss": 0.380859375,
+    "VLA Train/Curr Action L1 Loss": 0.38671875,
+    "VLA Train/Next Actions L1 Loss": 0.380859375
+  },
+  {
+    "VLA Val/Loss": 0.35888170559548255,
+    "VLA Val/Curr Action L1 Loss": 0.361168706686345,
+    "VLA Val/Next Actions L1 Loss": 0.35855484792094455,
+    "VLA Val/Val Batches Count": 974,
+    "_step": 200,
+    "VLA Train/Next Actions L1 Loss": 0.453125,
+    "VLA Train/Loss": 0.453125,
+    "VLA Train/Curr Action L1 Loss": 0.453125,
+    "VLA Train/Learning Rate": 0.0001
+  }
+]
