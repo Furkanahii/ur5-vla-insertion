@@ -1,0 +1,1 @@
+{"crop_box": "240,175,400,335", "phase_balanced": "1", "batch_size": 4, "steps": 36000, "lr_decay_step": 28000, "overfit_episodes": 0}

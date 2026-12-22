@@ -22,9 +22,11 @@ train_id=$(basename "$train")
 # Latest-only runs save into ur5-v2-<mode>-<job>; runs keeping every checkpoint add --<step>_chkpt. Default: the last step.
 # UR5_CHECKPOINT_STEP picks one step. UR5_EVAL_SPLIT=train is only for the memorization check.
 step=${UR5_CHECKPOINT_STEP:-}
-checkpoint=$(ls -d "$train"/checkpoints/ur5-v2-*-"$train_id"--"${step:-*}"_chkpt 2>/dev/null | sort -V | tail -1 || true)
-[[ -n "$checkpoint" || -n "$step" ]] || checkpoint=$(ls -d "$train"/checkpoints/ur5-v2-*-"$train_id" | head -1)
-test -d "$checkpoint/lora_adapter"
+checkpoint=$(find "$train/checkpoints" -mindepth 1 -maxdepth 1 -type d -name "ur5-v2-*-$train_id--${step:-*}_chkpt" | sort -V | tail -1)
+if [[ -z "$checkpoint" && -z "$step" ]]; then
+  checkpoint=$(find "$train/checkpoints" -mindepth 1 -maxdepth 1 -type d -name "ur5-v2-*-$train_id" | head -1)
+fi
+[[ -n "$checkpoint" && -d "$checkpoint/lora_adapter" ]] || { echo "No usable checkpoint for training $train_id step ${step:-latest}" >&2; exit 1; }
 split=${UR5_EVAL_SPLIT:-validation}
 case "$split" in train|validation) ;; *) echo "Test splits stay held out" >&2; exit 2;; esac
 dataset="$project/builds/2317182"

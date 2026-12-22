@@ -1,0 +1,51 @@
+{
+  "training_job": "2322238",
+  "logged_steps": 36001,
+  "first_step": 0,
+  "last_step": 36000,
+  "training_loss_mean_first_500": 0.25906005859375,
+  "training_loss_mean_last_500": 0.01064996337890625,
+  "training_batch_size": 4,
+  "nominal_post_chunk_draws": 144000,
+  "training_chunks": 28600,
+  "normalization_sha256": "7fc8bf85f0d69b6b09b55aefd3f15c0430f545ee18f8763f437a6fd0523ef5c2",
+  "metrics_json_sha256": "1e730da1f3cc70a7eda40502cd71c2bc6da0694a4a8d409e3b93f5f48ad9d1d9",
+  "validation_checkpoints": [
+    {
+      "_step": 6000,
+      "VLA Val/Loss": 0.04490576281110179,
+      "VLA Val/Val Batches Count": 894,
+      "VLA Train/Learning Rate": 0.0001
+    },
+    {
+      "_step": 12000,
+      "VLA Val/Loss": 0.05790474910864094,
+      "VLA Val/Val Batches Count": 894,
+      "VLA Train/Learning Rate": 0.0001
+    },
+    {
+      "_step": 18000,
+      "VLA Val/Loss": 0.03753498256606544,
+      "VLA Val/Val Batches Count": 894,
+      "VLA Train/Learning Rate": 0.0001
+    },
+    {
+      "_step": 24000,
+      "VLA Val/Loss": 0.035972373330886466,
+      "VLA Val/Val Batches Count": 894,
+      "VLA Train/Learning Rate": 0.0001
+    },
+    {
+      "_step": 30000,
+      "VLA Val/Loss": 0.015532926691725216,
+      "VLA Val/Val Batches Count": 894,
+      "VLA Train/Learning Rate": 1e-05
+    },
+    {
+      "_step": 36000,
+      "VLA Val/Loss": 0.015442449241143212,
+      "VLA Val/Val Batches Count": 894,
+      "VLA Train/Learning Rate": 1e-05
+    }
+  ]
+}

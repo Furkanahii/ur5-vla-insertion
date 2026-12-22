@@ -8,7 +8,7 @@ A research project on adapting OpenVLA-OFT to peg-in-hole insertion using simula
 
 ## Verified results
 
-The [December 22 update](week6/README.md) records the expanded contact matrix, patch-wise friction and tip torque comparisons, two 25-case validation sweeps, and a four-case memorization diagnostic. The 36,000-step development checkpoint and its dependent validation are in progress. The December 7 historical baseline below remains available. The [December 21 update](week5/README.md) includes the 323-episode V2 dataset, trained UR5 checkpoint, first learned closed-loop attempt, and 42-run force/pose/speed study.
+The [December 22 update](week6/README.md) records the expanded contact matrix, patch-wise friction and tip torque comparisons, two 25-case validation sweeps, and a four-case memorization diagnostic. The 36,000-step development checkpoint is complete (validation L1 0.01544); its corrected 25-case validation job is queued. The December 7 historical baseline below remains available. The [December 21 update](week5/README.md) includes the 323-episode V2 dataset, trained UR5 checkpoint, first learned closed-loop attempt, and 42-run force/pose/speed study.
 
 | Component | Evidence and result |
 | --- | --- |
