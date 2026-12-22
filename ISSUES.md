@@ -18,6 +18,9 @@ Bu dosya paylaşılan Git deposunda sürümlenir. Yeni iş başlatmadan kapsam v
 | TRAIN-01 | İlk teknik uygulama tamam; görev başarısı açık | V2 323 bölüm, dönüşüm 2317182, 200/2.000/5.000 adım eğitimleri 2317281/2319595/2319951, öğrenilmiş kapalı çevrim 2319520/2319596/2319952. Üçü de insertion ölçütüne ulaşmadı. |
 | HAPTIC-01 | Dinamik matris ve referanslar tamam | 14 konfigürasyon × 3 tekrar, 86.400 fizik örneği, 16.779 temas örneği. Dinamik moment matrisi 2319706/2319707, grafikler 2319867. Bağımsız temas momenti doğrulaması açık. |
 
+| W6-01 | Ek deneyler ve analiz tamam | 84 analiz edilmiş koşu + 27 ek koşu 2322793, analiz 2322849 (52.206 ek örnek), 15 birleşik grafik üretildi. |
+| W6-02 | İlk karşılaştırma tamam, genelleme açık | 0/25 tam kare, 0/25 kırpmalı; ezberleme 2/4, uzun eğitim 2322238 ve bağımlı doğrulama 2322239. |
+
 ## TEAM-01 inceleme notu
 
 Tarih: henüz girilmedi. Katılanlar: henüz teyit edilmedi. Arayüz kararı ve sorular: ortak inceleme sırasında yazılacak. Teknik testlerin geçmesi, öğrencilerin bu incelemeyi yapmış olduğu anlamına gelmez.

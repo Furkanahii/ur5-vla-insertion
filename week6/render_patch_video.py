@@ -29,6 +29,29 @@ SEC_TOP_Y = 200                 # pixel row of the hole opening in the section p
 BLUE, LIGHTBLUE, ORANGE, MAGENTA, GREEN = '#42bdff', '#9be7ff', '#ffb33c', '#f46cf7', '#7cfab7'
 
 
+# --lang en: every drawn string goes through these replacements (longest first).
+ENGLISH = {'ilk temastan itibaren süre [s]': 'time after first contact [s]', 'Normal kuvvet [N]': 'Normal force [N]', '(kesikli: dinamik 0,3 · noktalı: statik 0,4)': '(dashed: dynamic 0.3 · dotted: static 0.4)',
+           'Pim ucu moment |τ| [N·m]': 'Peg-tip torque |τ| [N·m]', 'Kamera (yakın plan)': 'Camera (close-up)', 'Delik kesiti (gerçek ölçek, eğim düzlemi)': 'Hole section (true scale, tilt plane)',
+           'düzlem dışı bileşenler izdüşümlü': 'out-of-plane parts projected', 'yatay yön': 'horizontal axis', 'İlk temastan sonra': 'After first contact', 'temas öncesi': 'before contact', 'temas yok': 'no contact',
+           'faz:': 'phase:', 'Pim ucu [mm]': 'Peg tip [mm]', 'Doğrusal hız': 'Linear velocity', 'Açısal hız': 'Angular velocity', 'Bölge': 'Region', 'Ft eksen: pim ekseni yönünde, Ft çevre: ona dik teğet bileşen.': 'Ft axial: along the peg. Ft circ: around the peg.',
+           'Ft eksen': 'Ft axial', 'Ft çevre': 'Ft circ', 'durum': 'state', 'yapışma': 'sticking', 'kayma': 'sliding', 'Bileşke kuvvet (tüm temaslar)': 'Resultant force (all contacts)', 'Pim ucu moment (TCP eksenleri)': 'Peg-tip torque (tool axes)',
+           'Giriş derinliği': 'Insertion depth', 'normal kuvvet (her temas bölgesinde)': 'normal force (each contact region)', 'sürtünme / teğetsel kuvvet (her bölgede)': 'friction / tangential force (each region)',
+           'bileşke kuvvet (pim ucunda)': 'resultant force (at the peg tip)', 'moment vektörü (pim ucunda, kamera)': 'torque vector (at the peg tip, camera)', '* Bu bölgenin normali = toplam normal − bildirilen nokta normalleri.': '* Normal of this region = total normal − reported point normals.',
+           'kenar': 'rim', 'duvar': 'wall', 'eğim': 'tilt'}
+LANG = 'tr'
+
+
+def L(text):
+    if LANG == 'en':
+        for k in sorted(ENGLISH, key=len, reverse=True):
+            text = text.replace(k, ENGLISH[k])
+    return text
+
+
+_draw_text = ImageDraw.ImageDraw.text
+ImageDraw.ImageDraw.text = lambda self, xy, text, *a, **k: _draw_text(self, xy, L(text), *a, **k)
+
+
 def font(size):
     for f in ('/System/Library/Fonts/Supplemental/Arial.ttf', '/usr/share/fonts/dejavu/DejaVuSans.ttf'):
         if Path(f).exists():
@@ -74,8 +97,8 @@ def patch_vectors(p, q_tcp):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('run', type=Path); ap.add_argument('patches', type=Path); ap.add_argument('out', type=Path)
-    ap.add_argument('--title', default=''); ap.add_argument('--fps', type=int, default=10); ap.add_argument('--lead', type=float, default=1.0)
-    a = ap.parse_args()
+    ap.add_argument('--title', default=''); ap.add_argument('--fps', type=int, default=10); ap.add_argument('--lead', type=float, default=1.0); ap.add_argument('--lang', choices=('tr', 'en'), default='tr')
+    a = ap.parse_args(); global LANG; LANG = a.lang
     cfg = json.loads((a.run / 'config.json').read_text()); cam = Camera(cfg); spec = cfg['spec']
     R_hole, R_peg = spec['hole_radius_m'] * 1000, spec['peg_radius_m'] * 1000
     steps = [json.loads(l) for l in (a.run / 'steps.jsonl').open()]
@@ -116,14 +139,14 @@ def main():
     for axx in axes:
         axx.set_facecolor('#0f1d2c'); axx.tick_params(colors='#c7d5e4', labelsize=8); [s.set_color('#50647a') for s in axx.spines.values()]
         axx.set_xlim(-a.lead, t_end); axx.axvline(0, color='#888', lw=.8, ls=':')
-        axx.set_xlabel('ilk temastan itibaren süre [s]', color='#c7d5e4', fontsize=8)
-    axes[0].plot(tr['t'], tr['fn_k'], color=BLUE, lw=1.2, label='Fn kenar'); axes[0].plot(tr['t'], tr['fn_d'], color=LIGHTBLUE, lw=1.2, ls='--', label='Fn duvar')
-    axes[0].set_title('Normal kuvvet [N]', color='white', fontsize=9); axes[0].legend(fontsize=7, facecolor='#0f1d2c', labelcolor='white', loc='upper left')
-    axes[1].plot(tr['t'], tr['mu_k'], '.', ms=2, color=ORANGE, label='μ kenar'); axes[1].plot(tr['t'], tr['mu_d'], '.', ms=2, color='#ffe08a', label='μ duvar')
+        axx.set_xlabel(L('ilk temastan itibaren süre [s]'), color='#c7d5e4', fontsize=8)
+    axes[0].plot(tr['t'], tr['fn_k'], color=BLUE, lw=1.2, label=L('Fn kenar')); axes[0].plot(tr['t'], tr['fn_d'], color=LIGHTBLUE, lw=1.2, ls='--', label=L('Fn duvar'))
+    axes[0].set_title(L('Normal kuvvet [N]'), color='white', fontsize=9); axes[0].legend(fontsize=7, facecolor='#0f1d2c', labelcolor='white', loc='upper left')
+    axes[1].plot(tr['t'], tr['mu_k'], '.', ms=2, color=ORANGE, label=L('μ kenar')); axes[1].plot(tr['t'], tr['mu_d'], '.', ms=2, color='#ffe08a', label=L('μ duvar'))
     axes[1].axhline(.3, color='#aaa', lw=.7, ls='--'); axes[1].axhline(.4, color='#666', lw=.7, ls=':'); axes[1].set_ylim(0, .5)
-    axes[1].set_title('μ = √(Ft₁²+Ft₂²) / Fn   (kesikli: dinamik 0,3 · noktalı: statik 0,4)', color='white', fontsize=9)
+    axes[1].set_title(L('μ = √(Ft₁²+Ft₂²) / Fn   (kesikli: dinamik 0,3 · noktalı: statik 0,4)'), color='white', fontsize=9)
     axes[1].legend(fontsize=7, facecolor='#0f1d2c', labelcolor='white', loc='lower right')
-    axes[2].plot(tr['t'], tr['tau'], color=GREEN, lw=1.2); axes[2].set_title('Pim ucu moment |τ| [N·m]', color='white', fontsize=9)
+    axes[2].plot(tr['t'], tr['tau'], color=GREEN, lw=1.2); axes[2].set_title(L('Pim ucu moment |τ| [N·m]'), color='white', fontsize=9)
     fig.tight_layout(pad=.4); fig.canvas.draw()
     strip = Image.frombuffer('RGBA', fig.canvas.get_width_height(), fig.canvas.buffer_rgba()).convert('RGB').resize((W, H - PANEL))
     xmaps = [(axx.get_position().x0 * W, axx.get_position().x1 * W) for axx in axes]

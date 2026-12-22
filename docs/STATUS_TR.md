@@ -1,5 +1,7 @@
 # Proje durumu
 
+22 Aralık 2026 — [6. hafta teknik sonuçları](../week6/README.md). 84 ana haptik koşu analiz edildi, 27 ek birleşik konum/yönelim ve açısal hız koşusu tamamlandı; analiz 2322849 tamamlandı (52.206 ek fizik örneği); 111 koşunun 15 grafiği üretildi, temas sonrası 54.888 örnek analiz edildi. Tam kare ve kırpmalı modeller 25’er doğrulama senaryosunda 0/25 başarılı. Dört eğitim senaryosuna özel ezberleme kontrolünde 2/4 başarılı, dört senaryoda da yanal hata 0,5 mm altında. 36.000 adımlık daha uzun eğitim 2322238 çalışıyor, ardından 2322239 doğrulaması bağımlı olarak başlatılacak. Haptik koşullu model ve fiziksel sensör kalibrasyonu açık.
+
 21 Aralık 2026 güncellemesi — [5–6. hafta teknik sonuçları](../week5/README.md). V2 veri seti (323 bölüm), 200/2.000/5.000 adım eğitimleri ve üç öğrenilmiş kapalı çevrim denemesi tamamlandı. Son doğrulama kaybı 0,15552. Öğrenilmiş politika henüz başarılı insertion yapamadı. 14 koşul × 3 tekrar içeren 42 koşulu dinamik kuvvet ve tork matrisi tamamlandı (86.400 fizik örneği). Kuvvet vektörleri ve dinamik uç momenti zaman, göreli poz ve hızla birlikte kaydedildi. Bağımsız temas momenti doğrulaması ve fiziksel UR5 kalibrasyonu açık.
 
 ## 7 Aralık 2026 tarihsel teslimi

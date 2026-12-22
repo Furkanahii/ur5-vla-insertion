@@ -10,7 +10,7 @@ set -euo pipefail
 cd "$SLURM_SUBMIT_DIR"
 read -r x y speed offset offset_y turn repeat < <(python3 - "$SLURM_ARRAY_TASK_ID" <<'PYCODE'
 import json,sys
-p=json.load(open('matrix.json'))[int(sys.argv[1])]
+p=json.load(open(__import__('os').environ.get('MATRIX_FILE','matrix.json')))[int(sys.argv[1])]
 print(*(p[k] for k in ('x','y','speed','offset','offset_y','turn','repeat')))
 PYCODE
 )

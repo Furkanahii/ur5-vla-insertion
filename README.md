@@ -4,11 +4,11 @@ A research project on adapting OpenVLA-OFT to peg-in-hole insertion using simula
 
 [![CPU checks](https://github.com/Furkanahii/ur5-vla-insertion/actions/workflows/cpu-checks.yml/badge.svg)](https://github.com/Furkanahii/ur5-vla-insertion/actions/workflows/cpu-checks.yml)
 
-[Week 5–6 current research](week5/README.md) · [Current status in Turkish](docs/STATUS_TR.md) · [Week 5 technical handoff](week4/HANDOFF_WEEK5.md) · [Week 4 pipeline](week4/README.md) · [Soft-contact feasibility](week4/SOFT_FEASIBILITY.md) · [HPC setup](HPC_SETUP.md) · [Episode schema](ur5-pilot/EPISODE_SCHEMA.md)
+[Week 6 current research](week6/README.md) · [Week 5 pipeline](week5/README.md) · [Current status in Turkish](docs/STATUS_TR.md) · [Week 5 technical handoff](week4/HANDOFF_WEEK5.md) · [Week 4 pipeline](week4/README.md) · [Soft-contact feasibility](week4/SOFT_FEASIBILITY.md) · [HPC setup](HPC_SETUP.md) · [Episode schema](ur5-pilot/EPISODE_SCHEMA.md)
 
 ## Verified results
 
-The December 7 historical baseline below remains available. The [December 21 update](week5/README.md) includes the 323-episode V2 dataset, trained UR5 checkpoint, first learned closed-loop attempt, and 42-run force/pose/speed study.
+The [December 22 update](week6/README.md) records the expanded contact matrix, patch-wise friction and tip torque comparisons, two 25-case validation sweeps, and a four-case memorization diagnostic. The 36,000-step development checkpoint and its dependent validation are in progress. The December 7 historical baseline below remains available. The [December 21 update](week5/README.md) includes the 323-episode V2 dataset, trained UR5 checkpoint, first learned closed-loop attempt, and 42-run force/pose/speed study.
 
 | Component | Evidence and result |
 | --- | --- |

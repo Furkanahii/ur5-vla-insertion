@@ -132,10 +132,15 @@ for o in (0.5, 0.75):
     g.append((f'Y {o:g} mm', condition_runs(axis='-', spd=5.0, offx=0.0, offy=o, trn=0.0)))
 made.append(timeseries_figure('zaman_kayma.png', 'Yanal konum hatasının etkisi (dik pim, 5 mm/s; radyal boşluk 0,75 mm)', g, tmax=4))
 g = []
-for t in (10, 20):
-    for trn in (-2.0, 0.0, 2.0):
+for t, turns in ((10, (-4.0, -2.0, -1.0, 0.0, 1.0, 2.0, 4.0)), (20, (-2.0, 0.0, 2.0))):
+    for trn in turns:
         g.append((f'+{t}° X, {trn:+g}°/s', condition_runs(axis='X', tilt=t, spd=5.0, offx=0.0, offy=0.0, trn=trn)))
 made.append(timeseries_figure('zaman_donme.png', 'Temas sonrası açısal hızın etkisi (5 mm/s; −: eğimi azaltan, +: artıran)', g, tmax=8))
+# Position and orientation errors together. A tilt about X leans the peg in the Y-Z plane: Y offsets lie in the tilt plane, X offsets across it.
+def both(t, ox, oy):
+    return condition_runs(axis='X', tilt=t, spd=5.0, offx=ox, offy=oy, trn=0.0)
+BOTH = [(f'+{t}° X, Y {oy:+g} mm' if oy else f'+{t}° X, merkez', both(t, 0.0, oy)) for t in (10, 20) for oy in (-0.5, 0.0, 0.5)] + [('+10° X, X +0,5 mm', both(10, 0.5, 0.0))]
+made.append(timeseries_figure('zaman_konum_yonelim.png', 'Konum ve yönelim hatası birlikte (5 mm/s, dönme yok)', BOTH, tmax=6))
 
 # Scalar summaries versus each parameter
 fig, axes = plt.subplots(4, 4, figsize=(16, 14), layout='constrained')
@@ -216,7 +221,8 @@ made.append(component_figure('bilesen_egim_aci.png', 'Kuvvet ve tork bileşenler
 made.append(component_figure('bilesen_egim_eksen.png', 'Kuvvet ve tork bileşenleri: eğim ekseni (5 mm/s)',
                              [('+10° X', X(10)), ('+10° Y', Y(10)), ('10° X+Y', condition_runs(axis='XY', spd=5.0, **centre)), ('+20° X', X(20)), ('+20° Y', Y(20))]))
 made.append(component_figure('bilesen_hiz.png', 'Kuvvet ve tork bileşenleri: iniş hızı (+20° X)', [(f'{s:g} mm/s', X(20, s)) for s in (2.0, 5.0, 10.0)]))
-made.append(component_figure('bilesen_donme.png', 'Kuvvet ve tork bileşenleri: temas sonrası dönme (+10° X, 5 mm/s)', [(f'{w:+g} °/s', X(10, 5.0, w)) for w in (-2.0, 0.0, 2.0)]))
+made.append(component_figure('bilesen_donme.png', 'Kuvvet ve tork bileşenleri: temas sonrası dönme (+10° X, 5 mm/s)', [(f'{w:+g} °/s', X(10, 5.0, w)) for w in (-4.0, -2.0, -1.0, 0.0, 1.0, 2.0, 4.0)]))
+made.append(component_figure('bilesen_konum_yonelim.png', 'Kuvvet ve tork bileşenleri: konum ve yönelim hatası birlikte (5 mm/s)', BOTH))
 off = lambda x, y: condition_runs(axis='-', spd=5.0, offx=x, offy=y, trn=0.0)
 made.append(component_figure('bilesen_kayma.png', 'Kuvvet ve tork bileşenleri: yanal kayma (dik pim, 5 mm/s)', [('X 0,75 mm', off(.75, 0.0)), ('Y 0,75 mm', off(0.0, .75)), ('X 1 mm', off(1.0, 0.0))]))
 

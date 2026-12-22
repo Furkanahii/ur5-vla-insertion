@@ -4,7 +4,11 @@ Amaç, UR5'in kamera görüntüsü ve dil talimatından eylem üreterek rijit bi
 
 Kaynak: `VLA_Peg_Insertion_Student_Project_Plan_Isaac_Lab_UR5.docx`, dört sayfa; özellikle bölüm 3, 5, 6 ve 9. Takvim haftalarını otomatik geçti saymak yerine her aşamanın aşağıdaki ölçülebilir çıktısını doğruluyoruz.
 
-## Mevcut durum ve sıra
+## 22 Aralık 2026 güncellemesi
+
+[6. hafta teknik durum ve kanıtlar](week6/README.md) ve [güncel durum](docs/STATUS_TR.md). 1–4. hafta kurulum, hareket, rijit gösterim, veri adaptörü ve ayrı yumuşak temas yapılabilirlik incelemesi tamamlandı. V2 323 gösterim ve ilk VLA eğitimleri hazır; 25 doğrulama koşusunda genelleme başarısı henüz yok. Yeni uzun eğitim otomatik doğrulamayla çalışıyor. Haptik zaman/poz/hız matrisi genişletildi, kuvvet vektörleri ve tahmini uç momenti kaydediliyor. Yumuşak temasın fizik kalite kapısı, bağımsız temas momenti kalibrasyonu ve gerçek robot deneyi açık. Aşağıdaki ilk aşama kayıtları tarihsel plan olarak korunur.
+
+## Mevcut durum ve sıra (tarihsel)
 
 1–2. haftanın teknik teslimi tamamlandı; 3–4. haftanın rijit görev/veri pilotları hazır. Yumuşak delik deneyi ve ortak ekip incelemesi açık. [İkinci hafta teslimi](deliverables/week2/README.md) bu haftanın teknik kontrolüdür. Daha önce tamamlanan ileri pilotlar korunur; yeni aşamaya geçmeden ekip şema incelemesi yapılacaktır.
 

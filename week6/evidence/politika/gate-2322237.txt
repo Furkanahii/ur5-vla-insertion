@@ -1,0 +1,3 @@
+METRICS_EXTRACTED 2322235 4001 ['u59qxqs5', 'ft+ur5-v2-pilot-2322235'] {'VLA Train/Curr Action L1 Loss': 0.005859375, 'V
+train loss per 250 steps [0.3341, 0.1429, 0.103, 0.0876, 0.081, 0.0717, 0.0707, 0.064, 0.0609, 0.0564, 0.059, 0.0546, 0.0169, 0.0116, 0.011, 0.011, 0.004]
+L1 on the memorized episodes [(4000, 0.00902562708287806)] hole-blind 0.0473 limit 0.02365 PASS

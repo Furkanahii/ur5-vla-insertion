@@ -58,7 +58,7 @@ if not args.enable_cameras:
     parser.error('Use --enable_cameras.')
 if not all(isfinite(v) for v in (args.offset_x_mm,args.offset_y_mm)) or hypot(args.offset_x_mm,args.offset_y_mm)>4:
     parser.error('Use a finite initial fixture offset within 4 mm radially.')
-if not 0 < args.speed_mm_s <= 10 or not hypot(args.contact_offset_x_mm,args.contact_offset_y_mm)<=2 or not abs(args.turn_deg_s)<=2:
+if not 0 < args.speed_mm_s <= 10 or not hypot(args.contact_offset_x_mm,args.contact_offset_y_mm)<=2 or not abs(args.turn_deg_s)<=4:
     parser.error('Study bounds exceeded: speed, offset or angular speed')
 app=AppLauncher(args).app
 

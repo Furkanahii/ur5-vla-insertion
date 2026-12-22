@@ -1,0 +1,86 @@
+{
+  "runs": 111,
+  "contact_samples": 54888,
+  "status_counts": {
+    "complete": 19660,
+    "one_patch_inferred": 16790,
+    "residual_assigned_by_tangency": 10589,
+    "unassigned_residual": 1765,
+    "ambiguous_multiple_missing": 62
+  },
+  "mu_sliding": {
+    "n": 8955,
+    "median": 0.3003692487367713,
+    "p05": 0.29385165806012714,
+    "p95": 0.30687587465943666
+  },
+  "mu_sticking": {
+    "n": 48326,
+    "median": 0.19583164498272687,
+    "p95": 0.32742313761852987,
+    "above_0_42_fraction": 0.0016554235815089185
+  },
+  "patch_vs_ne_torque": {
+    "n": 32640,
+    "median_diff_nm": 0.0005733092706456499,
+    "p95_diff_nm": 0.002824832958558795,
+    "median_tau_nm": 0.0266243658693507
+  },
+  "figures": [
+    "zaman_egim_aci.png",
+    "zaman_egim_eksen.png",
+    "zaman_hiz.png",
+    "zaman_kayma.png",
+    "zaman_donme.png",
+    "zaman_konum_yonelim.png",
+    "ozet_parametreler.png",
+    "bilesen_egim_aci.png",
+    "bilesen_egim_eksen.png",
+    "bilesen_hiz.png",
+    "bilesen_donme.png",
+    "bilesen_konum_yonelim.png",
+    "bilesen_kayma.png",
+    "kuvvet_derinlik.png",
+    "mu_ve_moment_dogrulama.png"
+  ],
+  "mu_sliding_points_reported_by_physx_only": {
+    "kenar": {
+      "count": 4327.0,
+      "5%": 0.29999997960285346,
+      "50%": 0.3002149782017514,
+      "95%": 0.30384961182176046
+    },
+    "duvar": {
+      "count": 341.0,
+      "5%": 0.2342315552724626,
+      "50%": 0.3000116450305016,
+      "95%": 0.3185303820930391
+    }
+  },
+  "jam_depth_geometry_vs_measured": {
+    "5 deg": {
+      "geometric_mm": 17.144413881864548,
+      "measured_mean_mm": 15.697338064511612,
+      "measured_min_mm": 14.66274547576904,
+      "measured_max_mm": 16.292679190635678
+    },
+    "10 deg": {
+      "geometric_mm": 8.5016061318869,
+      "measured_mean_mm": 8.47879338264465,
+      "measured_min_mm": 8.47879338264465,
+      "measured_max_mm": 8.47879338264465
+    },
+    "15 deg": {
+      "geometric_mm": 5.580132411064229,
+      "measured_mean_mm": 5.584203084309894,
+      "measured_min_mm": 5.546304464340207,
+      "measured_max_mm": 5.6218980550765965
+    },
+    "20 deg": {
+      "geometric_mm": 4.078680856816892,
+      "measured_mean_mm": 4.118952035903928,
+      "measured_min_mm": 4.118952035903928,
+      "measured_max_mm": 4.118952035903928
+    }
+  }
+}

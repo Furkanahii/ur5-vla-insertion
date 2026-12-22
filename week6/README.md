@@ -148,7 +148,7 @@ Aynı 25 doğrulama senaryosunda iki model denendi: tam kareyle eğitilen (23199
 
 **Bulgu:** İki model de delik nerede olursa olsun benzer bir yolu izliyor (`evidence/politika/politika_karsilastirma.png`). Uzman hizalamayı ilk 30 adımda bitiriyor; modeller bu sürede yanal olarak neredeyse hiç yaklaşmıyor. Tam kare modelin deliğe girdiği 3 senaryo, deliğin başlangıç noktasına en yakın olduğu 3 senaryo (1,6–3,2 mm); yani bunlar hizalama başarısı sayılmamalı.
 
-**En güçlü neden adayı: eğitim çok kısa.** Batch 1 ile 5.000 adım, 28.600 eğitim örneğinin yalnızca %17'si demek. Destekleyen iki ölçüm:
+**En güçlü neden adayı: eğitim çok kısa.** Batch 1 ile 5.000 adım, 28.600 eğitim chunk’ının yaklaşık %17,5’i kadar örnek çekimi demek; yeniden örnekleme nedeniyle bu, benzersiz örnek kapsaması değildir. Destekleyen iki ölçüm:
 
 - Deliği hiç görmeyen, her adımda eğitim verisinin medyan hareketini söyleyen basit bir tahmincinin doğrulama hatası 0,064. İki model de bundan kötü (0,156 ve 0,122).
 - Kırpmalı modelin eğitim hatası son adımlarda hâlâ düşüyordu (ilk 500 adımda ort. 0,42, son 500 adımda 0,18).
@@ -157,7 +157,24 @@ Not: modellerin hatası 120 s sınırı nedeniyle 3.575 doğrulama örneğinin ~
 
 **Çözünürlük hipotezi henüz sınanmış sayılmaz.** Tam kare girişte 1 mm yalnızca 0,60 piksel, kırpmada 2,2 piksel (`evidence/model_girisi_cozunurluk.png`). Kırpma eğitim ve doğrulama hatasını düşürdü ama robotu deliğe götürmedi. İki model de yeterince eğitilmeden kırpmanın faydalı ya da faydasız olduğu söylenemez.
 
-**Sonraki adım:** kırpmalı girişle daha büyük etkin batch ve birkaç tam tur eğitim. Uzun bir koşudan önce, birkaç eğitim senaryosunu ezberleyip ezberleyemediğine bakmak eğitim hattındaki olası bir hatayı ucuza ayıklar. Karar ölçütü: yukarıdaki eğimin 1'e yaklaşması ve hatanın 0,064'ün altına inmesi.
+### Ezberleme testi: eğitim hattı çalışıyor
+
+Uzun eğitimden önce model yalnızca 4 eğitim senaryosuyla eğitildi (2322235; kırpmalı giriş, 4.000 adım, batch 4) ve aynı 4 senaryoda kapalı çevrimde denendi (2322236). Amaç başarı oranı ölçmek değil; görüntü, eylem ölçekleme ve kontrol hattında hata olup olmadığını ucuza ayıklamak.
+
+| Eğitim senaryosu | Yanal hata: başlangıç → son [mm] | Son eğim | Derinlik [mm] | Sonuç |
+|---|---|---|---|---|
+| 1 | 3,6 → 0,10 | 0,04° | 19,8 | ✅ yerleşti |
+| 2 | 9,3 → 0,47 | 1,16° | 18,8 | eğim sınırı (1°) aşıldı |
+| 3 | 9,7 → 0,45 | 1,84° | 11,7 | yarıda kaldı |
+| 4 | 5,4 → 0,24 | 0,12° | 20,1 | ✅ yerleşti |
+
+Ezberlenen senaryolarda L1 hatası 0,009; geçme sınırı 0,024 (deliği görmeyen tahmincinin aynı senaryolardaki hatasının yarısı). Model dört senaryoda da deliği buldu. Bu senaryolar eğitimde görüldüğü için **genelleme hakkında bir şey söylemez**.
+
+**Uzun eğitim (2322238):** kırpmalı giriş, 36.000 adım, batch 4 (yaklaşık 5 tam tur). Bitince aynı 25 doğrulama senaryosunda denenecek (2322239). Karar ölçütü: yukarıdaki eğimin 1'e yaklaşması ve hatanın 0,064'ün altına inmesi.
+
+## 22 Aralık ek deneyleri ve durum
+
+Anlık denetimde 2322793 dizisinin 27 koşusu tamamlandı. 9 yeni konfigürasyon × 3 tekrar; +10°/+20° X eğimiyle birlikte ±0,5 mm Y ofseti, +10° X eğimiyle +0,5 mm X ofseti ve +10° eğimde ±1/±4°/s temas sonrası dönme. İki ayrı T4 kontrolü (2322794) matrise dahil edilmez. 84 + 27 = 111 ana koşu. Yeni 27 kayıt için analiz 2322849 tamamlandı: 52.206 fizik örneği, 27/27 koruma tetiklendi ve 0/27 başarılı giriş. İlk grafik işi 2322850 eksik pandas nedeniyle başarısız oldu; 15 birleşik grafik ARM uyumlu yerel ortamda başarıyla yeniden üretildi. [111 koşuluk grafikler ve istatistikler](evidence/grafikler-111/haptic_stats.json). 54.888 ilk temas sonrası örnekte kayma μ medyanı 0,30037 (8.955 bölge gözlemi; %5–95: 0,29385–0,30688). Moment karşılaştırması medyan 0,573 mN·m, %95 yüzdelik 2,825 mN·m. Bölge atanması belirsiz 1.827 örnek ayrı tutuldu. +10° eğimde −4°/s dönüş 8,14–16,01 mm, −1°/s 9,96–10,08 mm, +1°/s 7,76–8,01 mm ve +4°/s 6,65–6,77 mm maksimum derinlik verdi. +10° X eğimiyle birlikte ±0,5 mm Y kayma ~8,41–8,83 mm, +20° X eğiminde ~4,04–4,22 mm. Bu sonuçlar koruma ve başlangıç sapmasının etkisini gösterir. Uzun eğitim 2322238, 22 Aralık 11:44 itibarıyla yaklaşık %95 seviyesinde; 2322239 25 doğrulama koşusu eğitim tamamlanınca başlar. Son checkpoint ve başarı sonuçları henüz açık. 5. haftadaki 5.000 adım checkpoint yedeği 2320986 tamamlandı ve SHA256 dosyası doğrulandı. 6. hafta matris ve kısa model yedeği 2323046, uzun eğitim ve doğrulama yedeği 2323047 (2322239 sonrasına bağımlı) gönderildi.
 
 ## 5. Shanghai ekibine sorular
 
@@ -191,9 +208,9 @@ Not: modellerin hatası 120 s sınırı nedeniyle 3.575 doğrulama örneğinin ~
 
 ## English summary (for the Shanghai team)
 
-- **Data:** 84 Isaac Lab insertion runs (UR5, 4 mm peg, 0.75 mm radial clearance), 3 repeats per condition, logged at 120 Hz from first contact. Varied: tilt 0–20° about X, Y and diagonal; lateral offset 0–1 mm in X and Y; descent speed 2–10 mm/s; post-contact rotation ±2 °/s.
-- **Per-contact-patch decomposition:** PhysX reports zero normal force at rim contacts while still reporting friction. We cluster contact points by side of the hole and assign the missing normal from the aggregate contact-force matrix. Result: sliding μ = 0.300 (5–95 %: 0.299–0.306, n = 5,880) (sim dynamic μ = 0.3); sticking μ stays at or below the static limit 0.4 except for 0.15 % of samples above 0.42.
+- **Data:** 84 Isaac Lab insertion runs (UR5, 8 mm peg diameter, 9.5 mm hole diameter, 0.75 mm radial clearance), 3 repeats per condition, logged at 120 Hz from first contact. Varied: tilt 0–20° about X, Y and diagonal; lateral offset 0–1 mm in X and Y; descent speed 2–10 mm/s; post-contact rotation ±2 °/s.
+- **Per-contact-patch decomposition:** PhysX reports zero normal force at rim contacts while still reporting friction. We cluster contact points by side of the hole and assign the missing normal from the aggregate contact-force matrix. Result: sliding μ = 0.300 (5–95 %: 0.299–0.306, n = 5,800) (sim dynamic μ = 0.3); sticking μ stays at or below the static limit 0.4 except for 0.15 % of samples above 0.42.
 - **Torque check:** patch-based tip torque vs. Newton–Euler tip torque, median difference 0.52 mN·m (p95 2.1 mN·m; typical |τ| 26 mN·m).
 - **Findings:** insertion depth falls monotonically with tilt and is symmetric in X/Y, but the load remaining after the 5 N guard latches the pose is not. Measured jam depths match the two-point contact geometry within 0.04 mm at 10–20°. Tip torque separates the tilt axis (τx vs. τy). Offsets up to 0.5 mm enter without contact; at 0.75 mm (= clearance) the peg rubs the wall and one of six runs was blocked at the rim. Rotating toward vertical after contact at 10° recovers depth (8.5 → 13 mm). This is the corrective behaviour a haptic policy should learn.
-- **VLA:** 0/25 validation insertions for both the full-frame and the fixed-crop policy. Neither policy's lateral motion follows the hole position (slope ≈ 0 instead of 1), and both have higher validation L1 (0.156 / 0.122) than a hole-blind per-step median (0.064). Training covered only 17 % of one epoch (batch 1, 5,000 steps), so longer training comes before any conclusion about the crop.
+- **VLA:** 0/25 validation insertions for both the full-frame and the fixed-crop policy. Neither policy's lateral motion follows the hole position (slope ≈ 0 instead of 1), and both have higher validation L1 (0.156 / 0.122) than a hole-blind per-step median (0.064). Training drew samples equivalent to 17.5 % of one nominal epoch (batch 1, 5,000 steps; unique coverage is unknown), so longer training comes before any conclusion about the crop.
 - **Open questions:** see section 5 (wrench input format and frame, history window, sensor mounting, corrective-rotation output).
