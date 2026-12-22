@@ -1,0 +1,45 @@
+{
+  "cases": 25,
+  "success": 20,
+  "reached_18mm_max_depth": 23,
+  "reached_18mm_but_failed": 3,
+  "final_criteria_failures_overlap": {
+    "depth": 2,
+    "tilt": 2,
+    "bore clearance": 4,
+    "hold duration": 0
+  },
+  "median_final_depth_mm": 19.984143853187557,
+  "median_peak_normal_force_n_raw": 0.0,
+  "mean_initial_to_final_lateral_improvement_mm": 6.1690500134257364,
+  "max_final_lateral_error_mm": 0.6761152611032605,
+  "success_case_indices": [
+    0,
+    1,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "failed_case_indices": [
+    2,
+    3,
+    4,
+    8,
+    13
+  ]
+}

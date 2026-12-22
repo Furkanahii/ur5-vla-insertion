@@ -19,7 +19,7 @@ Bu dosya paylaşılan Git deposunda sürümlenir. Yeni iş başlatmadan kapsam v
 | HAPTIC-01 | Dinamik matris ve referanslar tamam | 14 konfigürasyon × 3 tekrar, 86.400 fizik örneği, 16.779 temas örneği. Dinamik moment matrisi 2319706/2319707, grafikler 2319867. Bağımsız temas momenti doğrulaması açık. |
 
 | W6-01 | Ek deneyler ve analiz tamam | 84 analiz edilmiş koşu + 27 ek koşu 2322793, analiz 2322849 (52.206 ek örnek), 15 birleşik grafik üretildi. |
-| W6-02 | İlk karşılaştırma tamam, genelleme açık | 0/25 tam kare, 0/25 kırpmalı; ezberleme 2/4, uzun eğitim 2322238 tamamlandı; checkpoint seçimi düzeltilmiş doğrulama 2323086 ve denetim 2323090 bekliyor. |
+| W6-02 | İlk karşılaştırma tamam, genelleme açık | 0/25 tam kare, 0/25 kırpmalı; ezberleme 2/4, uzun eğitim 2322238, doğrulama 2323086 ve denetim 2323090 tamamlandı (20/25, %80). Seen/unseen testleri açık. |
 
 ## TEAM-01 inceleme notu
 

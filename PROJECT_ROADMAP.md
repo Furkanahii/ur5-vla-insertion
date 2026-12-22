@@ -6,7 +6,7 @@ Kaynak: `VLA_Peg_Insertion_Student_Project_Plan_Isaac_Lab_UR5.docx`, dört sayfa
 
 ## 22 Aralık 2026 güncellemesi
 
-[6. hafta teknik durum ve kanıtlar](week6/README.md) ve [güncel durum](docs/STATUS_TR.md). 1–4. hafta kurulum, hareket, rijit gösterim, veri adaptörü ve ayrı yumuşak temas yapılabilirlik incelemesi tamamlandı. V2 323 gösterim ve ilk VLA eğitimleri hazır; 25 doğrulama koşusunda genelleme başarısı henüz yok. Yeni uzun eğitim otomatik doğrulamayla çalışıyor. Haptik zaman/poz/hız matrisi genişletildi, kuvvet vektörleri ve tahmini uç momenti kaydediliyor. Yumuşak temasın fizik kalite kapısı, bağımsız temas momenti kalibrasyonu ve gerçek robot deneyi açık. Aşağıdaki ilk aşama kayıtları tarihsel plan olarak korunur.
+[6. hafta teknik durum ve kanıtlar](week6/README.md) ve [güncel durum](docs/STATUS_TR.md). 1–4. hafta kurulum, hareket, rijit gösterim, veri adaptörü ve ayrı yumuşak temas yapılabilirlik incelemesi tamamlandı. V2 323 gösterim ve ilk VLA eğitimleri hazır; İki 5.000 adımlık model 0/25 doğrulama başarısı göstermişti. 36.000 adımlık uzun eğitim ve eşleştirilmiş değerlendirme tamamlandı: 20/25 başarılı. Seen/unseen testleri 7–8. hafta aşamasında. Haptik zaman/poz/hız matrisi genişletildi, kuvvet vektörleri ve tahmini uç momenti kaydediliyor. Yumuşak temasın fizik kalite kapısı, bağımsız temas momenti kalibrasyonu ve gerçek robot deneyi açık. Aşağıdaki ilk aşama kayıtları tarihsel plan olarak korunur.
 
 ## Mevcut durum ve sıra (tarihsel)
 

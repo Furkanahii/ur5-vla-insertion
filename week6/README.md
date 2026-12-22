@@ -9,6 +9,8 @@ Komut sözlüğü bu aşamada kapsam dışı bırakıldı.
 
 ## Özet
 
+**22 Aralık nihai değerlendirme:** 36.000 adımlık OpenVLA-OFT modeli aynı 25 doğrulama başlangıcında 20/25 (%80) başarılı insertion yaptı. 111 ana haptik koşu tamamlandı, 220.182 fizik örneği ve 54.888 temas sonrası zaman örneği analiz edildi. İki önceki 5.000 adım modelinin başarısı 0/25. Frozen seen/unseen testleri sonraki aşama.
+
 | İstek | Nerede | Durum |
 |---|---|---|
 | Temas sonrası zamana bağlı değişim | `evidence/grafikler/zaman_*.png` | ✅ 120 Hz, ilk temas anına hizalı |
@@ -22,7 +24,7 @@ Komut sözlüğü bu aşamada kapsam dışı bırakıldı.
 | Pim girerken derinliğe karşı kuvvet | `kuvvet_derinlik.png` | ✅ |
 | Kuvvet vektörlerini ve bileşkeyi görmek | `evidence/temas_vektorleri_*.mp4` | ✅ |
 
-Veri: 5. hafta 43 koşu + 6. hafta 42 koşu. 5. haftadaki tek 4,5 mm/s pilot koşusu hız serisine uymadığı için analizden çıkarıldı; analiz 84 koşu. Her koşul 3 tekrar. Simülasyon deterministik olduğu için 5. haftanın 3 tekrarı birebir aynı sonucu veriyor (saçılım bilgisi taşımaz). 6. haftada 2. ve 3. tekrarlara ±0,05 mm konum ve ±0,25° açı sapması eklendi; saçılım yalnızca bu koşullarda anlamlı.
+İlk analiz: 5. hafta 43 koşu + 6. hafta 42 koşu. 5. haftadaki tek 4,5 mm/s pilot koşusu hız serisine uymadığı için analizden çıkarıldı; analiz 84 koşu. Her koşul 3 tekrar. Simülasyon deterministik olduğu için 5. haftanın 3 tekrarı birebir aynı sonucu veriyor (saçılım bilgisi taşımaz). 6. haftada 2. ve 3. tekrarlara ±0,05 mm konum ve ±0,25° açı sapması eklendi; saçılım yalnızca bu koşullarda anlamlı.
 
 **Kuvvet koruması:** ölçülen kuvvet 5 N'u geçince robot bir sonraki 20 Hz adımında o anki pozu kilitliyor. 84 koşunun 61'inde devreye girdi; temastan sonra ortanca ~1,2 s. Bu andan sonraki eğriler giriş hareketini değil, tutulan pozdaki yükü gösterir (`bilesen_*.png` içinde soluk çizgi).
 
@@ -132,7 +134,7 @@ Grafiklerde çizgi = nominal tekrar, gölge = tekrarların aralığı. Başarı 
 
 Hocanın "vektörleri ve bileşkeyi canlı görebiliyor muyuz" sorusunun cevabı: evet. Ayrıca `week5/viewer/index.html` VALAR'dan canlı akışla normal, teğetsel, bileşke ve moment oklarını çiziyor; bölge ayrıştırması oraya henüz eklenmedi.
 
-## 4. VLA: modeller henüz deliğin yerini kullanmıyor
+## 4. VLA: ilk 5.000 adım modelleri deliğin yerini yeterince kullanmadı
 
 Aynı 25 doğrulama senaryosunda iki model denendi: tam kareyle eğitilen (2319951) ve delik çevresinden 160×160 sabit pencereyle eğitilen (2321101). Veri, adım sayısı ve eğitim ayarları aynı.
 
@@ -170,11 +172,47 @@ Uzun eğitimden önce model yalnızca 4 eğitim senaryosuyla eğitildi (2322235;
 
 Ezberlenen senaryolarda L1 hatası 0,009; geçme sınırı 0,024 (deliği görmeyen tahmincinin aynı senaryolardaki hatasının yarısı). Model dört senaryoda da deliği buldu. Bu senaryolar eğitimde görüldüğü için **genelleme hakkında bir şey söylemez**.
 
-**Uzun eğitim (2322238):** kırpmalı giriş, 36.000 adım, batch 4 (144.000 örnek çekimi, yaklaşık 5 nominal tur) tamamlandı. 36.001 adım metrik kaydı ve nihai checkpoint doğrulandı. Son doğrulama L1 **0,01544** (894 batch); önceki kısa kırpmalı model 0,1222 ve delik bilgisiz tahminci 0,0635. Eğitim sonu normalizasyon SHA256 önceki checkpoint ile aynı. İlk değerlendirme 2322239, numaralı checkpoint seçimi hatasıyla herhangi bir senaryo başlamadan durdu. Düzeltilmiş değerlendirme 2323086 aynı 25 doğrulama senaryosunu kullanacak; GPU kaynağı bekliyor. [Eğitim metrikleri ve grafik](evidence/politika/long-2322238/training-36000-summary.json). Karar ölçütü: hedefe göre yanal hareket eğiminin 1’e yaklaşması ve görev başarısı.
+**Uzun eğitim (2322238):** kırpmalı giriş, 36.000 adım, batch 4 (144.000 örnek çekimi, yaklaşık 5 nominal tur) tamamlandı. 36.001 adım metrik kaydı ve nihai checkpoint doğrulandı. Son doğrulama L1 **0,01544** (894 batch); önceki kısa kırpmalı model 0,1222 ve delik bilgisiz tahminci 0,0635. Eğitim sonu normalizasyon SHA256 önceki checkpoint ile aynı. İlk değerlendirme 2322239, numaralı checkpoint seçimi hatasıyla herhangi bir senaryo başlamadan durdu. Düzeltilmiş değerlendirme 2323086 aynı 25 doğrulama senaryosunun tamamını başarıyla çalıştırdı. Bağımsız kayıt denetimi 2323090 geçti. **20/25 (%80) katı insertion başarısı.** [Eğitim metrikleri ve grafik](evidence/politika/long-2322238/training-36000-summary.json). Karar ölçütü: hedefe göre yanal hareket eğiminin 1’e yaklaşması ve görev başarısı.
+
+### 36.000 adım: eşleştirilmiş 25 doğrulama senaryosu (tamamlandı)
+
+| Ölçüt | Uzman gösterimleri | Tam kare 5k | Kırpma 5k | Kırpma 36k |
+|---|---:|---:|---:|---:|
+| Katı insertion başarısı | 25/25 | 0/25 | 0/25 | **20/25 (%80)** |
+| Son yanal hata medyanı (mm) | 0,00 | 6,56 | 7,44 | **0,44** |
+| 30. adım yanal hata medyanı (mm) | 0,23 | 7,23 | 7,01 | **0,48** |
+| Son eğim medyanı (°) | 0,00 | 5,09 | 3,75 | **0,04** |
+| Gereken/yapılan X hareket doğrusal eğimi | 1,000 | 0,037 | -0,169 | **1,005** |
+| Gereken/yapılan Y hareket doğrusal eğimi | 1,000 | -0,001 | 0,084 | **1,005** |
+| Normalize eylem L1 | – | 0,1555 | 0,1222 | **0,01544** |
+
+25 uzman gösteriminin seçilmiş başarılı V2 bölümleri olduğunu ve öğrenilmiş politikanın 25 doğrulama başlangıcında değerlendirildiğini belirtmek gerekir. Bu değerler dondurulmuş 50 seen ve 48 unseen test bölümünün sonuçları değildir. Uzun modelin 25 koşusunun tümünde yanal hata azaldı. Aynı uzman koşularıyla eşleşen gerçek başlangıç TCP konumunun en büyük farkı 0,000 mm. Medyan son derinlik 19,984 mm, 23/25 koşu en az 18 mm derinliğe ulaştı. Başarılı 20 koşuda ilk 10 ardışık başarı adımının medyan zamanı 6,875 s (6,55–7,40 s, simülasyon zamanı).
+
+| Başarısız koşu | Son derinlik mm | Son yanal hata mm | Son eğim ° | Son durum |
+|---:|---:|---:|---:|---|
+| 2 | 19,757 | 0,654 | 0,145 | Son bore clearance aşıldı (daha önce 18 ardışık başarılı adım) |
+| 3 | 0,881 | 0,439 | 1,543 | Derinlik/eğim sınırı, temas engeli |
+| 4 | 20,203 | 0,676 | 0,364 | Son bore clearance aşıldı |
+| 8 | 20,160 | 0,657 | 0,252 | Son bore clearance aşıldı (daha önce 11 ardışık başarılı adım) |
+| 13 | 4,264 | 0,674 | 1,819 | Derinlik/eğim/bore clearance sınırı, temas engeli |
+
+Nihai ölçüt ≥18 mm derinlik (≤25 mm), ≤1° eğim, pimin tüm kesitinin güvenlik payıyla delikte kalması ve son 10 ardışık kontrol adımının başarılı olmasıdır. 2 ve 8 numaralı koşular ara bir anda yeterli başarı serisine ulaşsa da son durumda kaybetti. Koşu 3'te 145,23 N ham normal kuvvet darbesi görülüyor; katı temas simülasyonu değeri, fiziksel donanım kuvvet tahmini değildir. Temas kuvveti veya moment modeli yöneten girdiler arasında değildir.
+
+Denetim 2323090, 25 × 150 = 3.750 kontrol eylemi, 25 × 75 = 1.875 model sorgusunu ve yanıtların uygulanan eylemlerle eşleşmesini doğruladı. Gerçek pozdan başarı ölçütü yeniden hesaplandı; kaynak hashleri, doğru numaralı checkpoint, 160×160 crop, veri kimlikleri, eğitimden ayrılan split ve 0 hareket clamp adımı kontrol edildi. Sabit tool kanalı 3.750 kez sıfırlandı. Ortalama model sorgu süresi 0,09523 s (duvar saati); simülasyon 20 Hz kontrol kullanır. Eğitim 2322238, değerlendirme 2323086, denetim 2323090.
+
+- [25 koşu denetimi ve sonuçları](evidence/politika/long-2322238/long-validation-audit.json)
+- [Koşu bazlı tablo](evidence/politika/long-2322238/long-validation-cases.csv)
+- [Üç model ve uzman karşılaştırması](evidence/politika/long-2322238/politika_karsilastirma.png)
+- [Derinlik, yanal hata ve eğim karşılaştırması](evidence/politika/long-2322238/long-validation-case-results.png)
+- [Tamamlama zamanları](evidence/politika/long-2322238/completion-times.json)
+- [Başarılı learned insertion (case 0)](evidence/politika/long-2322238/UR5_36k_case00_success.mp4)
+- [Toleransı sınırda aşan insertion (case 2)](evidence/politika/long-2322238/UR5_36k_case02_clearance_threshold.mp4)
+- [Eğim/derinlik başarısızlığı (case 3)](evidence/politika/long-2322238/UR5_36k_case03_tilt_and_depth_failure.mp4)
+- [İngilizce temas vektörleri +20° 2 mm/s](evidence/contact_20deg_2mms_en.mp4) ve [−2°/s düzeltici dönüş](evidence/contact_10deg_turn_minus2_en.mp4)
 
 ## 22 Aralık ek deneyleri ve durum
 
-Anlık denetimde 2322793 dizisinin 27 koşusu tamamlandı. 9 yeni konfigürasyon × 3 tekrar; +10°/+20° X eğimiyle birlikte ±0,5 mm Y ofseti, +10° X eğimiyle +0,5 mm X ofseti ve +10° eğimde ±1/±4°/s temas sonrası dönme. İki ayrı T4 kontrolü (2322794) matrise dahil edilmez. 84 + 27 = 111 ana koşu. Yeni 27 kayıt için analiz 2322849 tamamlandı: 52.206 fizik örneği, 27/27 koruma tetiklendi ve 0/27 başarılı giriş. İlk grafik işi 2322850 eksik pandas nedeniyle başarısız oldu; 15 birleşik grafik ARM uyumlu yerel ortamda başarıyla yeniden üretildi. [111 koşuluk grafikler ve istatistikler](evidence/grafikler-111/haptic_stats.json). 54.888 ilk temas sonrası örnekte kayma μ medyanı 0,30037 (8.955 bölge gözlemi; %5–95: 0,29385–0,30688). Moment karşılaştırması medyan 0,573 mN·m, %95 yüzdelik 2,825 mN·m. Bölge atanması belirsiz 1.827 örnek ayrı tutuldu. +10° eğimde −4°/s dönüş 8,14–16,01 mm, −1°/s 9,96–10,08 mm, +1°/s 7,76–8,01 mm ve +4°/s 6,65–6,77 mm maksimum derinlik verdi. +10° X eğimiyle birlikte ±0,5 mm Y kayma ~8,41–8,83 mm, +20° X eğiminde ~4,04–4,22 mm. Bu sonuçlar koruma ve başlangıç sapmasının etkisini gösterir. Uzun eğitim 2322238 tamamlandı; 25 doğrulama koşusu düzeltilen 2323086 işinde GPU bekliyor. Son checkpoint hazır; görev başarı sonuçları henüz açık. 5. haftadaki 5.000 adım checkpoint yedeği 2320986 tamamlandı ve SHA256 dosyası doğrulandı. 6. hafta matris ve kısa model yedeği 2323046 tamamlandı. Uzun eğitim ve doğrulama yedeği 2323089, bilimsel sonuç denetimi 2323090 (2323086 sonrasına bağımlı) gönderildi.
+Anlık denetimde 2322793 dizisinin 27 koşusu tamamlandı. 9 yeni konfigürasyon × 3 tekrar; +10°/+20° X eğimiyle birlikte ±0,5 mm Y ofseti, +10° X eğimiyle +0,5 mm X ofseti ve +10° eğimde ±1/±4°/s temas sonrası dönme. İki ayrı T4 kontrolü (2322794) matrise dahil edilmez. 84 + 27 = 111 ana koşu. Yeni 27 kayıt için analiz 2322849 tamamlandı: 52.206 fizik örneği, 27/27 koruma tetiklendi ve 0/27 başarılı giriş. İlk grafik işi 2322850 eksik pandas nedeniyle başarısız oldu; 15 birleşik grafik ARM uyumlu yerel ortamda başarıyla yeniden üretildi. [111 koşuluk grafikler ve istatistikler](evidence/grafikler-111/haptic_stats.json). 54.888 ilk temas sonrası örnekte kayma μ medyanı 0,30037 (8.955 bölge gözlemi; %5–95: 0,29385–0,30688). Moment karşılaştırması medyan 0,573 mN·m, %95 yüzdelik 2,825 mN·m. Bölge atanması belirsiz 1.827 örnek ayrı tutuldu. +10° eğimde −4°/s dönüş 8,14–16,01 mm, −1°/s 9,96–10,08 mm, +1°/s 7,76–8,01 mm ve +4°/s 6,65–6,77 mm maksimum derinlik verdi. +10° X eğimiyle birlikte ±0,5 mm Y kayma ~8,41–8,83 mm, +20° X eğiminde ~4,04–4,22 mm. Bu sonuçlar koruma ve başlangıç sapmasının etkisini gösterir. Uzun eğitim 2322238 ve düzeltilen 25 koşulu doğrulama 2323086 tamamlandı, bağımsız denetim 2323090 geçti. Son checkpoint hazır ve görev değerlendirmesi tamam: 20/25 başarılı. 5. haftadaki 5.000 adım checkpoint yedeği 2320986 tamamlandı ve SHA256 dosyası doğrulandı. 6. hafta matris ve kısa model yedeği 2323046 tamamlandı. Bilimsel sonuç denetimi 2323090 tamamlandı. Uzun eğitim ve doğrulama yedeği 2323089 kontrol ediliyor.
 
 ## 5. Shanghai ekibine sorular
 
@@ -208,9 +246,9 @@ Anlık denetimde 2322793 dizisinin 27 koşusu tamamlandı. 9 yeni konfigürasyon
 
 ## English summary (for the Shanghai team)
 
-- **Data:** 84 Isaac Lab insertion runs (UR5, 8 mm peg diameter, 9.5 mm hole diameter, 0.75 mm radial clearance), 3 repeats per condition, logged at 120 Hz from first contact. Varied: tilt 0–20° about X, Y and diagonal; lateral offset 0–1 mm in X and Y; descent speed 2–10 mm/s; post-contact rotation ±2 °/s.
-- **Per-contact-patch decomposition:** PhysX reports zero normal force at rim contacts while still reporting friction. We cluster contact points by side of the hole and assign the missing normal from the aggregate contact-force matrix. Result: sliding μ = 0.300 (5–95 %: 0.299–0.306, n = 5,800) (sim dynamic μ = 0.3); sticking μ stays at or below the static limit 0.4 except for 0.15 % of samples above 0.42.
-- **Torque check:** patch-based tip torque vs. Newton–Euler tip torque, median difference 0.52 mN·m (p95 2.1 mN·m; typical |τ| 26 mN·m).
+- **Data:** 111 main Isaac Lab insertion runs (84 initial + 27 combined pose and rotation runs) (UR5, 8 mm peg diameter, 9.5 mm hole diameter, 0.75 mm radial clearance), 3 repeats per condition, 220,182 physics samples and 54,888 post-contact time samples at 120 Hz. Varied: tilt 0–20° about X, Y and diagonal; lateral offset 0–1 mm in X and Y; descent speed 2–10 mm/s; post-contact rotation 0, ±1, ±2 and ±4 °/s.
+- **Per-contact-patch decomposition:** PhysX reports zero normal force at rim contacts while still reporting friction. We cluster contact points by side of the hole and assign the missing normal from the aggregate contact-force matrix. Across 111 runs, median sliding μ = 0.30037 (5–95 %: 0.29385–0.30688, n = 8,955 patch observations); simulated dynamic μ = 0.3. Sticking μ above 0.42 in 0.166 % of eligible patch observations.
+- **Torque check:** patch-based tip torque vs. Newton–Euler tip torque, median difference 0.573 mN·m (p95 2.825 mN·m, n = 32,640 matched samples), an internal simulator consistency check.
 - **Findings:** insertion depth falls monotonically with tilt and is symmetric in X/Y, but the load remaining after the 5 N guard latches the pose is not. Measured jam depths match the two-point contact geometry within 0.04 mm at 10–20°. Tip torque separates the tilt axis (τx vs. τy). Offsets up to 0.5 mm enter without contact; at 0.75 mm (= clearance) the peg rubs the wall and one of six runs was blocked at the rim. Rotating toward vertical after contact at 10° recovers depth (8.5 → 13 mm). This is the corrective behaviour a haptic policy should learn.
-- **VLA:** 0/25 validation insertions for both the full-frame and the fixed-crop policy. Neither policy's lateral motion follows the hole position (slope ≈ 0 instead of 1), and both have higher validation L1 (0.156 / 0.122) than a hole-blind per-step median (0.064). Training drew samples equivalent to 17.5 % of one nominal epoch (batch 1, 5,000 steps; unique coverage is unknown), so longer training comes before any conclusion about the crop.
+- **VLA:** 0/25 validation insertions for both short 5k models; the completed 36,000-step cropped model achieved 20/25 (80%) on the same validation cases, median final lateral error 0.44 mm, and target-motion slopes 1.005/1.005. The frozen 98 test cases remain separate. The two short policies had target-motion slopes near zero and validation L1 (0.156 / 0.122) above the hole-blind per-step median (0.064); the long model's validation L1 was 0.01544. The short models drew samples equivalent to 17.5% of one nominal epoch (batch 1, 5,000 steps; unique coverage is unknown). The long run drew 144,000 samples with phase-balanced sampling.
 - **Open questions:** see section 5 (wrench input format and frame, history window, sensor mounting, corrective-rotation output).
