@@ -1,0 +1,15 @@
+{
+  "job_id": 2323089,
+  "state": "COMPLETED",
+  "exit_code": "0:0",
+  "elapsed": "00:10:15",
+  "path": "~/research-backups/ur5-week6-long-2323089.tar.gz",
+  "sha256": "df8967a1775a8db770b960905f4a213f9d1ba7b8ccac7b6c593ba5dc86da2119",
+  "sha256_verified": true,
+  "gzip_integrity_verified": true,
+  "validation_summaries_in_archive": 25,
+  "final_checkpoint_action_head_in_archive": true,
+  "training_job": 2322238,
+  "evaluation_job": 2323086,
+  "audit_job": 2323090
+}
